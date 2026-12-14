@@ -1,0 +1,49 @@
+name: Mirror me
+
+# x.c0.md serves the same page as zaebal.dev. This copies every tracked file
+# from ForeverInLaw/me over this repo, except the paths that belong here:
+# img/ (the bar's QR menu), CNAME and .github/. The stats and playlist data
+# arrive with the copy, since me's own workflow keeps them fresh.
+
+on:
+  schedule:
+    - cron: "47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ForeverInLaw/me
+          path: .mirror-src
+
+      - name: Copy me over this repo
+        run: |
+          set -eu
+          git rm -rq --ignore-unmatch -- . ':!img' ':!CNAME' ':!.github'
+          git -C .mirror-src archive HEAD -- . ':!img' ':!CNAME' ':!.github' | tar -x
+          echo "SRC_SHA=$(git -C .mirror-src rev-parse --short HEAD)" >> "$GITHUB_ENV"
+          rm -rf .mirror-src
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Already in sync."
+            exit 0
+          fi
+          git commit -m "chore(mirror): sync from me@${SRC_SHA}"
+          git push
