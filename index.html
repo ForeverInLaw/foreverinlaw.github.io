@@ -6,21 +6,27 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<!-- Progressive enhancement flag: set before paint so JS-only hiding never traps no-JS users -->
-	<script>document.documentElement.classList.add('js');</script>
+	<!-- Both set before the first paint. `js`: JS-only hiding never traps no-JS
+	     users. `has-stage`: a pointer that hovers gets the works as an index
+	     beside a stage (project-stage.js), and the list has to open in that
+	     layout rather than switch to it once the modules arrive. -->
+	<script>
+		document.documentElement.classList.add('js');
+		if (matchMedia('(hover: hover) and (pointer: fine)').matches) document.documentElement.classList.add('has-stage');
+	</script>
 
-	<title>ForeverInLaw - Creative Developer</title>
-	<meta name="description" content="ForeverInLaw, creative developer. Telegram bots, Next.js sites, Go and Python backends, Tauri desktop apps, and animated UI. Selected works, GitHub activity, and now-playing Spotify card.">
+	<title>ForeverInLaw - Developer, co-founder of redstone.md</title>
+	<meta name="description" content="ForeverInLaw, co-founder of redstone.md. Networking tools, encrypted chat, web apps and bots. Selected works, GitHub activity and a now-playing Spotify card.">
 	<meta name="author" content="ForeverInLaw">
-	<meta name="theme-color" content="#1B1628">
+	<meta name="theme-color" content="#0c0b0a">
 	<link rel="canonical" href="https://zaebal.dev/">
 
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 	<link rel="icon" href="/favicon.ico" sizes="any">
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-	<meta property="og:title" content="ForeverInLaw - Creative Developer">
-	<meta property="og:description" content="Telegram bots, Next.js sites, Go and Python backends, Tauri desktop apps, animated UI. Selected works and live activity.">
+	<meta property="og:title" content="ForeverInLaw - Developer, co-founder of redstone.md">
+	<meta property="og:description" content="Networking tools, encrypted chat, web apps and bots, mostly closed source. Selected works and live activity.">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://zaebal.dev/">
 	<meta property="og:site_name" content="ForeverInLaw">
@@ -28,11 +34,11 @@
 	<meta property="og:image" content="https://zaebal.dev/og.png">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
-	<meta property="og:image:alt" content="ForeverInLaw - Creative Developer">
+	<meta property="og:image:alt" content="ForeverInLaw - Developer, co-founder of redstone.md">
 
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="ForeverInLaw - Creative Developer">
-	<meta name="twitter:description" content="Telegram bots, Next.js sites, Go and Python backends, Tauri desktop apps, animated UI.">
+	<meta name="twitter:title" content="ForeverInLaw - Developer, co-founder of redstone.md">
+	<meta name="twitter:description" content="Networking tools, encrypted chat, web apps and bots, mostly closed source.">
 	<meta name="twitter:image" content="https://zaebal.dev/og.png">
 
 	<script type="application/ld+json">
@@ -43,7 +49,8 @@
 		"alternateName": "Sergei",
 		"url": "https://zaebal.dev",
 		"image": "https://zaebal.dev/og.png",
-		"jobTitle": "Creative Developer",
+		"jobTitle": "Software Developer",
+		"worksFor": { "@type": "Organization", "name": "redstone.md", "url": "https://redstone.md" },
 		"sameAs": [
 			"https://github.com/ForeverInLaw",
 			"https://t.me/nevermorelove",
@@ -54,599 +61,323 @@
 		"knowsAbout": ["Next.js", "TypeScript", "Go", "Python", "Telegram Bots", "Tauri", "Rust", "GSAP", "WebGL"]
 	}
 	</script>
+	<link rel="preload" href="fonts/archivo-latin-wdth.woff2" as="font" type="font/woff2" crossorigin>
 
-	<link rel="preload" href="fonts/raleway-black.woff2" as="font" type="font/woff2" crossorigin>
-
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 	<link rel="stylesheet" href="css/variables.css">
 	<link rel="stylesheet" href="css/base.css">
 	<link rel="stylesheet" href="css/layout.css">
-	<link rel="stylesheet" href="css/components.css">
-	<link rel="stylesheet" href="css/sections.css">
-	<link rel="stylesheet" href="css/slide-button.css">
+	<link rel="stylesheet" href="css/bio.css">
+	<link rel="stylesheet" href="css/works.css">
+	<link rel="stylesheet" href="css/preview.css">
+	<link rel="stylesheet" href="css/project-stage.css">
+	<link rel="stylesheet" href="css/day-dial.css">
+	<link rel="stylesheet" href="css/works-scroll.css">
+	<link rel="stylesheet" href="css/playlist-peek.css">
 	<script src="libs/gsap/gsap-bundle.min.js" defer></script>
-	<script src="js/grainient-background.js" defer></script>
 	<script type="module" src="js/app.js"></script>
 </head>
 
-<body class="entry-active">
-		<a href="#main-content" class="skip-link">Skip to content</a>
-		<div class="grainient-bg" id="grainient-bg" aria-hidden="true"></div>
+<body>
+	<a href="#main-content" class="skip-link">Skip to content</a>
 
-	<div class="entry-screen" id="entry-screen" role="group" aria-label="Enter zaebal.dev">
-		<div class="entry-screen-grain"></div>
-		<div class="entry-container">
-			<div class="slide-button-wrapper">
-				<div class="slide-button-container" id="slide-container">
-					<div class="slide-button-track" id="slide-track"></div>
-					<div class="slide-button-handle" id="slide-handle" role="button" tabindex="0"
-						aria-label="Slide, or press Enter, to enter the site">
-						<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-							stroke-width="2" aria-hidden="true">
-							<path stroke-linecap="round" stroke-linejoin="round" d="M13 5l7 7-7 7M5 5l7 7-7 7" />
-						</svg>
-					</div>
-					<div class="slide-button-status" id="slide-status">
-						<svg class="slide-button-status-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
-							viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-							<path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-						</svg>
+	<div class="layout">
+		<div class="bio-glow" aria-hidden="true"></div>
+		<aside class="bio" aria-label="About ForeverInLaw">
+			<div class="who">
+				<span class="who__avatar"><img src="https://github.com/ForeverInLaw.png?size=160" alt="" width="64" height="64"></span>
+				<p class="who__meta">
+					@nevermorelove<br>
+					<time class="who__clock t-text-swap" id="local-time" datetime="">--:--</time>
+					<span class="who__state t-text-swap" id="night-clock-state">after dark</span>
+				</p>
+			</div>
+
+			<h1 class="bio__name">Forever<br>InLaw</h1>
+			<p class="bio__line">I co-founded redstone.md and build <strong>networking tools, encrypted chat, web apps and bots</strong>, mostly closed source and mostly after dark.</p>
+
+			<nav class="socials" aria-label="Find me">
+				<div class="socials__row">
+					<a class="social social--telegram" href="https://t.me/nevermorelove" target="_blank" rel="noopener noreferrer" aria-label="Telegram" data-handle="@nevermorelove"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><path class="social__icon" d="M22 2 2 9.6l7.4 2.9L19 5.5l-7.6 8.4v6.6l3.4-4.2 4.7 3.5Z"/></g></svg></a>
+					<a class="social social--github" href="https://github.com/ForeverInLaw" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-handle="ForeverInLaw"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20) scale(1.5)"><path class="social__icon" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></g></svg></a>
+					<a class="social social--email" href="#" aria-label="Email" data-user="x" data-host="c0" data-tld="md"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><path d="M2 9.7l9.2 5.7a1.5 1.5 0 0 0 1.6 0L22 9.7V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path class="social__flap" d="M4 5h16a2 2 0 0 1 2 2v.4l-10 6.2L2 7.4V7a2 2 0 0 1 2-2Z"/></g></svg></a>
+					<a class="social social--youtube" href="https://www.youtube.com/channel/UCPwNfqoxDW0wELPkgm1v9og" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5"/><path class="social__play" d="M10 8.7v6.6l5.6-3.3Z"/></g></svg></a>
+					<a class="social social--instagram" href="https://instagram.com/sxwxrslxt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-handle="@sxwxrslxt"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g class="social__lines" transform="translate(20 20)"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle class="social__lens" cx="12" cy="12" r="4.1"/><circle class="social__flash" cx="17.3" cy="6.7" r="1.25"/></g></svg></a>
+					<a class="social social--spotify" href="https://open.spotify.com/user/aj9lqav0oqw73nb9ra85orfil?si=e17b7de344de4724" target="_blank" rel="noopener noreferrer" aria-label="Spotify"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><circle class="social__ring" cx="12" cy="12" r="11"/><circle class="social__ring" cx="12" cy="12" r="11"/><circle cx="12" cy="12" r="11"/><path class="social__wave" d="M6.1 9.1c3.9-1.2 8.6-.9 12 1.1"/><path class="social__wave" d="M6.9 12.5c3.2-.9 6.9-.6 9.7 1"/><path class="social__wave" d="M7.8 15.6c2.4-.6 5-.4 7.1.8"/></g></svg></a>
+				</div>
+				<p class="socials__caption t-text-soft" id="socials-caption" aria-hidden="true"></p>
+			</nav>
+
+			<section class="music" aria-label="Music">
+				<h2 class="music__title spotify-title"><span class="t-text-swap">Loading...</span></h2>
+				<div id="spotify-now-playing" aria-live="polite" aria-atomic="true">
+					<!-- Holds the card's place from the first paint: the same boxes,
+					     empty, with a bar where each line of text will be (spotify.js
+					     puts the card in its place). -->
+					<div class="np-placeholder" aria-hidden="true">
+						<div class="np-card__art"></div>
+						<div class="np-card__info">
+							<div class="np-card__title"><span class="np-ghost"></span></div>
+							<div class="np-card__artist"><span class="np-ghost"></span></div>
+							<div class="np-card__progress"></div>
+						</div>
 					</div>
 				</div>
-			</div>
-			<p class="entry-hint" id="entry-hint" aria-hidden="true">
-				<span class="entry-hint__label">Slide to enter</span>
-				<svg class="entry-hint__arrow" width="12" height="12" viewBox="0 0 24 24" fill="none"
-					stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-					aria-hidden="true">
-					<path d="M13 5l7 7-7 7M5 5l7 7-7 7" />
-				</svg>
-			</p>
-		</div>
-	</div>
-	<script>if(sessionStorage.getItem('entryCompleted')){document.body.classList.remove('entry-active');document.getElementById('entry-screen').classList.add('hidden')}</script>
+				<ul class="playlists" id="playlists-container" aria-label="Playlists">
+					<li class="playlists__ghost" aria-hidden="true"></li>
+					<li class="playlists__ghost" aria-hidden="true"></li>
+					<li class="playlists__ghost" aria-hidden="true"></li>
+					<li class="playlists__ghost" aria-hidden="true"></li>
+					<li class="playlists__ghost" aria-hidden="true"></li>
+				</ul>
+				<p class="playlists__caption t-text-swap" id="playlists-caption" aria-hidden="true"></p>
+			</section>
+		</aside>
 
-	<button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" aria-pressed="true" title="Toggle dark/light mode">
-		<span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"></span>
-		<span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"></span>
-	</button>
+		<main class="works" id="main-content">
+			<section class="projects" aria-labelledby="works-title">
+				<header class="works__head">
+					<h2 id="works-title">Selected works</h2>
+					<p class="works__count">15 projects of… many</p>
+				</header>
 
-	<div class="wrapper">
-		<main class="content" id="main-content" style="scroll-margin-top: 80px;">
-
-			<section class="hero">
-				<div class="hero__inner">
-					<h1>ForeverInLaw</h1>
-					<p class="subtitle">I build things that move: Telegram bots, P2P messengers, animated web. Mostly after dark.</p>
-
-					<div class="hero__links">
-						<h2 class="section-title">Connect</h2>
-						<ul class="links-grid">
-							<li>
-								<a class="link-card telegram" href="https://t.me/nevermorelove" target="_blank"
-									rel="noopener noreferrer" aria-label="Connect on Telegram">
-									<i class="fab fa-telegram" aria-hidden="true"></i>
-									<span>Telegram</span>
-								</a>
-							</li>
-							<li>
-								<a class="link-card github" href="https://github.com/ForeverInLaw" target="_blank"
-									rel="noopener noreferrer">
-									<i class="fab fa-github" aria-hidden="true"></i>
-									<span>GitHub</span>
-								</a>
-							</li>
-							<li>
-								<a class="link-card email" href="#" data-user="x" data-host="c0" data-tld="md">
-									<i class="fas fa-envelope" aria-hidden="true"></i>
-									<span>Email</span>
-								</a>
-							</li>
-							<li>
-								<a class="link-card youtube"
-									href="https://www.youtube.com/channel/UCPwNfqoxDW0wELPkgm1v9og" target="_blank"
-									rel="noopener noreferrer">
-									<i class="fab fa-youtube" aria-hidden="true"></i>
-									<span>YouTube</span>
-								</a>
-							</li>
-							<li>
-								<a class="link-card instagram" href="https://instagram.com/sxwxrslxt/" target="_blank"
-									rel="noopener noreferrer">
-									<i class="fab fa-instagram" aria-hidden="true"></i>
-									<span>Instagram</span>
-								</a>
-							</li>
-							<li>
-								<a class="link-card spotify"
-									href="https://open.spotify.com/user/aj9lqav0oqw73nb9ra85orfil?si=e17b7de344de4724"
-									target="_blank" rel="noopener noreferrer">
-									<i class="fab fa-spotify" aria-hidden="true"></i>
-									<span>Spotify</span>
-								</a>
-							</li>
-						</ul>
-					</div>
-
-					<div class="projects">
-						<h2 class="section-title">Selected Works</h2>
-						<ul class="projects-row">
-							<li>
-								<a class="project-card" href="https://redstone.md" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/redstone.webp">
-									<div>
-										<h3>Redstone</h3>
-										<p>Multilingual portfolio for an R&D collective. Full-cycle product engineering from concept to production.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Design</span>
-										<span class="project-tag">Motion</span>
-										<span class="project-tag">Docker</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://magical-haupia-5e409c.netlify.app/" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/mlefia.webp">
-									<div>
-										<h3>Mlefia</h3>
-										<p>Cinematic tattoo studio landing with WebGL dither shader, GSAP scroll
-											animations, and horizontal gallery. Vintage burgundy/mauve aesthetic.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">Three.js</span>
-										<span class="project-tag">GSAP</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://t.me/axiome_ai_bot" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/axiome.webp">
-									<div>
-										<h3>Axiome Chat</h3>
-										<p>AI chat platform with Google Gemini integration. Next.js & Telegram Web App.
-											Crypto payments.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--archived">
-												<span class="project-meta__dot"></span>Archived
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">AI</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://github.com/ForeverInLaw/ForeverLaw-Escrow/"
-									target="_blank" rel="noopener noreferrer">
-									<div>
-										<h3>ForeverLaw Escrow</h3>
-										<p>Secure P2P transaction bot. Multi-payment gateway integration (Stars, Crypto,
-											Bitpapa).</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--oss">
-												<span class="project-meta__dot"></span>OSS
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Node.js</span>
-										<span class="project-tag">MySQL</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://github.com/ForeverInLaw/ForeverInMusic"
-									target="_blank" rel="noopener noreferrer">
-									<div>
-										<h3>ForeverInMusic</h3>
-										<p>Discord music bot for YouTube and Spotify playback. Interactive button
-											controls, permission system, and EN/RU localization.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Solo</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--oss">
-												<span class="project-meta__dot"></span>OSS
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">TypeScript</span>
-										<span class="project-tag">Discord.js</span>
-										<span class="project-tag">Prisma</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<article class="project-card">
-									<div>
-										<h3>Nellexint</h3>
-										<p>High-performance OSINT tool written in Go. Big Data processing with
-											PostgreSQL.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Team</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--archived">
-												<span class="project-meta__dot"></span>Archived
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Go</span>
-										<span class="project-tag">PostgreSQL</span>
-									</div>
-								</article>
-							</li>
-							<li>
-								<a class="project-card" href="https://dev.cosymc.net/" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/cosymc.webp">
-									<div>
-										<h3>CosyMC</h3>
-										<p>Minecraft project ecosystem. Web portal, launcher integration, skin
-											management system.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Team</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">GameDev</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<article class="project-card">
-									<div>
-										<h3>Unsolvable Admin</h3>
-										<p>Advanced Telegram moderation bot. Robust automated administration tools.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Python</span>
-									</div>
-								</article>
-							</li>
-							<li>
-								<article class="project-card">
-									<div>
-										<h3>Django Helpdesk Integration</h3>
-										<p>Enhanced Django helpdesk with WhatsApp ticketing and RustDesk remote support
-											integration.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--archived">
-												<span class="project-meta__dot"></span>Archived
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Django</span>
-										<span class="project-tag">RustDesk</span>
-									</div>
-								</article>
-							</li>
-							<li>
-								<a class="project-card" href="https://github.com/redstone-md/moss" target="_blank"
-									rel="noopener noreferrer">
-									<div>
-										<h3>Moss</h3>
-										<p>Embeddable P2P mesh core in Go exported as a C-shared library via CGO. Tracker-based bootstrapping (BEP 15/3), Noise XX encrypted transport, topic pubsub with peer scoring, NAT profiling, and FFI examples for C/C++/C#/Python/Rust.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Team</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--wip">
-												<span class="project-meta__dot"></span>WIP
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Go</span>
-										<span class="project-tag">CGO</span>
-										<span class="project-tag">P2P</span>
-										<span class="project-tag">Noise</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://eliasklarherz.eugenhergert.com/" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/elias.webp">
-									<div>
-										<h3>Eugen Hergert</h3>
-										<p>Personal website for a German children's book author. SSR/SSG with SEO
-											optimization, scroll-reveal animations, and Docker deployment via Cloudflare
-											Tunnel.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">TypeScript</span>
-										<span class="project-tag">Docker</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://github.com/redstone-md/mosh" target="_blank"
-									rel="noopener noreferrer">
-									<div>
-										<h3>Mosh</h3>
-										<p>Desktop-first decentralized messenger built on the Moss runtime. Tauri v2 + React + TypeScript + Rust, OpenMLS-oriented private 1:1 DM flow, tracker-based discovery, manual fingerprint confirmation out of band.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Team</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--wip">
-												<span class="project-meta__dot"></span>WIP
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Tauri</span>
-										<span class="project-tag">React</span>
-										<span class="project-tag">Rust</span>
-										<span class="project-tag">OpenMLS</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://naturalis.beauty"
-									target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/naturalis.webp">
-									<div>
-										<h3>Naturalis by Anastasiia</h3>
-										<p>Multilingual (DE/RU) cosmetics & wellness landing page featuring smooth scroll
-											navigation, parallax hero, before/after comparisons, and animated service showcases.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--archived">
-												<span class="project-meta__dot"></span>Archived
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">GSAP</span>
-										<span class="project-tag">i18n</span>
-										<span class="project-tag">Motion</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://core-logic-x.com" target="_blank"
-									rel="noopener noreferrer" data-screenshot="screenshots/corelogicx.webp">
-									<div>
-										<h3>Core LogicX</h3>
-										<p>Bilingual page built with Next.js 16. Route-based i18n, SEO metadata, structured data, and scroll-driven UI interactions. Production-ready setup with TypeScript, Playwright smoke e2e coverage, and Docker standalone deployment.</p>
-										<div class="project-meta">
-											<span>2026</span>
-											<span class="project-meta__sep">·</span>
-											<span>Client</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--active">
-												<span class="project-meta__dot"></span>Active
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Next.js</span>
-										<span class="project-tag">TypeScript</span>
-										<span class="project-tag">i18n</span>
-										<span class="project-tag">Playwright</span>
-										<span class="project-tag">Docker</span>
-									</div>
-								</a>
-							</li>
-							<li>
-								<a class="project-card" href="https://github.com/ForeverInLaw/whispertocode"
-									target="_blank" rel="noopener noreferrer">
-									<div>
-										<h3>WhisperToCode</h3>
-										<p>Cross-platform push-to-talk tool that uses speech-to-text ML model. The text is automatically typed into any focused input. Supports different languages.</p>
-										<div class="project-meta">
-											<span>2025</span>
-											<span class="project-meta__sep">·</span>
-											<span>Solo</span>
-											<span class="project-meta__sep">·</span>
-											<span class="project-meta__status project-meta__status--oss">
-												<span class="project-meta__dot"></span>OSS
-											</span>
-										</div>
-									</div>
-									<div class="project-tags">
-										<span class="project-tag">Python</span>
-										<span class="project-tag">Automation</span>
-										<span class="project-tag">Speech Recognition</span>
-										<span class="project-tag">ML/AI</span>
-									</div>
-								</a>
-							</li>
-						</ul>
-						<button class="projects-show-more" id="projects-show-more" aria-expanded="false">
-							<span class="projects-show-more__text t-text-swap">Show all projects</span>
-							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
-						</button>
-					</div>
-
-					<div class="playlists-section">
-						<h2 class="section-title">My Playlists</h2>
-						<ul class="playlists-row" id="playlists-container">
-							<!-- Playlists will be injected here -->
-						</ul>
-					</div>
-
-					<section class="github-stats" aria-labelledby="github-stats-title">
-						<div class="section-header-wrapper">
-							<h2 class="section-title" id="github-stats-title">The Grind</h2>
-							<p class="section-subtitle">Proof of work.</p>
-						</div>
-
-						<div class="stats-grid">
-							<!-- Stats Card -->
-							<div class="stat-card overview-card">
-								<div class="card-glow"></div>
-								<div class="card-header">
-									<span class="card-label">Overview</span>
-									<i class="fab fa-github card-icon" aria-hidden="true"></i>
-								</div>
-								<div class="card-content">
-									<div class="stats-image-wrapper">
-										<img class="stats-img stats-img--dark"
-											src="assets/stats-dark.svg"
-											alt="ForeverInLaw's GitHub Stats" loading="lazy">
-										<img class="stats-img stats-img--light"
-											src="assets/stats-light.svg"
-											alt="ForeverInLaw's GitHub Stats" loading="lazy" aria-hidden="true">
-									</div>
-								</div>
+				<div class="projects__body">
+				<ul class="project-list">
+					<li>
+						<a class="project-card" href="https://redstone.md" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/redstone.webp">
+							<div class="project-card__main">
+								<h3>Redstone</h3>
+								<div class="project-tags"><span class="project-tag">Design</span><span class="project-tag">Motion</span><span class="project-tag">Docker</span></div>
 							</div>
-
-							<!-- Graph Card -->
-							<div class="stat-card graph-card">
-								<div class="card-glow"></div>
-								<div class="card-header">
-									<span class="card-label">Contribution Map</span>
-									<i class="fas fa-history card-icon" aria-hidden="true"></i>
-								</div>
-								<div class="card-content">
-									<div class="graph-wrapper">
-										<img class="graph-img graph-img--dark"
-											src="assets/chart-dark.svg"
-											alt="ForeverInLaw's Contribution Graph" loading="lazy">
-										<img class="graph-img graph-img--light"
-											src="assets/chart-light.svg"
-											alt="ForeverInLaw's Contribution Graph" loading="lazy" aria-hidden="true">
-									</div>
-								</div>
+							<p class="project-card__desc">Multilingual portfolio site for the redstone.md R&amp;D collective, which I designed, animated and took from the first sketch to production.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://redstone.md/projects/customerai" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/customerai.webp">
+							<div class="project-card__main">
+								<h3>CustomerAI</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">AI</span><span class="project-tag">MongoDB</span></div>
 							</div>
-						</div>
-					</section>
-
-					<aside class="spotify-widget-container" aria-label="Spotify player">
-						<h3 class="spotify-title">Loading...</h3>
-						<div id="spotify-now-playing" aria-live="polite" aria-atomic="true"></div>
-					</aside>
-
-					<footer class="site-footer">
-						<div class="site-footer__inner">
-							<p>&copy; <span id="year"></span> ForeverInLaw.</p>
-							<p>Hand-built at <time class="footer-clock" id="local-time" datetime="">--:--</time>
-								<span class="footer-clock__state" id="night-clock-state">after dark</span>
-								with Raleway, grain &amp; GSAP.</p>
-						</div>
-					</footer>
-
+							<p class="project-card__desc">Visual editor for AI support conversations, where decision branches, agents and tools are wired together on a canvas and a chat can be handed over to a human operator.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/redstone-md/g3" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/g3.webp">
+							<div class="project-card__main">
+								<h3>g3</h3>
+								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">S3</span><span class="project-tag">Google Drive</span><span class="project-tag">Next.js</span></div>
+							</div>
+							<p class="project-card__desc">S3-compatible API backed by Google Drive. A single Go binary pools several Drive accounts, keeps object metadata in SQLite and ships with a web panel.</p>
+							<div class="project-meta"><span class="status status--oss">OSS</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/redstone-md/mosh-flutter" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/mosh.webp">
+							<div class="project-card__main">
+								<h3>Mosh</h3>
+								<div class="project-tags"><span class="project-tag">Flutter</span><span class="project-tag">Rust</span><span class="project-tag">OpenMLS</span></div>
+							</div>
+							<p class="project-card__desc">Desktop-first decentralized messenger on the Moss runtime, with private 1:1 chats built around OpenMLS, tracker-based discovery and fingerprints confirmed out of band.</p>
+							<div class="project-meta"><span class="status status--wip">WIP</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://redstone.md/projects/owork365" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/trellis.webp">
+							<div class="project-card__main">
+								<h3>Trellis</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">tRPC</span><span class="project-tag">Prisma</span><span class="project-tag">PostgreSQL</span></div>
+							</div>
+							<p class="project-card__desc">Field-service platform where dispatchers plan visits on a Gantt schedule and technicians fill in forms, collect signatures and generate PDF reports from a mobile portal.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://redstone.md/projects/balansear" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/balansear.webp">
+							<div class="project-card__main">
+								<h3>Balansear</h3>
+								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">DNS</span><span class="project-tag">Geo-routing</span></div>
+							</div>
+							<p class="project-card__desc">Authoritative DNS that answers with a healthy server picked by the client's ASN and location, and keeps cached answers apart for each client network.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://redstone.md/projects/crooked-arm-s-tma" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/reed.webp">
+							<div class="project-card__main">
+								<h3>Reed</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">Telegram Mini App</span><span class="project-tag">MongoDB</span></div>
+							</div>
+							<p class="project-card__desc">Telegram Mini App for customer support, with ticket queues, file sharing and live updates inside Telegram and an interface that follows the user's Telegram theme.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://t.me/axiome_ai_bot" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/axiome.webp">
+							<div class="project-card__main">
+								<h3>Axiome Chat</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">AI</span></div>
+							</div>
+							<p class="project-card__desc">Chat with Google Gemini that runs as a Next.js site and as a Telegram Web App, and takes payment in crypto.</p>
+							<div class="project-meta"><span class="status status--archived">Archived</span><span>2025<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://dev.cosymc.net/" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/cosymc.webp">
+							<div class="project-card__main">
+								<h3>CosyMC</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">GameDev</span></div>
+							</div>
+							<p class="project-card__desc">The web side of a Minecraft project: a portal tied into the game launcher, where players also manage their skins.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2025<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://eliasklarherz.eugenhergert.com/" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/elias.webp">
+							<div class="project-card__main">
+								<h3>Eugen Hergert</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">TypeScript</span><span class="project-tag">Docker</span></div>
+							</div>
+							<p class="project-card__desc">Personal website for a German children's book author, pre-rendered so search engines read it whole, with sections that reveal on scroll, served from Docker through a Cloudflare Tunnel.</p>
+							<div class="project-meta"><span class="status status--active">Active</span><span>2025<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://naturalis.beauty" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/naturalis.webp">
+							<div class="project-card__main">
+								<h3>Naturalis by Anastasiia</h3>
+								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">GSAP</span><span class="project-tag">i18n</span><span class="project-tag">Motion</span></div>
+							</div>
+							<p class="project-card__desc">Landing page in German and Russian for a cosmetics and wellness business, with a parallax hero, before-and-after comparisons and services that animate in as the page scrolls.</p>
+							<div class="project-meta"><span class="status status--archived">Archived</span><span>2025<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/redstone-md/moss" target="_blank" rel="noopener noreferrer">
+							<div class="project-card__main">
+								<h3>Moss</h3>
+								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">CGO</span><span class="project-tag">P2P</span><span class="project-tag">Noise</span></div>
+							</div>
+							<p class="project-card__desc">Embeddable P2P mesh core in Go that ships as a C library, with Noise-encrypted transport, tracker bootstrapping, scored pubsub and FFI examples for five languages.</p>
+							<div class="project-meta"><span class="status status--wip">WIP</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/redstone-md/shield" target="_blank" rel="noopener noreferrer">
+							<div class="project-card__main">
+								<h3>Shield</h3>
+								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">Telegram</span><span class="project-tag">AI</span><span class="project-tag">Lua</span></div>
+							</div>
+							<p class="project-card__desc">Self-hosted Telegram moderation and anti-spam bot. Fast local checks score every message, harder cases go on to LLM and vision models, and Lua plugins add project-specific rules.</p>
+							<div class="project-meta"><span class="status status--oss">OSS</span><span>2026<span class="project-role"> · Team</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/ForeverInLaw/ForeverLaw-Escrow/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card__main">
+								<h3>ForeverLaw Escrow</h3>
+								<div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">MySQL</span></div>
+							</div>
+							<p class="project-card__desc">Escrow bot that holds a payment between two people until their deal closes, and takes Telegram Stars, crypto or Bitpapa.</p>
+							<div class="project-meta"><span class="status status--oss">OSS</span><span>2025<span class="project-role"> · Client</span></span></div>
+						</a>
+					</li>
+					<li>
+						<a class="project-card" href="https://github.com/ForeverInLaw/whispertocode" target="_blank" rel="noopener noreferrer">
+							<div class="project-card__main">
+								<h3>WhisperToCode</h3>
+								<div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Automation</span><span class="project-tag">Speech Recognition</span><span class="project-tag">ML/AI</span></div>
+							</div>
+							<p class="project-card__desc">Cross-platform push-to-talk dictation: hold a key, speak, and a speech-to-text model types the words into whichever input has focus, in several languages.</p>
+							<div class="project-meta"><span class="status status--oss">OSS</span><span>2025<span class="project-role"> · Solo</span></span></div>
+						</a>
+					</li>
+				</ul>
+				<!-- Phones open on the projects with a picture; this brings in the
+				     rest (works-more.js). -->
+				<button class="works__more" type="button" hidden></button>
+				<!-- Desktop stage beside the list (project-stage.js). It repeats the
+				     hovered row for sighted pointer users; the list stays the content. -->
+				<a class="project-stage" id="project-stage" aria-hidden="true" tabindex="-1" target="_blank" rel="noopener noreferrer" hidden>
+					<div class="project-stage__frame">
+						<div class="project-stage__shots"></div>
+						<p class="project-stage__poster"><span></span></p>
+					</div>
+					<div class="project-stage__info">
+						<p class="project-stage__title"></p>
+						<p class="project-stage__desc"></p>
+						<div class="project-tags"></div>
+					</div>
+					<!-- The way out, as one more row level with the last of the index. -->
+					<div class="project-stage__foot">
+						<p class="project-stage__meta"></p>
+					</div>
+				</a>
 				</div>
 			</section>
 
-		</main>
-	</div>
-
-	<div class="project-preview-modal" id="project-preview-modal" aria-hidden="true">
-		<div class="project-preview-shell">
-			<div class="preview-browser">
-				<div class="preview-browser-bar">
-					<div class="preview-window-dots" aria-hidden="true">
-						<span></span>
-						<span></span>
-						<span></span>
+			<!-- Everything after the works: on desktop it rises over them as one
+			     sheet (works-scroll.js). -->
+			<div class="works__sheet">
+			<section class="grind" aria-labelledby="grind-title">
+				<header class="works__head">
+					<h2 id="grind-title">On GitHub</h2>
+					<p class="works__count" id="grind-total">Last 12 months</p>
+				</header>
+				<p class="grind__sentence" id="grind-sentence">Counting commits&hellip;</p>
+				<div class="grind__body">
+					<div class="heatmap">
+						<div class="heatmap__scroll">
+							<div class="heatmap__months" id="heatmap-months" aria-hidden="true"></div>
+							<div class="heatmap__grid" id="heatmap" role="img" aria-label="Contribution heatmap"></div>
+						</div>
+						<p class="heatmap__tip" id="heatmap-tip" aria-hidden="true"></p>
 					</div>
-					<p class="preview-domain" id="preview-domain">Preview</p>
+					<div class="pushes">
+						<h3 class="grind__label">Latest pushes</h3>
+						<ol class="pushes__list" id="recent-pushes"></ol>
+					</div>
+					<div class="grind__notes">
+						<p class="grind__records" id="grind-records"></p>
+						<!-- The latest public commits; shown once there are any. -->
+						<div class="commits" id="commit-log" hidden>
+							<h3 class="grind__label">Latest commits</h3>
+							<ol class="commits__list" id="latest-commits"></ol>
+						</div>
+					</div>
+					<!-- Commits by hour of the day (day-dial.js); shown once there are any. -->
+					<div class="dial" id="day-dial" hidden>
+						<h3 class="grind__label">Around the clock</h3>
+						<div class="dial__face">
+							<svg class="dial__plot" viewBox="0 0 280 280" role="img" aria-label="Commits by hour of the day"></svg>
+							<p class="dial__readout" aria-hidden="true">
+								<span class="dial__hour"></span>
+								<strong class="dial__count"></strong>
+								<span>commits</span>
+							</p>
+						</div>
+						<p class="dial__note"></p>
+					</div>
 				</div>
-				<div class="preview-image-wrapper">
-					<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" id="preview-image" loading="lazy" decoding="async">
-					<div class="preview-image-shade" aria-hidden="true"></div>
-					<div class="preview-image-empty">Preview unavailable</div>
-				</div>
+			</section>
+
+			<footer class="site-footer">
+				<p>&copy; <span id="year"></span> ForeverInLaw</p>
+			</footer>
 			</div>
-			<div class="preview-info">
-				<p class="preview-eyebrow">Project snapshot</p>
-				<h3 id="preview-title"></h3>
-				<p id="preview-desc"></p>
-				<div class="preview-tags" id="preview-tags"></div>
-			</div>
-		</div>
+		</main>
 	</div>
 
 	<script>
 		document.getElementById('year').textContent = new Date().getFullYear();
 
-		const obfuscatedEmailLink = document.querySelector('.link-card.email[data-user][data-host][data-tld]');
-		if (obfuscatedEmailLink) {
-			obfuscatedEmailLink.addEventListener('click', function (event) {
-				event.preventDefault();
-				const user = this.dataset.user;
-				const host = this.dataset.host;
-				const tld = this.dataset.tld;
-				if (!user || !host || !tld) return;
-				const mailto = 'mailto:' + user + '@' + host + '.' + tld;
-				this.href = mailto;
-				window.location.href = mailto;
-			});
-		}
+		// Each row's place in the cascade the works list comes in by (works.css).
+		// Set here, ahead of the first paint: set later, it would move the delays
+		// of rows already on their way in.
+		document.querySelectorAll('.project-list > li').forEach((row, index) => {
+			row.style.setProperty('--i', String(index));
+		});
 	</script>
-
 </body>
 
 </html>

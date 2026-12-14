@@ -1,0 +1,42 @@
+[
+  {
+    "id": "0Ne5hkctsl5Iw7qelG880O",
+    "name": "Wave 🌊/Hardwave",
+    "description": "Genre characterized by atmospheric melodies and harmonies, melodic and heavy bass and chopped vocal samples",
+    "url": "https://open.spotify.com/playlist/0Ne5hkctsl5Iw7qelG880O",
+    "image": "assets/playlists/0Ne5hkctsl5Iw7qelG880O.jpg",
+    "tracks": 202
+  },
+  {
+    "id": "1rJx32q5gJBlErYiNY4MEW",
+    "name": "dissociating in sorrow",
+    "description": "Grustno (sad)(smutno)",
+    "url": "https://open.spotify.com/playlist/1rJx32q5gJBlErYiNY4MEW",
+    "image": "assets/playlists/1rJx32q5gJBlErYiNY4MEW.jpg",
+    "tracks": 306
+  },
+  {
+    "id": "2hiCOKHVrOR6C3DlZu8YSR",
+    "name": "Raz'ebalovo",
+    "description": "energetic, mostly DnB",
+    "url": "https://open.spotify.com/playlist/2hiCOKHVrOR6C3DlZu8YSR",
+    "image": "assets/playlists/2hiCOKHVrOR6C3DlZu8YSR.jpg",
+    "tracks": 191
+  },
+  {
+    "id": "4CdR4U4H0mNVN71laSoK02",
+    "name": "Witch House",
+    "description": "Genre that aesthetically employs occult and gothic-inspired themes",
+    "url": "https://open.spotify.com/playlist/4CdR4U4H0mNVN71laSoK02",
+    "image": "assets/playlists/4CdR4U4H0mNVN71laSoK02.jpg",
+    "tracks": 123
+  },
+  {
+    "id": "0BSI9m9B0hXR4MZyIM8El3",
+    "name": "Breakcore ",
+    "description": "Genre characterized by very complex and intricate breakbeats and a wide palette of sampling sources played at high tempos",
+    "url": "https://open.spotify.com/playlist/0BSI9m9B0hXR4MZyIM8El3",
+    "image": "assets/playlists/0BSI9m9B0hXR4MZyIM8El3.jpg",
+    "tracks": 160
+  }
+]

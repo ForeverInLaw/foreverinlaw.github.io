@@ -6,10 +6,16 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test \"js/**/*.test.js\""
+    "test": "node --test \"js/**/*.test.js\"",
+    "og": "node scripts/og.mjs",
+    "icons": "node scripts/icons.mjs",
+    "fills": "node scripts/shot-fills.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.62.0",
     "vite": "^8.1.5"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4"
   }
 }

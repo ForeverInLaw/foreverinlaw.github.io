@@ -12,11 +12,6 @@ export default defineConfig({
         changeOrigin: true,
         rewrite: (p) => p.replace(/^\/api\/now-playing/, '/'),
       },
-      '/api/playlists': {
-        target: 'https://spotify-show-last-68db402e666c.herokuapp.com',
-        changeOrigin: true,
-        secure: true,
-      },
     },
   },
 });

@@ -1,71 +1,115 @@
 :root {
-    --bg: #1B1628;
-    --fg: #f0f0f2;
-    --muted: #88888d;
-    --card: rgba(255, 255, 255, 0.03);
-    --surface: rgba(255, 255, 255, 0.05);
-    --border: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(255, 255, 255, 0.2);
-    --accent: #f492f0;
-    --accent-ink: #f492f0;
-    --accent-glow: rgba(244, 146, 240, 0.4);
-    --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
-    --transition-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
-    /* Corner scale. A box nested inside another sets its radius to
-       calc(outer - gap) so the two curves stay concentric; picking a value by
-       eye is what makes nested corners look wrong. */
+    color-scheme: dark;
+
+    /* Ground and surfaces: a warm near-black page, one raised tone for the
+       bio column, one more for chips and cards sitting on it. */
+    --bg: #0c0b0a;
+    --panel: #141210;
+    --raised: #1e1b18;
+    --raised-hover: #292520;
+    --line: #27231e;
+
+    --fg: #f3efe8;
+    --muted: #a09a8f;
+    --accent: #f0ad52;
+    --on-accent: #0c0b0a;
+
+    /* The steps up to the accent: a day's or an hour's share of the work
+       (the heatmap, the dial). */
+    --heat-1: #3a2e1d;
+    --heat-2: #6b4f27;
+    --heat-3: #a97a37;
+
+    --font: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    /* Corner scale. A box nested in another uses calc(outer - gap) so the two
+       curves stay concentric. */
     --radius-xs: 6px;
-    --radius-sm: 8px;
+    --radius-sm: 10px;
     --radius-md: 12px;
     --radius-lg: 16px;
-    --radius-xl: 24px;
-    /* transitions.dev tokens - only the patterns this site actually uses.
-       Card resize: how long a box takes to tween between two sizes. */
-    --resize-dur: 300ms;
-    /* Text states swap */
-    --text-swap-dur: 200ms;
-    --text-swap-translate-y: 8px;
-    --text-swap-blur: 2px;
-    --text-swap-ease: ease-out;
-    /* Playlist swipe: how long a card takes to leave the stack. playlists.js
-       reads this back, so the two never drift apart. */
-    --stack-exit-dur: 400ms;
-    /* Icon swap */
-    --icon-swap-dur: 200ms;
-    --icon-swap-blur: 2px;
-    --icon-swap-start-scale: 0.25;
-    --icon-swap-ease: ease-in-out;
-    --noise-opacity: 0.07;
-    --github-brand: #ffffff;
-    --status-active: #4ade80;
-    --status-active-glow: rgba(74, 222, 128, 0.5);
-    --status-wip: #facc15;
-    --status-wip-glow: rgba(250, 204, 21, 0.45);
-    --status-oss: #38bdf8;
-    --status-oss-glow: rgba(56, 189, 248, 0.5);
-    --status-archived: var(--muted);
-    --status-archived-opacity: 0.7;
-}
+    --radius-xl: 22px;
 
-:root[data-theme="light"] {
-    --bg: #D7C9F0;
-    --fg: #111111;
-    --muted: #5a5660;
-    --card: rgba(0, 0, 0, 0.03);
-    --surface: rgba(0, 0, 0, 0.05);
-    --border: rgba(0, 0, 0, 0.06);
-    --border-hover: rgba(0, 0, 0, 0.15);
-    --accent: #d04ec5;
-    --accent-ink: #8f2784;
-    --accent-glow: rgba(208, 78, 197, 0.3);
-    --noise-opacity: 0.05;
-    --github-brand: #1d1d1f;
-    --status-active: #16a34a;
-    --status-active-glow: rgba(22, 163, 74, 0.4);
-    --status-wip: #ca8a04;
-    --status-wip-glow: rgba(202, 138, 4, 0.4);
-    --status-oss: #0284c7;
-    --status-oss-glow: rgba(2, 132, 199, 0.4);
-    --status-archived: var(--muted);
-    --status-archived-opacity: 0.7;
+    --bio-width: clamp(340px, 30vw, 440px);
+    /* How much of the bio column's gradient shows over its panel. Any more
+       and the muted text falls under 4.5:1 on the gradient's lightest tone. */
+    --glow-opacity: 0.45;
+
+    /* Motion: the transitions.dev scale, as far as this site uses it. A value
+       is picked by what the motion is (a text swap, a reveal), never by which
+       number happens to be close. */
+    --duration-stagger: 40ms;
+    --duration-micro: 80ms;
+    --duration-quick: 150ms;
+    --duration-fast: 250ms;
+    --duration-slow: 400ms;
+    --duration-very-slow: 500ms;
+    --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in-out: ease-in-out;
+    --ease-out: ease-out;
+    --ease-bounce: cubic-bezier(0.34, 1.36, 0.64, 1);
+    --ease-bounce-strong: cubic-bezier(0.34, 3.85, 0.64, 1);
+    --distance-micro: 4px;
+    --distance-medium: 12px;
+    --blur-small: 2px;
+
+    /* The patterns built on that scale. */
+    --resize-dur: 300ms;
+    --resize-ease: var(--ease-smooth-out);
+    --text-swap-dur: var(--duration-quick);
+    --text-swap-translate-y: var(--distance-micro);
+    --text-swap-blur: var(--blur-small);
+    --text-swap-ease: var(--ease-in-out);
+    --text-soft-dur: 200ms;
+    --text-soft-blur: var(--blur-small);
+    --text-soft-ease: var(--ease-in-out);
+    --icon-swap-dur: var(--duration-fast);
+    --icon-swap-blur: var(--blur-small);
+    --icon-swap-start-scale: 0.25;
+    --icon-swap-ease: var(--ease-in-out);
+    /* Lines rising in one after another: the works list. */
+    --stagger-dur: var(--duration-very-slow);
+    --stagger-distance: var(--distance-medium);
+    --stagger-stagger: var(--duration-stagger);
+    --stagger-ease: var(--ease-smooth-out);
+    /* Loaded content taking a placeholder's place. */
+    --reveal-dur: var(--duration-slow);
+    --reveal-blur: var(--blur-small);
+    --reveal-ease: var(--ease-in-out);
+    /* A dot popping onto what it marks, and leaving it quicker. */
+    --badge-pop-dur: var(--duration-very-slow);
+    --badge-pop-close-dur: 180ms;
+    --badge-fade-dur: var(--duration-slow);
+    --badge-fade-close-dur: 180ms;
+    --badge-blur: var(--blur-small);
+    --badge-pop-ease: var(--ease-bounce);
+    --badge-close-ease: cubic-bezier(0.4, 0, 0.2, 1);
+    /* Tooltips come in quickly, after a beat, and leave at once; one already
+       showing travels to the next thing it is asked about. */
+    --tt-in-dur: var(--duration-quick);
+    --tt-out-dur: 50ms;
+    --tt-delay: var(--duration-micro);
+    --tt-scale: 0.98;
+    --tt-ease: var(--ease-out);
+    --tt-move-dur: 160ms;
+    --tt-move-ease: var(--ease-smooth-out);
+    /* A row leaning toward the pointer: the tile under it lifts and grows,
+       the ones beside it by this much less for each step away, and the row
+       springs back when it is let go. */
+    --lean-lift: -4px;
+    --lean-grow: 0.05;
+    --lean-falloff: 0.45;
+    --lean-dur: 320ms;
+    --lean-ease: var(--ease-smooth-out);
+    --lean-return-ease: var(--ease-bounce-strong);
+    /* A tile sinking under a press and coming back up. */
+    --press-scale: 0.94;
+    --press-dur: 160ms;
+    --press-ease: var(--ease-bounce);
+
+    --status-active: #8ccf8f;
+    --status-wip: #e4d77a;
+    --status-oss: #86b9dc;
+    --status-archived: #8b867d;
+    --spotify: #1ed760;
 }

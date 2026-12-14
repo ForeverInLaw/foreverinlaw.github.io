@@ -1,6 +1,7 @@
-// Shared plumbing for the two sections that render data from a remote API
-// (spotify.js, playlists.js). Both interpolate remote strings into markup, so
-// escaping and URL safety are decided here once rather than per module.
+// Shared plumbing for the two sections that render Spotify's data: spotify.js
+// from a remote API, playlists.js from a file a script keeps fresh. Both
+// interpolate remote strings into markup, so escaping and URL safety are
+// decided here once rather than per module.
 
 const HTML_ENTITIES = {
     '&': '&amp;',

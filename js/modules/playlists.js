@@ -1,200 +1,54 @@
-import { apiEndpoint, escapeHtml, fetchJson, safeUrl } from './remote.js';
-import { isCompact } from './viewport.js';
+import { escapeHtml, fetchJson, safeUrl } from './remote.js';
+import { swapText } from './text-swap.js';
+import { attachPlaylistPeek } from './playlist-peek.js';
 
-const PLAYLISTS_API = apiEndpoint(
-    '/api/playlists',
-    'https://spotify-show-last-68db402e666c.herokuapp.com/api/playlists'
-);
+// Written every few hours by scripts/playlists.mjs, covers included: the page
+// reads its own files and asks Spotify for nothing. The names, descriptions
+// and links in it are still Spotify's words, so they are escaped like any
+// remote string; the cover paths are the script's own.
+const DATA_URL = 'assets/playlists.json';
 
-// Matches --stack-exit-dur; only used if the custom property goes missing.
-const EXIT_DUR_FALLBACK = 400;
-
-const exitDuration = () => parseFloat(
-    getComputedStyle(document.documentElement).getPropertyValue('--stack-exit-dur')
-) || EXIT_DUR_FALLBACK;
-
-function initPlaylistStack(container) {
-    const items = Array.from(container.children);
-    if (items.length === 0) return;
-
-    let current = 0;
-    let touchStartX = 0;
-    let touchStartY = 0;
-    let touchDeltaX = 0;
-    let isSwiping = false;
-
-    const dotsWrapper = document.createElement('div');
-    dotsWrapper.className = 'stack-dots';
-    items.forEach((_, i) => {
-        const dot = document.createElement('button');
-        dot.className = 'stack-dot';
-        dot.setAttribute('aria-label', `Playlist ${i + 1}`);
-        dot.addEventListener('click', () => goTo(i));
-        dotsWrapper.appendChild(dot);
-    });
-    container.parentNode.appendChild(dotsWrapper);
-    const dots = dotsWrapper.querySelectorAll('.stack-dot');
-
-    function updateHeight() {
-        const activeItem = items[current];
-        if (activeItem) {
-            container.style.height = activeItem.offsetHeight + 'px';
-        }
-    }
-
-    function applyStack() {
-        items.forEach((item, i) => {
-            item.classList.remove('stack-active', 'stack-next', 'stack-after', 'stack-hidden', 'stack-exit-left', 'stack-exit-right');
-
-            const offset = ((i - current) + items.length) % items.length;
-            if (offset === 0) {
-                item.classList.add('stack-active');
-            } else if (offset === 1) {
-                item.classList.add('stack-next');
-            } else if (offset === 2) {
-                item.classList.add('stack-after');
-            } else {
-                item.classList.add('stack-hidden');
-            }
-        });
-        dots.forEach((dot, i) => dot.classList.toggle('is-active', i === current));
-        updateHeight();
-    }
-
-    function goTo(index, direction) {
-        if (index === current) return;
-        const exitClass = direction === 'right' ? 'stack-exit-right' : 'stack-exit-left';
-        const exitingItem = items[current];
-
-        exitingItem.classList.remove('stack-active');
-        exitingItem.classList.add(exitClass);
-
-        current = index;
-
-        items.forEach((item, i) => {
-            if (item === exitingItem) return;
-            item.classList.remove('stack-active', 'stack-next', 'stack-after', 'stack-hidden');
-            const offset = ((i - current) + items.length) % items.length;
-            if (offset === 0) item.classList.add('stack-active');
-            else if (offset === 1) item.classList.add('stack-next');
-            else if (offset === 2) item.classList.add('stack-after');
-            else item.classList.add('stack-hidden');
-        });
-        dots.forEach((dot, i) => dot.classList.toggle('is-active', i === current));
-        updateHeight();
-
-        setTimeout(() => {
-            exitingItem.classList.remove(exitClass);
-            const offset = ((items.indexOf(exitingItem) - current) + items.length) % items.length;
-            if (offset === 1) exitingItem.classList.add('stack-next');
-            else if (offset === 2) exitingItem.classList.add('stack-after');
-            else exitingItem.classList.add('stack-hidden');
-        }, exitDuration());
-    }
-
-    function next() { goTo((current + 1) % items.length, 'left'); }
-    function prev() { goTo((current - 1 + items.length) % items.length, 'right'); }
-
-    container.addEventListener('touchstart', (e) => {
-        touchStartX = e.touches[0].clientX;
-        touchStartY = e.touches[0].clientY;
-        touchDeltaX = 0;
-        isSwiping = false;
-    }, { passive: true });
-
-    container.addEventListener('touchmove', (e) => {
-        touchDeltaX = e.touches[0].clientX - touchStartX;
-        const deltaY = Math.abs(e.touches[0].clientY - touchStartY);
-        if (!isSwiping && Math.abs(touchDeltaX) > 15 && Math.abs(touchDeltaX) > deltaY) {
-            isSwiping = true;
-        }
-    }, { passive: true });
-
-    container.addEventListener('touchend', () => {
-        if (isSwiping && Math.abs(touchDeltaX) > 50) {
-            if (touchDeltaX < 0) next();
-            else prev();
-        }
-        isSwiping = false;
-    }, { passive: true });
-
-    items.forEach(item => {
-        item.addEventListener('click', (e) => {
-            if (!item.classList.contains('stack-active')) {
-                e.preventDefault();
-                e.stopPropagation();
-            }
-        });
-    });
-
-    applyStack();
-}
-
+/**
+ * Renders the playlists as a row of covers in the bio column. The covers are
+ * too small to carry their names; hovering, focusing or tapping one opens a
+ * window with its name and description (playlist-peek.js).
+ *
+ * The row is built off-screen and swaps in for the ghost tiles once every
+ * cover has decoded.
+ */
 export async function initPlaylists() {
     const container = document.getElementById('playlists-container');
+    const caption = document.getElementById('playlists-caption');
     if (!container) return;
 
+    // An answer that is not the list it should be fails the same way as no
+    // answer at all: the row is built inside the same try.
+    let playlists;
+    const row = document.createElement('ul');
     try {
-        const playlists = await fetchJson(PLAYLISTS_API);
-
-        container.innerHTML = playlists.map(playlist => {
-            const image = escapeHtml(safeUrl(playlist.image));
-            const name = escapeHtml(playlist.name);
+        playlists = await fetchJson(DATA_URL);
+        row.innerHTML = playlists.map((playlist, index) => {
+            const name = escapeHtml(playlist.name.trim());
             return `
-            <li>
-                <a class="playlist-card" href="${escapeHtml(safeUrl(playlist.url))}" target="_blank" rel="noopener noreferrer">
-                    <div class="vinyl-wrapper">
-                        <div class="vinyl-record">
-                            <div class="vinyl-rotator">
-                                <div class="vinyl-label" data-image="${image}"></div>
-                            </div>
-                        </div>
-                        <div class="playlist-cover-art">
-                            <img src="${image}" alt="${name}" loading="lazy" />
-                        </div>
-                    </div>
-                    <div class="playlist-content">
-                        <span class="playlist-meta">${escapeHtml(playlist.tracks)} Tracks</span>
-                        <div class="playlist-header">
-                            <h3>${name}</h3>
-                        </div>
-                        <p class="playlist-description">${escapeHtml(playlist.description || 'A curated Spotify playlist.')}</p>
-                    </div>
+            <li style="--i: ${index}">
+                <a class="playlist" href="${escapeHtml(safeUrl(playlist.url))}" target="_blank" rel="noopener noreferrer"
+                    aria-label="${name}, ${escapeHtml(playlist.tracks)} tracks">
+                    <img src="${escapeHtml(playlist.image)}" alt="" decoding="async">
                 </a>
             </li>`;
         }).join('');
-
-        // Apply the vinyl-label art via the CSSOM (avoids CSS url() injection from remote data)
-        container.querySelectorAll('.vinyl-label[data-image]').forEach(el => {
-            const src = (el.getAttribute('data-image') || '').replace(/["\\]/g, '');
-            if (src) el.style.backgroundImage = `url("${src}")`;
-        });
-
-        if (isCompact()) {
-            initPlaylistStack(container);
-        } else {
-            const cards = container.querySelectorAll('.playlist-card');
-            cards.forEach(card => {
-                card.addEventListener('click', (e) => {
-                    if (!isCompact()) return;
-                    e.preventDefault();
-                    if (card.classList.contains('is-active')) return;
-                    const url = card.href;
-                    cards.forEach(c => c.classList.remove('is-active'));
-                    card.classList.add('is-active');
-                    setTimeout(() => {
-                        window.open(url, '_blank');
-                        setTimeout(() => card.classList.remove('is-active'), 100);
-                    }, 1000);
-                });
-            });
-        }
-
-        if (typeof ScrollTrigger !== 'undefined') {
-            ScrollTrigger.refresh();
-        }
     } catch (error) {
         console.error('Error loading playlists:', error);
-        container.innerHTML = '<p style="color: var(--muted); padding: 20px;">Unable to load playlists at the moment.</p>';
+        container.innerHTML = '<li class="playlists__error">Playlists are unavailable right now.</li>';
+        return;
     }
+
+    // Detached images still load (no lazy loading here, or they never would);
+    // a broken cover just shows its tile colour instead of holding up the row.
+    await Promise.allSettled(Array.from(row.querySelectorAll('img'), (img) => img.decode()));
+    container.classList.add('is-ready');
+    container.replaceChildren(...row.children);
+
+    attachPlaylistPeek(container, playlists);
+    swapText(caption, 'Playlists on Spotify');
 }
