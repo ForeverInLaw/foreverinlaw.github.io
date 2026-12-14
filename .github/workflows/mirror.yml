@@ -1,9 +1,11 @@
 name: Mirror me
 
-# x.c0.md serves the same page as zaebal.dev. This copies every tracked file
-# from ForeverInLaw/me over this repo, except the paths that belong here:
-# img/ (the bar's QR menu), CNAME and .github/. The stats and playlist data
-# arrive with the copy, since me's own workflow keeps them fresh.
+# x.c0.md serves the same page as zaebal.dev. This copies the site from
+# ForeverInLaw/me over this repo. Excluded paths are neither copied nor
+# deleted: img/ (the bar's QR menu) and CNAME belong here, and dot-paths
+# (.github, .claude, ...), plans/, PRODUCT.md and scripts/ are me's dev
+# tooling. The stats and playlist data arrive with the copy, since me's own
+# workflow keeps them fresh.
 
 on:
   schedule:
@@ -31,8 +33,9 @@ jobs:
       - name: Copy me over this repo
         run: |
           set -eu
-          git rm -rq --ignore-unmatch -- . ':!img' ':!CNAME' ':!.github'
-          git -C .mirror-src archive HEAD -- . ':!img' ':!CNAME' ':!.github' | tar -x
+          keep=(':!img' ':!CNAME' ':!.*' ':!plans' ':!PRODUCT.md' ':!scripts')
+          git rm -rq --ignore-unmatch -- . "${keep[@]}"
+          git -C .mirror-src archive HEAD -- . "${keep[@]}" | tar -x
           echo "SRC_SHA=$(git -C .mirror-src rev-parse --short HEAD)" >> "$GITHUB_ENV"
           rm -rf .mirror-src
 
