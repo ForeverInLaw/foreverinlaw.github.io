@@ -1,7 +1,7 @@
 {
   "totals": {
-    "contributions": 12986,
-    "commits": 11572,
+    "contributions": 12992,
+    "commits": 11578,
     "pullRequests": 767,
     "issues": 398,
     "repos": 91
@@ -375,15 +375,22 @@
       33,
       24,
       71,
-      38,
-      0
+      40,
+      4
     ]
   },
   "recent": [
     {
+      "name": "Rxflex/BedolagaBD",
+      "url": "https://github.com/Rxflex/BedolagaBD",
+      "pushedAt": "2026-12-16T02:37:48Z",
+      "language": "Python",
+      "color": "#3572A5"
+    },
+    {
       "name": "redstone-md/mosh-flutter",
       "url": "https://github.com/redstone-md/mosh-flutter",
-      "pushedAt": "2026-12-15T22:21:41Z",
+      "pushedAt": "2026-12-16T02:15:55Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -407,22 +414,15 @@
       "pushedAt": "2026-12-15T21:07:42Z",
       "language": "Go",
       "color": "#00ADD8"
-    },
-    {
-      "name": "Rxflex/BedolagaBD",
-      "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-15T02:38:11Z",
-      "language": "Python",
-      "color": "#3572A5"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
-      768,
+      770,
       674,
       670,
-      553,
+      555,
       545,
       436,
       349,
@@ -442,45 +442,45 @@
       695,
       600,
       708,
-      872
+      874
     ]
   },
   "commits": [
     {
       "repo": "redstone-md/mosh-flutter",
-      "message": "Merge pull request #279 from redstone-md/feat/scene-cli",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/11ea4e9950cd622c831acdc77759d6122628b016",
-      "at": "2026-12-15T22:04:19Z"
-    },
-    {
-      "repo": "redstone-md/moss",
-      "message": "Merge pull request #52 from redstone-md/ci/gofmt-vet",
-      "url": "https://github.com/redstone-md/moss/commit/87c555a8221a25ea90b7c211acb2a190119edcea",
-      "at": "2026-12-15T22:04:16Z"
+      "message": "Merge pull request #281 from redstone-md/fix/address-crash-consistency",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/41ef0123b1829e19d3c1abd4112cc366a0b2c19d",
+      "at": "2026-12-16T02:15:51Z"
     },
     {
       "repo": "redstone-md/mosh-flutter",
-      "message": "fix(scripts): scenes resolve packages again after the pubspec changes",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/d21d2771bb79ebe95c8aa486aa9cca3311646e6d",
-      "at": "2026-12-15T21:20:11Z"
+      "message": "Merge pull request #280 from redstone-md/fix/atomic-json-setting",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/7d8ed2bbf90f239071e1034a10bcd36208f77b5f",
+      "at": "2026-12-16T02:15:40Z"
     },
     {
       "repo": "redstone-md/mosh-flutter",
-      "message": "fix(scripts): a scene diff leaves no pairs of an earlier comparison",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/86633080b047d4c1affd80eed0799e723471b32b",
-      "at": "2026-12-15T21:19:23Z"
+      "message": "fix(core): write a setting beside its file under this process's id",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/e8c607915677c9a2c6cb1ac31650b32b453fc960",
+      "at": "2026-12-15T23:34:30Z"
     },
     {
       "repo": "redstone-md/mosh-flutter",
-      "message": "fix(scripts): the doctor counts only this system's Moss library",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/30407231b7ba07e2ccfd0bb0f84035a04b030393",
-      "at": "2026-12-15T21:15:39Z"
+      "message": "test(core): compare queued wake rotations with their addresses",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/eb946224139b1f487b18bd2c6fbff5f11a08df64",
+      "at": "2026-12-15T23:33:21Z"
     },
     {
-      "repo": "redstone-md/MossSpore",
-      "message": "Merge pull request #9 from redstone-md/fix/makefile-build-path",
-      "url": "https://github.com/redstone-md/MossSpore/commit/9cf5e841077ea637c8d520e957f16d1cfcdb4e43",
-      "at": "2026-12-15T21:07:39Z"
+      "repo": "redstone-md/mosh-flutter",
+      "message": "fix(core): keep a contact address in memory as storage has it",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/7f1117fc433bd2ae97e5788e395b0e4434b05289",
+      "at": "2026-12-15T22:21:39Z"
+    },
+    {
+      "repo": "redstone-md/mosh-flutter",
+      "message": "fix(core): a saved setting replaces its file whole",
+      "url": "https://github.com/redstone-md/mosh-flutter/commit/32897d7645eeb942fefec607aabbf96ce9841372",
+      "at": "2026-12-15T22:14:25Z"
     }
   ]
 }
