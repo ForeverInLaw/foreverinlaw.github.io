@@ -384,14 +384,14 @@
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-17T17:38:36Z",
-      "language": "TypeScript",
-      "color": "#3178c6"
+      "pushedAt": "2026-12-17T22:05:40Z",
+      "language": "Rust",
+      "color": "#dea584"
     },
     {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-17T16:47:01Z",
+      "pushedAt": "2026-12-17T18:10:16Z",
       "language": "Rust",
       "color": "#dea584"
     },
