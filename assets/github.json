@@ -382,9 +382,16 @@
   },
   "recent": [
     {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-17T17:38:36Z",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-17T09:28:29Z",
+      "pushedAt": "2026-12-17T16:47:01Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -408,13 +415,6 @@
       "pushedAt": "2026-12-17T02:37:09Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/volt.rs",
-      "url": "https://github.com/redstone-md/volt.rs",
-      "pushedAt": "2026-12-16T22:23:08Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
