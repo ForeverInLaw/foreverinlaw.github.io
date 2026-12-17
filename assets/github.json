@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 12992,
-    "commits": 11578,
-    "pullRequests": 767,
+    "contributions": 12963,
+    "commits": 11536,
+    "pullRequests": 754,
     "issues": 398,
-    "repos": 91
+    "repos": 89
   },
   "calendar": {
     "start": "2025-12-14",
@@ -230,11 +230,11 @@
       8,
       10,
       7,
-      3,
-      14,
+      2,
+      13,
       1,
-      49,
-      37,
+      44,
+      35,
       41,
       39,
       33,
@@ -340,7 +340,7 @@
       332,
       88,
       81,
-      70,
+      50,
       76,
       123,
       23,
@@ -381,6 +381,20 @@
   },
   "recent": [
     {
+      "name": "redstone-md/veil",
+      "url": "https://github.com/redstone-md/veil",
+      "pushedAt": "2026-12-16T20:35:29Z",
+      "language": "Go",
+      "color": "#00ADD8"
+    },
+    {
+      "name": "redstone-md/volt.rs",
+      "url": "https://github.com/redstone-md/volt.rs",
+      "pushedAt": "2026-12-16T18:00:10Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
       "pushedAt": "2026-12-16T02:37:48Z",
@@ -395,23 +409,9 @@
       "color": "#dea584"
     },
     {
-      "name": "redstone-md/volt.rs",
-      "url": "https://github.com/redstone-md/volt.rs",
-      "pushedAt": "2026-12-15T22:11:45Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
       "name": "redstone-md/moss",
       "url": "https://github.com/redstone-md/moss",
       "pushedAt": "2026-12-15T22:04:20Z",
-      "language": "Go",
-      "color": "#00ADD8"
-    },
-    {
-      "name": "redstone-md/MossSpore",
-      "url": "https://github.com/redstone-md/MossSpore",
-      "pushedAt": "2026-12-15T21:07:42Z",
       "language": "Go",
       "color": "#00ADD8"
     }
@@ -420,28 +420,28 @@
     "timeZone": "CET",
     "counts": [
       770,
-      674,
       670,
-      555,
+      664,
+      545,
       545,
       436,
       349,
-      300,
+      299,
       186,
       147,
-      153,
-      146,
+      152,
+      145,
       120,
-      185,
-      347,
-      387,
-      504,
-      597,
-      621,
-      611,
-      695,
-      600,
-      708,
+      184,
+      346,
+      386,
+      497,
+      596,
+      619,
+      609,
+      694,
+      598,
+      707,
       874
     ]
   },
