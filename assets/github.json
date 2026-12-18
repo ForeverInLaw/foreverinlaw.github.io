@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 12965,
-    "commits": 11538,
-    "pullRequests": 754,
+    "contributions": 12987,
+    "commits": 11556,
+    "pullRequests": 757,
     "issues": 398,
-    "repos": 89
+    "repos": 90
   },
   "calendar": {
     "start": "2025-12-14",
@@ -369,7 +369,7 @@
       219,
       71,
       141,
-      39,
+      41,
       55,
       37,
       33,
@@ -378,21 +378,28 @@
       40,
       4,
       0,
-      2
+      22
     ]
   },
   "recent": [
     {
+      "name": "redstone-md/veil",
+      "url": "https://github.com/redstone-md/veil",
+      "pushedAt": "2026-12-18T19:39:53Z",
+      "language": "Go",
+      "color": "#00ADD8"
+    },
+    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-18T12:54:14Z",
+      "pushedAt": "2026-12-18T17:58:44Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-18T12:19:16Z",
+      "pushedAt": "2026-12-18T13:39:00Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -402,13 +409,6 @@
       "pushedAt": "2026-12-18T05:58:57Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/veil",
-      "url": "https://github.com/redstone-md/veil",
-      "pushedAt": "2026-12-17T09:27:16Z",
-      "language": "Go",
-      "color": "#00ADD8"
     },
     {
       "name": "redstone-md/relic",
@@ -438,12 +438,12 @@
       346,
       386,
       497,
-      596,
-      619,
-      609,
+      602,
+      624,
+      614,
       694,
       598,
-      707,
+      709,
       874
     ]
   },
