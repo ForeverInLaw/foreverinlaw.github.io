@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 12987,
-    "commits": 11556,
-    "pullRequests": 757,
+    "contributions": 13212,
+    "commits": 11779,
+    "pullRequests": 759,
     "issues": 398,
-    "repos": 90
+    "repos": 91
   },
   "calendar": {
     "start": "2025-12-14",
@@ -378,30 +378,31 @@
       40,
       4,
       0,
-      22
+      247,
+      0
     ]
   },
   "recent": [
     {
-      "name": "redstone-md/veil",
-      "url": "https://github.com/redstone-md/veil",
-      "pushedAt": "2026-12-18T19:39:53Z",
-      "language": "Go",
-      "color": "#00ADD8"
-    },
-    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-18T17:58:44Z",
+      "pushedAt": "2026-12-18T23:37:36Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-18T13:39:00Z",
+      "pushedAt": "2026-12-18T23:06:21Z",
       "language": "Rust",
       "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/veil",
+      "url": "https://github.com/redstone-md/veil",
+      "pushedAt": "2026-12-18T21:09:08Z",
+      "language": "Go",
+      "color": "#00ADD8"
     },
     {
       "name": "Rxflex/BedolagaBD",
@@ -438,51 +439,51 @@
       346,
       386,
       497,
-      602,
-      624,
-      614,
-      694,
-      598,
-      709,
+      700,
+      688,
+      643,
+      712,
+      611,
+      710,
       874
     ]
   },
   "commits": [
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "Merge pull request #281 from redstone-md/fix/address-crash-consistency",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/41ef0123b1829e19d3c1abd4112cc366a0b2c19d",
-      "at": "2026-12-16T02:15:51Z"
+      "repo": "redstone-md/veil",
+      "message": "Merge pull request #42 from redstone-md/release/v0.9.0",
+      "url": "https://github.com/redstone-md/veil/commit/490e0cf575331f62b2d0fb1eefde281222c1d192",
+      "at": "2026-12-18T21:09:03Z"
     },
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "Merge pull request #280 from redstone-md/fix/atomic-json-setting",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/7d8ed2bbf90f239071e1034a10bcd36208f77b5f",
-      "at": "2026-12-16T02:15:40Z"
+      "repo": "redstone-md/veil",
+      "message": "test(node): time redaction against its own scale",
+      "url": "https://github.com/redstone-md/veil/commit/b84d9071c6eed3077473fda017e384d2129bd22a",
+      "at": "2026-12-18T20:54:35Z"
     },
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "fix(core): write a setting beside its file under this process's id",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/e8c607915677c9a2c6cb1ac31650b32b453fc960",
-      "at": "2026-12-15T23:34:30Z"
+      "repo": "redstone-md/veil",
+      "message": "release: v0.9.0",
+      "url": "https://github.com/redstone-md/veil/commit/79056915bf8245a0845097ce2a27606b1f6e94f0",
+      "at": "2026-12-18T20:41:04Z"
     },
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "test(core): compare queued wake rotations with their addresses",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/eb946224139b1f487b18bd2c6fbff5f11a08df64",
-      "at": "2026-12-15T23:33:21Z"
+      "repo": "redstone-md/veil",
+      "message": "Merge pull request #40 from redstone-md/feat/installer-ssh-wizard",
+      "url": "https://github.com/redstone-md/veil/commit/d0665e5de56534d5d084539a1891fb717ea080dd",
+      "at": "2026-12-18T20:37:38Z"
     },
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "fix(core): keep a contact address in memory as storage has it",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/7f1117fc433bd2ae97e5788e395b0e4434b05289",
-      "at": "2026-12-15T22:21:39Z"
+      "repo": "redstone-md/veil",
+      "message": "Merge pull request #39 from redstone-md/fix/pr38-review",
+      "url": "https://github.com/redstone-md/veil/commit/11aa84d68229541fb0092033ab1500c7e8af0685",
+      "at": "2026-12-18T20:37:38Z"
     },
     {
-      "repo": "redstone-md/mosh-flutter",
-      "message": "fix(core): a saved setting replaces its file whole",
-      "url": "https://github.com/redstone-md/mosh-flutter/commit/32897d7645eeb942fefec607aabbf96ce9841372",
-      "at": "2026-12-15T22:14:25Z"
+      "repo": "redstone-md/veil",
+      "message": "Merge pull request #38 from redstone-md/feature/panel-redesign-multis…",
+      "url": "https://github.com/redstone-md/veil/commit/a2dca182750d5414c86bc2e4266703bf6ef17484",
+      "at": "2026-12-18T20:37:38Z"
     }
   ]
 }
