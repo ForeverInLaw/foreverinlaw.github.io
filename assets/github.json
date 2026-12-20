@@ -378,25 +378,25 @@
   },
   "recent": [
     {
-      "name": "Rxflex/BedolagaBD",
-      "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-20T02:33:18Z",
-      "language": "Python",
-      "color": "#3572A5"
-    },
-    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-19T22:37:56Z",
+      "pushedAt": "2026-12-20T10:33:02Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-19T04:25:26Z",
+      "pushedAt": "2026-12-20T10:02:28Z",
       "language": "Rust",
       "color": "#dea584"
+    },
+    {
+      "name": "Rxflex/BedolagaBD",
+      "url": "https://github.com/Rxflex/BedolagaBD",
+      "pushedAt": "2026-12-20T08:05:54Z",
+      "language": "Python",
+      "color": "#3572A5"
     },
     {
       "name": "redstone-md/veil",
