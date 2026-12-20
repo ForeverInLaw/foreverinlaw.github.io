@@ -7,15 +7,8 @@
     "repos": 91
   },
   "calendar": {
-    "start": "2025-12-14",
+    "start": "2025-12-21",
     "counts": [
-      0,
-      3,
-      0,
-      1,
-      9,
-      0,
-      3,
       2,
       1,
       2,
@@ -379,14 +372,22 @@
       4,
       0,
       247,
+      0,
       0
     ]
   },
   "recent": [
     {
+      "name": "Rxflex/BedolagaBD",
+      "url": "https://github.com/Rxflex/BedolagaBD",
+      "pushedAt": "2026-12-20T02:33:18Z",
+      "language": "Python",
+      "color": "#3572A5"
+    },
+    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-19T09:37:29Z",
+      "pushedAt": "2026-12-19T22:37:56Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -396,13 +397,6 @@
       "pushedAt": "2026-12-19T04:25:26Z",
       "language": "Rust",
       "color": "#dea584"
-    },
-    {
-      "name": "Rxflex/BedolagaBD",
-      "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-19T02:41:05Z",
-      "language": "Python",
-      "color": "#3572A5"
     },
     {
       "name": "redstone-md/veil",
@@ -422,27 +416,27 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      772,
-      670,
-      664,
+      771,
+      669,
+      663,
       545,
       545,
-      436,
+      434,
       349,
       299,
       186,
-      147,
+      145,
       152,
       145,
       120,
       184,
       346,
-      386,
-      497,
+      384,
+      495,
       700,
       688,
       643,
-      712,
+      711,
       611,
       710,
       874
