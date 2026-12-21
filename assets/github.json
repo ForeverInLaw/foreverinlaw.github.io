@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 13213,
-    "commits": 11779,
-    "pullRequests": 760,
-    "issues": 398,
-    "repos": 91
+    "contributions": 13239,
+    "commits": 11795,
+    "pullRequests": 763,
+    "issues": 404,
+    "repos": 93
   },
   "calendar": {
     "start": "2025-12-21",
@@ -373,14 +373,29 @@
       0,
       247,
       0,
-      1
+      28,
+      15
     ]
   },
   "recent": [
     {
+      "name": "ForeverInLaw/cosyVI",
+      "url": "https://github.com/ForeverInLaw/cosyVI",
+      "pushedAt": "2026-12-21T00:28:16Z",
+      "language": null,
+      "color": null
+    },
+    {
+      "name": "redstone-md/volt.rs",
+      "url": "https://github.com/redstone-md/volt.rs",
+      "pushedAt": "2026-12-20T23:40:53Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-20T10:33:02Z",
+      "pushedAt": "2026-12-20T23:22:50Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -397,27 +412,13 @@
       "pushedAt": "2026-12-20T08:05:54Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/veil",
-      "url": "https://github.com/redstone-md/veil",
-      "pushedAt": "2026-12-18T21:09:08Z",
-      "language": "Go",
-      "color": "#00ADD8"
-    },
-    {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-17T09:14:37Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
-      771,
-      669,
+      782,
+      671,
       663,
       545,
       545,
@@ -435,49 +436,49 @@
       495,
       700,
       688,
-      643,
-      711,
+      648,
+      719,
       611,
       710,
-      874
+      875
     ]
   },
   "commits": [
     {
-      "repo": "redstone-md/veil",
-      "message": "Merge pull request #42 from redstone-md/release/v0.9.0",
-      "url": "https://github.com/redstone-md/veil/commit/490e0cf575331f62b2d0fb1eefde281222c1d192",
-      "at": "2026-12-18T21:09:03Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "Merge pull request #1 from ForeverInLaw/docs/roadmap",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9b33a0f6b23ed717cd829b1f51e6200103d16819",
+      "at": "2026-12-21T00:28:12Z"
     },
     {
-      "repo": "redstone-md/veil",
-      "message": "test(node): time redaction against its own scale",
-      "url": "https://github.com/redstone-md/veil/commit/b84d9071c6eed3077473fda017e384d2129bd22a",
-      "at": "2026-12-18T20:54:35Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "docs: align the thousand-bot check between README and ADR 0004",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/e16005226f7de4bf6b7b14bd5d1e3052b7f36768",
+      "at": "2026-12-21T00:04:09Z"
     },
     {
-      "repo": "redstone-md/veil",
-      "message": "release: v0.9.0",
-      "url": "https://github.com/redstone-md/veil/commit/79056915bf8245a0845097ce2a27606b1f6e94f0",
-      "at": "2026-12-18T20:41:04Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "chore: ignore aislop session log",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/cfbc6e8be6c82a2099c8517d0fa67db308815ed4",
+      "at": "2026-12-20T23:50:04Z"
     },
     {
-      "repo": "redstone-md/veil",
-      "message": "Merge pull request #40 from redstone-md/feat/installer-ssh-wizard",
-      "url": "https://github.com/redstone-md/veil/commit/d0665e5de56534d5d084539a1891fb717ea080dd",
-      "at": "2026-12-18T20:37:38Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "docs: add project stack and rules for agents",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9fca5b3a9483e7dd2429461bbe7d1d87cb21aecf",
+      "at": "2026-12-20T23:49:48Z"
     },
     {
-      "repo": "redstone-md/veil",
-      "message": "Merge pull request #39 from redstone-md/fix/pr38-review",
-      "url": "https://github.com/redstone-md/veil/commit/11aa84d68229541fb0092033ab1500c7e8af0685",
-      "at": "2026-12-18T20:37:38Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "docs: add README with roadmap",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8e3b6701e68987e17b921a1efa85ba28aaa57e3c",
+      "at": "2026-12-20T23:49:47Z"
     },
     {
-      "repo": "redstone-md/veil",
-      "message": "Merge pull request #38 from redstone-md/feature/panel-redesign-multis…",
-      "url": "https://github.com/redstone-md/veil/commit/a2dca182750d5414c86bc2e4266703bf6ef17484",
-      "at": "2026-12-18T20:37:38Z"
+      "repo": "ForeverInLaw/cosyVI",
+      "message": "docs: record architecture decisions and glossary",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/1fdc99c5aab3d5cd2f17dd045388b1fcfb9506d6",
+      "at": "2026-12-20T23:49:47Z"
     }
   ]
 }
