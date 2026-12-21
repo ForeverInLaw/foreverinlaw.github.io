@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13239,
-    "commits": 11795,
-    "pullRequests": 763,
+    "contributions": 13273,
+    "commits": 11823,
+    "pullRequests": 769,
     "issues": 404,
     "repos": 93
   },
@@ -374,28 +374,35 @@
       247,
       0,
       28,
-      15
+      49
     ]
   },
   "recent": [
     {
-      "name": "ForeverInLaw/cosyVI",
-      "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-21T00:28:16Z",
-      "language": null,
-      "color": null
-    },
-    {
-      "name": "redstone-md/volt.rs",
-      "url": "https://github.com/redstone-md/volt.rs",
-      "pushedAt": "2026-12-20T23:40:53Z",
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-21T10:39:22Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-20T23:22:50Z",
+      "name": "Rxflex/BedolagaBD",
+      "url": "https://github.com/Rxflex/BedolagaBD",
+      "pushedAt": "2026-12-21T02:39:45Z",
+      "language": "Python",
+      "color": "#3572A5"
+    },
+    {
+      "name": "ForeverInLaw/cosyVI",
+      "url": "https://github.com/ForeverInLaw/cosyVI",
+      "pushedAt": "2026-12-21T02:35:15Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/volt.rs",
+      "url": "https://github.com/redstone-md/volt.rs",
+      "pushedAt": "2026-12-21T01:40:27Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -405,22 +412,15 @@
       "pushedAt": "2026-12-20T10:02:28Z",
       "language": "Rust",
       "color": "#dea584"
-    },
-    {
-      "name": "Rxflex/BedolagaBD",
-      "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-20T08:05:54Z",
-      "language": "Python",
-      "color": "#3572A5"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
       782,
+      676,
       671,
-      663,
-      545,
+      560,
       545,
       434,
       349,
@@ -446,39 +446,39 @@
   "commits": [
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #1 from ForeverInLaw/docs/roadmap",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9b33a0f6b23ed717cd829b1f51e6200103d16819",
-      "at": "2026-12-21T00:28:12Z"
+      "message": "Merge pull request #5 from ForeverInLaw/feat/overlay-player-position",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4a6e921ef26387893d731dccafb3ee7782132dba",
+      "at": "2026-12-21T02:35:10Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: align the thousand-bot check between README and ADR 0004",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/e16005226f7de4bf6b7b14bd5d1e3052b7f36768",
-      "at": "2026-12-21T00:04:09Z"
+      "message": "fix(client): keep the wait before a resize after painting has stopped",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/b3295978631f811baedf096c324f2eabe857bee7",
+      "at": "2026-12-21T02:34:31Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "chore: ignore aislop session log",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/cfbc6e8be6c82a2099c8517d0fa67db308815ed4",
-      "at": "2026-12-20T23:50:04Z"
+      "message": "docs: record that VODKA's panels show with the overlay",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/fe3ba586d6d807ded6e1d2b7c13f77038e20ef4c",
+      "at": "2026-12-21T02:30:57Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: add project stack and rules for agents",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9fca5b3a9483e7dd2429461bbe7d1d87cb21aecf",
-      "at": "2026-12-20T23:49:48Z"
+      "message": "docs: note how the overlay handles a resize of the layer's buffers",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4c43e8f167c547688ddd6e6873dda609c7134373",
+      "at": "2026-12-21T02:21:45Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: add README with roadmap",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8e3b6701e68987e17b921a1efa85ba28aaa57e3c",
-      "at": "2026-12-20T23:49:47Z"
+      "message": "fix(client): wait for the overlay's commands before buffers go away",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9d8a477b280c71593b505052f7d8702b41172ffb",
+      "at": "2026-12-21T02:21:44Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: record architecture decisions and glossary",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/1fdc99c5aab3d5cd2f17dd045388b1fcfb9506d6",
-      "at": "2026-12-20T23:49:47Z"
+      "message": "docs: record how the overlay is drawn and what the tests showed",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/7d62938db306df09afb0f8b5cd579ee321003d0d",
+      "at": "2026-12-21T02:15:26Z"
     }
   ]
 }
