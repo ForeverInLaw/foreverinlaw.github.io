@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13379,
-    "commits": 11913,
-    "pullRequests": 785,
+    "contributions": 13402,
+    "commits": 11932,
+    "pullRequests": 789,
     "issues": 404,
     "repos": 93
   },
@@ -375,30 +375,30 @@
       0,
       28,
       113,
-      42
+      65
     ]
   },
   "recent": [
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-22T07:47:09Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "ForeverInLaw/cosyVI",
+      "url": "https://github.com/ForeverInLaw/cosyVI",
+      "pushedAt": "2026-12-22T05:12:05Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
       "pushedAt": "2026-12-22T02:40:57Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "ForeverInLaw/cosyVI",
-      "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-22T02:08:42Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-22T01:43:47Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/volt.rs",
@@ -421,10 +421,10 @@
       796,
       685,
       679,
-      565,
-      545,
-      434,
-      349,
+      567,
+      552,
+      440,
+      353,
       299,
       186,
       145,
@@ -447,39 +447,39 @@
   "commits": [
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #20 from ForeverInLaw/feat/upscalers",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/5879d953b255d1ced052915b36d714683dc0c755",
-      "at": "2026-12-22T02:08:38Z"
+      "message": "Merge pull request #24 from ForeverInLaw/feat/close-game",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/de6e0ef2fbaa9e7d35cbab08525b02867f61d771",
+      "at": "2026-12-22T05:11:33Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #19 from ForeverInLaw/fix/slow-memory-reads",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4fa1f4e1c7bbd263ee621eb3f477051dda97d690",
-      "at": "2026-12-22T02:08:17Z"
+      "message": "docs: claim no more about the autosave than was seen",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/10bb39367c37d4be937f2b10e1539f95e63d66a0",
+      "at": "2026-12-22T05:11:02Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(client): look at both ends of a table before making room for it",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c9a6de2e274bc0e9e8ae8b704a21f96ae2d2096a",
-      "at": "2026-12-22T02:07:50Z"
+      "message": "docs: say in CLAUDE.md whose call the codebase is",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c4f799cdda84a5592e7f9bef92793e02fa084b65",
+      "at": "2026-12-22T05:11:02Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(launcher): copy the settings whole and count only what came",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/77663c5347ff92028a8b105d3846aa497cbd9966",
-      "at": "2026-12-22T02:07:22Z"
+      "message": "docs: record how closing the game went in the real one",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8498b0a0f1dc047dde6aaa4d30424da82cf3604a",
+      "at": "2026-12-22T05:06:31Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(launch): give every RTX card Streamline from the start",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/0be0f9a9e136121c53f5a33a16d6664c49c932f8",
-      "at": "2026-12-22T02:07:22Z"
+      "message": "fix(launcher): let a closing game finish saving, and tell the server …",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/03fb35bc9e1885ede58f5524e3f2c8d177552498",
+      "at": "2026-12-22T04:25:06Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(client): read the game's memory without walking its regions",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8b6f4281726c71a5a9c85e397ed2c1d8eef74b13",
-      "at": "2026-12-22T01:49:57Z"
+      "message": "feat(launcher): close the game with a button and tell the server at once",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/1f4535c75223248da8aedb506562085a5d4ca066",
+      "at": "2026-12-22T04:20:52Z"
     }
   ]
 }
