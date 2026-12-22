@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13273,
-    "commits": 11823,
-    "pullRequests": 769,
+    "contributions": 13303,
+    "commits": 11847,
+    "pullRequests": 775,
     "issues": 404,
     "repos": 93
   },
@@ -374,14 +374,21 @@
       247,
       0,
       28,
-      49
+      79
     ]
   },
   "recent": [
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-21T10:39:22Z",
+      "pushedAt": "2026-12-21T20:09:52Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "ForeverInLaw/cosyVI",
+      "url": "https://github.com/ForeverInLaw/cosyVI",
+      "pushedAt": "2026-12-21T19:45:42Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -391,13 +398,6 @@
       "pushedAt": "2026-12-21T02:39:45Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "ForeverInLaw/cosyVI",
-      "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-21T02:35:15Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/volt.rs",
@@ -435,9 +435,9 @@
       384,
       495,
       700,
-      688,
-      648,
-      719,
+      695,
+      659,
+      725,
       611,
       710,
       875
@@ -446,39 +446,39 @@
   "commits": [
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #5 from ForeverInLaw/feat/overlay-player-position",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4a6e921ef26387893d731dccafb3ee7782132dba",
-      "at": "2026-12-21T02:35:10Z"
+      "message": "Merge pull request #11 from ForeverInLaw/feat/client-joins-server",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/3cf73978bdc16a386648ff7aa6dbacf87afcda29",
+      "at": "2026-12-21T19:45:32Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(client): keep the wait before a resize after painting has stopped",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/b3295978631f811baedf096c324f2eabe857bee7",
-      "at": "2026-12-21T02:34:31Z"
+      "message": "fix(client): keep the server link apart from the overlay",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/67a08510060218174f4949faf435636f2db16f48",
+      "at": "2026-12-21T19:39:31Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: record that VODKA's panels show with the overlay",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/fe3ba586d6d807ded6e1d2b7c13f77038e20ef4c",
-      "at": "2026-12-21T02:30:57Z"
+      "message": "feat(client): join a server from the game and send the player's pose",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/3fd38d2099e6c01ed6155038f7b72b5f1df38090",
+      "at": "2026-12-21T19:25:49Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: note how the overlay handles a resize of the layer's buffers",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4c43e8f167c547688ddd6e6873dda609c7134373",
-      "at": "2026-12-21T02:21:45Z"
+      "message": "refactor(connection): send a waiting player's pose at the pose rate",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c414b7ba9207b15995f4b60e6b50be1b453e0b52",
+      "at": "2026-12-21T19:25:49Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(client): wait for the overlay's commands before buffers go away",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/9d8a477b280c71593b505052f7d8702b41172ffb",
-      "at": "2026-12-21T02:21:44Z"
+      "message": "Merge pull request #10 from ForeverInLaw/fix/pose-heading-radians",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/aaade33ae3feeccc7cc0f51894b1be384a897bbc",
+      "at": "2026-12-21T19:16:21Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: record how the overlay is drawn and what the tests showed",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/7d62938db306df09afb0f8b5cd579ee321003d0d",
-      "at": "2026-12-21T02:15:26Z"
+      "message": "Merge pull request #9 from ForeverInLaw/docs/ped-research",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/a242727937e78b47711359720606f1a07b2feb34",
+      "at": "2026-12-21T19:16:10Z"
     }
   ]
 }
