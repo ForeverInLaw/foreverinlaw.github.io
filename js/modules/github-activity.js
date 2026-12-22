@@ -4,14 +4,13 @@
 // the commits by hour of the day (day-dial.js).
 
 import { renderDayDial } from './day-dial.js';
+import { calendarDays, describeDay } from './day-label.js';
+import { commitTitle, loadGithub } from './github-data.js';
 import { renderRecords } from './grind-records.js';
+import { levelFor, levelThresholds } from './levels.js';
 
-const DATA_URL = 'assets/github.json';
 const OWN_LOGIN = 'ForeverInLaw';
-const DAY_MS = 86_400_000;
-const LEVELS = 4;
 
-const dateFormat = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const monthFormat = new Intl.DateTimeFormat('en-GB', { month: 'short', timeZone: 'UTC' });
 const relative = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
 
@@ -22,26 +21,6 @@ export function compactNumber(value) {
     return `${thousands >= 10 ? Math.round(thousands) : Number(thousands.toFixed(1))}k`;
 }
 
-/**
- * Upper bounds for levels 1..3, taken from percentiles of the active days.
- * Percentiles rather than a linear scale, so one 500-commit day does not
- * flatten the rest of the year; skewed high so the brightest shade marks only
- * the busiest ~15% of days instead of every fourth one.
- */
-export function levelThresholds(counts) {
-    const active = counts.filter((count) => count > 0).sort((a, b) => a - b);
-    if (!active.length) return [];
-    const at = (q) => active[Math.min(active.length - 1, Math.floor(q * active.length))];
-    return [at(0.3), at(0.6), at(0.85)];
-}
-
-/** 0 for an empty day, otherwise 1..4 against the thresholds. */
-export function levelFor(count, thresholds) {
-    if (count <= 0) return 0;
-    const index = thresholds.findIndex((bound) => count <= bound);
-    return index === -1 ? LEVELS : index + 1;
-}
-
 /** "3 hours ago", "yesterday", "2 weeks ago" from an ISO timestamp. */
 export function timeAgo(iso, now = Date.now()) {
     const seconds = (new Date(iso).getTime() - now) / 1000;
@@ -50,16 +29,6 @@ export function timeAgo(iso, now = Date.now()) {
         if (Math.abs(seconds) >= size) return relative.format(Math.round(seconds / size), unit);
     }
     return 'just now';
-}
-
-/**
- * What a commit's line says. A merge goes by the branch it brought in:
- * "Merge pull request #163 from org/branch" opens on words every merge shares
- * and leaves the telling part where a narrow line cuts it off.
- */
-export function commitTitle(message) {
-    const merge = /^Merge pull request #(\d+) from [^/]+\/(.+)$/.exec(message);
-    return merge ? `Merge ${merge[2]} (#${merge[1]})` : message;
 }
 
 const el = (tag, className, text) => {
@@ -80,12 +49,6 @@ function renderSentence(target, { commits, pullRequests, issues, repos }) {
     target.replaceChildren(...parts.map((text, i) => (i % 2 === 0 ? el('strong', '', text) : text)));
 }
 
-/** `dayAt(index)` for a calendar starting on `start` ("2026-01-31"): the date of its day `index`. */
-function calendarDays(start) {
-    const startMs = Date.parse(`${start}T00:00:00Z`);
-    return (i) => new Date(startMs + i * DAY_MS);
-}
-
 /** Draws the year of `counts` into the section's heatmap and returns its grid. */
 function renderHeatmap(section, counts, dayAt, total) {
     const grid = section.querySelector('#heatmap');
@@ -94,12 +57,15 @@ function renderHeatmap(section, counts, dayAt, total) {
     const offset = dayAt(0).getUTCDay(); // weeks run Sunday..Saturday, like GitHub
     const thresholds = levelThresholds(counts);
 
+    const loudest = counts.indexOf(Math.max(...counts));
+
     const cells = [];
     for (let i = 0; i < offset; i++) cells.push(el('span', 'heatmap__cell is-pad'));
     counts.forEach((count, i) => {
         const cell = el('span', 'heatmap__cell');
         cell.dataset.level = String(levelFor(count, thresholds));
         cell.dataset.i = String(i);
+        cell.classList.toggle('is-loudest', count > 0 && i === loudest);
         cells.push(cell);
     });
     grid.replaceChildren(...cells);
@@ -131,11 +97,10 @@ function renderHeatmap(section, counts, dayAt, total) {
     grid.addEventListener('pointerover', (event) => {
         const i = event.target.dataset?.i;
         if (i === undefined) return;
-        const count = counts[Number(i)];
-        tip.textContent = `${count || 'No'} contribution${count === 1 ? '' : 's'} · ${dateFormat.format(dayAt(Number(i)))}`;
+        tip.textContent = describeDay(counts[Number(i)], dayAt(Number(i)));
         const cell = event.target.getBoundingClientRect();
         const box = panel.getBoundingClientRect();
-        // Showing, it travels to the cell (works.css). Hidden, it is put there
+        // Showing, it travels to the cell (grind.css). Hidden, it is put there
         // unseen first, so it comes up over the cell rather than flying in.
         const hidden = !tip.classList.contains('is-visible');
         if (hidden) tip.style.transition = 'none';
@@ -223,9 +188,7 @@ export async function initGithubActivity() {
     // A file that loads but is not the shape the page draws fails the same
     // way as one that does not load.
     try {
-        const res = await fetch(DATA_URL, { cache: 'no-cache' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
+        const data = await loadGithub();
         const { counts } = data.calendar;
         const dayAt = calendarDays(data.calendar.start);
 

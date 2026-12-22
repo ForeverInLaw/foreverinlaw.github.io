@@ -1,16 +1,18 @@
 :root {
     color-scheme: dark;
 
-    /* Ground and surfaces: a warm near-black page, one raised tone for the
-       bio column, one more for chips and cards sitting on it. */
+    /* What the sun leaves behind: a warm near-black, the last glow over it, and
+       the surfaces, a step lighter each. */
     --bg: #0c0b0a;
-    --panel: #141210;
-    --raised: #1e1b18;
-    --raised-hover: #292520;
-    --line: #27231e;
+    --ember: #43200f;
+    --panel: #161310;
+    --raised: #231e19;
+    --raised-hover: #302922;
+    --line: #2e2822;
 
     --fg: #f3efe8;
-    --muted: #a09a8f;
+    --muted: #aaa396;
+    /* Amber, and the ink that reads on it. */
     --accent: #f0ad52;
     --on-accent: #0c0b0a;
 
@@ -19,21 +21,19 @@
     --heat-1: #3a2e1d;
     --heat-2: #6b4f27;
     --heat-3: #a97a37;
+    /* The loudest day of the year: somebody's grow lamp. */
+    --phyto: #ff5fc4;
+
+    /* The page's side margins. */
+    --edge: clamp(20px, 3.4vw, 56px);
 
     --font: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+    /* What a line printer prints with. */
+    --font-dots: "Bitcount Single", ui-monospace, Consolas, monospace;
 
-    /* Corner scale. A box nested in another uses calc(outer - gap) so the two
-       curves stay concentric. */
-    --radius-xs: 6px;
-    --radius-sm: 10px;
-    --radius-md: 12px;
-    --radius-lg: 16px;
-    --radius-xl: 22px;
-
-    --bio-width: clamp(340px, 30vw, 440px);
-    /* How much of the bio column's gradient shows over its panel. Any more
-       and the muted text falls under 4.5:1 on the gradient's lightest tone. */
-    --glow-opacity: 0.45;
+    /* Corners are cut, not rounded: sheet metal, glass and paper. */
+    --radius-xs: 2px;
+    --radius-sm: 3px;
 
     /* Motion: the transitions.dev scale, as far as this site uses it. A value
        is picked by what the motion is (a text swap, a reveal), never by which
@@ -41,21 +41,15 @@
     --duration-stagger: 40ms;
     --duration-micro: 80ms;
     --duration-quick: 150ms;
-    --duration-fast: 250ms;
     --duration-slow: 400ms;
     --duration-very-slow: 500ms;
     --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
     --ease-in-out: ease-in-out;
     --ease-out: ease-out;
-    --ease-bounce: cubic-bezier(0.34, 1.36, 0.64, 1);
-    --ease-bounce-strong: cubic-bezier(0.34, 3.85, 0.64, 1);
     --distance-micro: 4px;
-    --distance-medium: 12px;
     --blur-small: 2px;
 
     /* The patterns built on that scale. */
-    --resize-dur: 300ms;
-    --resize-ease: var(--ease-smooth-out);
     --text-swap-dur: var(--duration-quick);
     --text-swap-translate-y: var(--distance-micro);
     --text-swap-blur: var(--blur-small);
@@ -63,27 +57,12 @@
     --text-soft-dur: 200ms;
     --text-soft-blur: var(--blur-small);
     --text-soft-ease: var(--ease-in-out);
-    --icon-swap-dur: var(--duration-fast);
-    --icon-swap-blur: var(--blur-small);
-    --icon-swap-start-scale: 0.25;
-    --icon-swap-ease: var(--ease-in-out);
-    /* Lines rising in one after another: the works list. */
-    --stagger-dur: var(--duration-very-slow);
-    --stagger-distance: var(--distance-medium);
+    /* Things arriving one after another. */
     --stagger-stagger: var(--duration-stagger);
-    --stagger-ease: var(--ease-smooth-out);
     /* Loaded content taking a placeholder's place. */
     --reveal-dur: var(--duration-slow);
     --reveal-blur: var(--blur-small);
     --reveal-ease: var(--ease-in-out);
-    /* A dot popping onto what it marks, and leaving it quicker. */
-    --badge-pop-dur: var(--duration-very-slow);
-    --badge-pop-close-dur: 180ms;
-    --badge-fade-dur: var(--duration-slow);
-    --badge-fade-close-dur: 180ms;
-    --badge-blur: var(--blur-small);
-    --badge-pop-ease: var(--ease-bounce);
-    --badge-close-ease: cubic-bezier(0.4, 0, 0.2, 1);
     /* Tooltips come in quickly, after a beat, and leave at once; one already
        showing travels to the next thing it is asked about. */
     --tt-in-dur: var(--duration-quick);
@@ -93,23 +72,12 @@
     --tt-ease: var(--ease-out);
     --tt-move-dur: 160ms;
     --tt-move-ease: var(--ease-smooth-out);
-    /* A row leaning toward the pointer: the tile under it lifts and grows,
-       the ones beside it by this much less for each step away, and the row
-       springs back when it is let go. */
-    --lean-lift: -4px;
-    --lean-grow: 0.05;
-    --lean-falloff: 0.45;
-    --lean-dur: 320ms;
-    --lean-ease: var(--ease-smooth-out);
-    --lean-return-ease: var(--ease-bounce-strong);
-    /* A tile sinking under a press and coming back up. */
-    --press-scale: 0.94;
-    --press-dur: 160ms;
-    --press-ease: var(--ease-bounce);
-
-    --status-active: #8ccf8f;
-    --status-wip: #e4d77a;
-    --status-oss: #86b9dc;
-    --status-archived: #8b867d;
-    --spotify: #1ed760;
+    /* A name coming up from behind an edge, and its words after it. */
+    --rise-dur: 720ms;
+    --words-dur: 420ms;
+    /* A place in the page opening out of the link to it. */
+    --open-dur: 760ms;
+    /* A cassette out of its row, and a cover into the sleeve. */
+    --slide-dur: 500ms;
+    --slide-ease: cubic-bezier(0.3, 0.7, 0.1, 1);
 }

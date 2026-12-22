@@ -8,9 +8,8 @@
     justify-items: center;
     gap: 12px;
     min-width: 0;
-    border-radius: var(--radius-lg);
     background: var(--panel);
-    padding: 20px;
+    padding: 24px;
 }
 
 .dial .grind__label {
@@ -51,7 +50,7 @@
     stroke: color-mix(in srgb, var(--accent) calc(var(--share) * 100%), var(--heat-1));
     /* One dash as long as the bar (pathLength, day-dial.js): offset by its
        whole length the bar is undrawn, and it grows from the rim as the
-       offset runs out (works-scroll.css). */
+       offset runs out (grind.css). */
     stroke-dasharray: 1;
     transition: stroke 200ms var(--ease-smooth-out);
 }

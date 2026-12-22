@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13402,
-    "commits": 11932,
-    "pullRequests": 789,
+    "contributions": 13494,
+    "commits": 12015,
+    "pullRequests": 798,
     "issues": 404,
     "repos": 93
   },
@@ -374,22 +374,29 @@
       247,
       0,
       28,
-      113,
-      65
+      126,
+      144
     ]
   },
   "recent": [
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-22T07:47:09Z",
+      "pushedAt": "2026-12-22T18:37:23Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/tessera",
+      "url": "https://github.com/redstone-md/tessera",
+      "pushedAt": "2026-12-22T17:51:49Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "ForeverInLaw/cosyVI",
       "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-22T05:12:05Z",
+      "pushedAt": "2026-12-22T17:15:28Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -406,25 +413,18 @@
       "pushedAt": "2026-12-21T01:40:27Z",
       "language": "Rust",
       "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/trit.rs",
-      "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-20T10:02:28Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
-      796,
-      685,
-      679,
-      567,
-      552,
-      440,
-      353,
+      797,
+      688,
+      684,
+      568,
+      554,
+      444,
+      359,
       299,
       186,
       145,
@@ -433,53 +433,53 @@
       120,
       184,
       346,
-      384,
-      495,
-      700,
-      695,
-      659,
+      386,
+      501,
+      714,
+      712,
+      668,
       726,
       613,
-      724,
-      888
+      729,
+      896
     ]
   },
   "commits": [
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #24 from ForeverInLaw/feat/close-game",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/de6e0ef2fbaa9e7d35cbab08525b02867f61d771",
-      "at": "2026-12-22T05:11:33Z"
+      "repo": "redstone-md/tessera",
+      "message": "Merge pull request #27 from redstone-md/chore/release-0.5.0",
+      "url": "https://github.com/redstone-md/tessera/commit/16e6674b4958698b28756283bc171f48cd43bc52",
+      "at": "2026-12-22T17:51:45Z"
     },
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: claim no more about the autosave than was seen",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/10bb39367c37d4be937f2b10e1539f95e63d66a0",
-      "at": "2026-12-22T05:11:02Z"
+      "repo": "redstone-md/tessera",
+      "message": "Merge remote-tracking branch 'origin/main' into chore/release-0.5.0",
+      "url": "https://github.com/redstone-md/tessera/commit/f54988728d497de80f36a65b5448bde99322d425",
+      "at": "2026-12-22T17:45:49Z"
     },
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: say in CLAUDE.md whose call the codebase is",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c4f799cdda84a5592e7f9bef92793e02fa084b65",
-      "at": "2026-12-22T05:11:02Z"
+      "repo": "redstone-md/tessera",
+      "message": "Merge pull request #25 from redstone-md/fix/nested-corners",
+      "url": "https://github.com/redstone-md/tessera/commit/9e1378209bcc8dbd6a8144931649c5e0766ae12f",
+      "at": "2026-12-22T17:45:46Z"
     },
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "docs: record how closing the game went in the real one",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8498b0a0f1dc047dde6aaa4d30424da82cf3604a",
-      "at": "2026-12-22T05:06:31Z"
+      "repo": "redstone-md/tessera",
+      "message": "chore: release 0.5.0",
+      "url": "https://github.com/redstone-md/tessera/commit/adab541bd83dd80f6052aede0aeb15a991b170bf",
+      "at": "2026-12-22T17:43:13Z"
     },
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(launcher): let a closing game finish saving, and tell the server …",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/03fb35bc9e1885ede58f5524e3f2c8d177552498",
-      "at": "2026-12-22T04:25:06Z"
+      "repo": "redstone-md/tessera",
+      "message": "Merge pull request #26 from redstone-md/feat/files-redesign",
+      "url": "https://github.com/redstone-md/tessera/commit/6d46a287e2f5886f9003b250c3f0d86e636092f9",
+      "at": "2026-12-22T17:42:42Z"
     },
     {
-      "repo": "ForeverInLaw/cosyVI",
-      "message": "feat(launcher): close the game with a button and tell the server at once",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/1f4535c75223248da8aedb506562085a5d4ca066",
-      "at": "2026-12-22T04:20:52Z"
+      "repo": "redstone-md/tessera",
+      "message": "fix(files): the bar of chosen files waits as long as Windows gives a …",
+      "url": "https://github.com/redstone-md/tessera/commit/95ef5aaa19180bdb80dd86030a693f8453693f57",
+      "at": "2026-12-22T17:42:13Z"
     }
   ]
 }

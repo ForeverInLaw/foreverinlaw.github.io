@@ -1,6 +1,6 @@
 // The avatar is served by GitHub and arrives when it arrives. It stays out
 // until it has decoded, then comes in over the circle holding its place
-// (bio.css). One that fails to load leaves the circle standing.
+// (desk.css). One that fails to load leaves the circle standing.
 
 export function initAvatar() {
     const picture = document.querySelector('.who__avatar img');

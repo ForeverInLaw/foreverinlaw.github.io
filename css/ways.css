@@ -1,0 +1,56 @@
+/* The way round the page (ways.js): over the desk at first, scrolling away with
+   it, then a bar over whatever is there. */
+.ways {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: flex-end;
+    padding: 7px var(--edge);
+    translate: 0 17px;
+    pointer-events: none;
+    gap: clamp(14px, 2vw, 30px);
+    font-size: 15px;
+    font-weight: 500;
+    transition:
+        translate var(--reveal-dur) var(--ease-smooth-out),
+        background-color var(--reveal-dur) var(--ease-smooth-out);
+}
+
+.ways.is-bar {
+    position: fixed;
+    background: var(--bg);
+    translate: 0 -100%;
+}
+
+/* It becomes the bar out of sight, not on the way there. */
+.ways.is-bar:not(.is-sliding, :has(:focus-visible)) {
+    transition: none;
+}
+
+.ways.is-bar:is(.is-open, :has(:focus-visible)) {
+    translate: 0 0;
+}
+
+.ways a {
+    pointer-events: auto;
+    padding: 8px 0;
+    text-decoration: underline 1.5px transparent;
+    text-underline-offset: 0.35em;
+    transition: text-decoration-color 200ms var(--ease-smooth-out);
+}
+
+@media (hover: hover) {
+    .ways a:hover {
+        text-decoration-color: currentColor;
+    }
+}
+
+@media (max-width: 767px) {
+    .ways {
+        gap: 12px;
+        font-size: 14px;
+    }
+}

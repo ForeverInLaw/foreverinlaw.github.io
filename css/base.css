@@ -6,6 +6,13 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "Bitcount Single";
+    src: url(../fonts/bitcount-single-latin.woff2) format("woff2");
+    font-weight: 500;
+    font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -59,6 +66,16 @@ ol {
     border-radius: var(--radius-xs);
 }
 
+/* Said, but not shown: a picture shows it. */
+.unseen {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 .skip-link {
     position: fixed;
     top: -100px;
@@ -78,7 +95,7 @@ ol {
 }
 
 /* ── transitions.dev primitives ──────────────────────────────────────────
-   Portable swaps used by the clock, the now-playing card and the captions.
+   Portable swaps used by the clocks and by what is playing.
    Tune via the tokens in variables.css rather than editing the rules. */
 
 .t-text-swap {
@@ -135,42 +152,6 @@ ol {
 .t-text-soft.is-swapping .t-text-soft-new {
     opacity: 1;
     filter: blur(0);
-}
-
-.t-icon-swap {
-    position: relative;
-    display: inline-grid;
-}
-
-.t-icon-swap .t-icon {
-    grid-area: 1 / 1;
-    transition:
-        opacity var(--icon-swap-dur) var(--icon-swap-ease),
-        filter var(--icon-swap-dur) var(--icon-swap-ease),
-        transform var(--icon-swap-dur) var(--icon-swap-ease);
-}
-
-.t-icon-swap[data-state="a"] .t-icon[data-icon="a"],
-.t-icon-swap[data-state="b"] .t-icon[data-icon="b"] {
-    opacity: 1;
-    filter: blur(0);
-    transform: scale(1);
-}
-
-.t-icon-swap[data-state="a"] .t-icon[data-icon="b"],
-.t-icon-swap[data-state="b"] .t-icon[data-icon="a"] {
-    opacity: 0;
-    filter: blur(var(--icon-swap-blur));
-    transform: scale(var(--icon-swap-start-scale));
-}
-
-/* How the works first come in: the list's rows one after another, then the
-   stage. Only where they start from, so each ends as it is styled. */
-@keyframes rise-in {
-    from {
-        opacity: 0;
-        transform: translateY(var(--stagger-distance));
-    }
 }
 
 /* Delays go with the durations: a cascade left with only its delays would

@@ -1,0 +1,503 @@
+/* The desk the page opens on: whose it is, the music, the year's work, the
+   ways to reach them. tabletop.css has the table itself. */
+.desk {
+    container-type: inline-size;
+    background: #0b0403;
+}
+
+.desk__stage {
+    position: relative;
+    display: flow-root;
+    overflow: clip;
+}
+
+.desk__bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    padding: 12px var(--edge);
+}
+
+.who {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.who__avatar {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--raised);
+    overflow: hidden;
+}
+
+/* The picture is GitHub's to serve. It stays out until it has decoded
+   (avatar.js), then comes into focus over the circle that held its place. */
+.who__avatar img {
+    transition:
+        opacity var(--reveal-dur) var(--reveal-ease),
+        filter var(--reveal-dur) var(--reveal-ease);
+}
+
+.js .who__avatar img:not(.is-loaded) {
+    opacity: 0;
+    filter: blur(var(--reveal-blur));
+}
+
+.who__meta {
+    color: var(--fg);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.who__clock {
+    color: var(--accent);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.desk .tabletop__things {
+    --cut: url(../assets/desk/evening-things.webp);
+}
+
+.desk .tabletop__over {
+    --cut: url(../assets/desk/evening-over.webp);
+}
+
+/* ── the light: a tree outside sways in it ── */
+
+/* Its shadow falls on the table and again on what stands there, and spares the
+   name between them. Two slow sways of lengths that do not meet, one inside the
+   other, so that no loop shows. */
+.leaves,
+.leaves div,
+.leaves i {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.leaves--things {
+    mask: url(../assets/desk/evening-shaded.webp) 0 0 / 100% 100%;
+}
+
+.leaves div {
+    inset: -6% -6% -6% -4%;
+    transform-origin: 20% -30%;
+    will-change: transform;
+}
+
+.leaves i {
+    background: 0 0 / 100% 100% no-repeat;
+    transform-origin: 0 0;
+    will-change: transform;
+}
+
+.leaves__far {
+    animation: leaves-sway 11.3s ease-in-out infinite alternate;
+}
+
+.leaves__far i {
+    background-image: url(../assets/desk/leaves-far.webp);
+    animation: leaves-stir 4.7s ease-in-out infinite alternate;
+}
+
+.leaves__near {
+    animation: leaves-sway 8.9s ease-in-out -3s infinite alternate;
+}
+
+.leaves__near i {
+    background-image: url(../assets/desk/leaves-near.webp);
+    animation: leaves-stir 3.1s ease-in-out -1s infinite alternate;
+}
+
+@keyframes leaves-sway {
+    from { transform: translate(-1.1%, -0.7%) rotate(-0.9deg); }
+    38% { transform: translate(0.1%, 0.2%) rotate(0.1deg); }
+    to { transform: translate(1.2%, 0.9%) rotate(1.1deg); }
+}
+
+@keyframes leaves-stir {
+    from { transform: rotate(-0.35deg) skewX(-0.5deg); }
+    to { transform: rotate(0.4deg) skewX(0.6deg); }
+}
+
+/* ── the record ── */
+
+/* Cut inside of what is blended with the photograph: were it the same element,
+   Chrome would leave a black line on the sleeve, along the edge of the cut. */
+.label__sight {
+    height: 100%;
+    clip-path: polygon(var(--in-sight));
+}
+
+/* Only the label turns: the light on the grooves stays where the window is. */
+.label__face {
+    position: relative;
+    height: 100%;
+    border-radius: 50%;
+    background: #fff0d2;
+    mask: radial-gradient(circle, #0000 3.5%, #000 4%);
+}
+
+.label.is-turning .label__face {
+    animation: label-turn 1.8s linear infinite;
+}
+
+@keyframes label-turn {
+    to { transform: rotate(1turn); }
+}
+
+.label svg {
+    position: absolute;
+    inset: 0;
+}
+
+.label text {
+    font-size: 17px;
+    font-weight: 700;
+    fill: currentColor;
+    white-space: pre;
+}
+
+.label img {
+    position: absolute;
+    inset: 15%;
+    width: 70%;
+    height: 70%;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 0 0.35cqw #1d1512;
+    filter: brightness(1.25) saturate(1.15);
+}
+
+/* ── the cassettes ── */
+
+.tape {
+    container-type: inline-size;
+    --tone: #8fb4d9;
+}
+
+.tape:nth-child(2) { --tone: #c9c3bb; }
+.tape:nth-child(3) { --tone: #a5c98a; }
+.tape:nth-child(4) { --tone: #c79ad0; }
+.tape:nth-child(5) { --tone: #e8a27c; }
+
+.tape a {
+    display: block;
+    height: 100%;
+}
+
+/* Up to the ones beside it, so that the hand never falls between two. */
+.tape a::after {
+    content: "";
+    position: absolute;
+    inset: -5.5% 0;
+}
+
+.tape__case {
+    position: absolute;
+    inset: 0;
+    /* A layer of its own even at rest: its picture and its shadow lie behind
+       the label in the same order whether it moves or not. */
+    will-change: transform;
+    transition: transform var(--slide-dur) var(--slide-ease);
+}
+
+.tape a.is-out .tape__case {
+    transform: translateX(12%);
+}
+
+.tape__case::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: url(../assets/desk/cassette.webp) 0 0 / 100% 100%;
+}
+
+/* The shadow it takes along: how far it reaches is the height of the case. */
+.tape__case::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: 0 -9.95% -28% 0;
+    background: rgb(11 5 2 / 0.92);
+    clip-path: polygon(0 0, 90.95% 0, 100% 21.9%, 100% 100%, 9.05% 100%, 0 78.1%);
+}
+
+.tape__label {
+    position: absolute;
+    inset: 10.3% 2.86%;
+    display: flex;
+    align-items: center;
+    gap: 3.2%;
+    padding-right: 3%;
+    background: #fffaf0;
+    font-size: 8.1cqw;
+    line-height: 1;
+    white-space: nowrap;
+    mix-blend-mode: multiply;
+}
+
+.tape__count {
+    flex: none;
+    align-self: stretch;
+    display: grid;
+    place-items: center;
+    width: 14.8%;
+    background: var(--tone);
+    font-size: 0.6em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.tape__name {
+    overflow: hidden;
+    padding-block: 0.15em;
+    font-stretch: 62%;
+    font-weight: 800;
+    text-overflow: ellipsis;
+}
+
+/* ── the printout and the phone ── */
+
+.desk .sheet {
+    --paper: 27.1cqw;
+    --dots: 0.87cqw;
+}
+
+/* The paper ends after a whole letter, whatever is still to come. */
+.sheet :is(p, li) {
+    overflow: hidden;
+    width: calc(36ch - 0.06em);
+}
+
+.sheet__total {
+    display: block;
+    font-size: 2.9em;
+    font-weight: inherit;
+    line-height: calc(2 * var(--line));
+}
+
+.sheet__rest,
+.sheet__commits {
+    margin-bottom: var(--line);
+}
+
+/* The dark glass of the photograph keeps its reflections over the picture. */
+.phone {
+    display: flex;
+    flex-direction: column;
+    gap: 0.32cqw;
+    padding: 1.5cqw 0.6cqw 0.9cqw;
+    border-radius: 1.35cqw;
+    background: linear-gradient(#2a0f12, #a3431d 62%, #e08a3e);
+    color: #fff;
+    font-size: 1.1cqw;
+    font-weight: 600;
+    line-height: 1.2;
+    mix-blend-mode: screen;
+    overflow: hidden;
+}
+
+.phone__clock {
+    display: grid;
+    justify-items: center;
+    margin-bottom: 0.5cqw;
+    font-weight: 400;
+    font-size: 0.95cqw;
+}
+
+.phone__clock time {
+    font-size: 3.4cqw;
+    font-stretch: 75%;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.phone a {
+    /* All of them share the screen that is left. */
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding-inline: 0.7cqw;
+    border-radius: 0.5cqw;
+    background: rgb(29 12 10 / 0.8);
+    transition: background-color var(--duration-quick);
+}
+
+.phone svg {
+    flex: none;
+    width: 1.15em;
+    height: 1.15em;
+    fill: currentColor;
+}
+
+/* Cut out of the icon: the dark of the row shows through. */
+.phone path.phone__cut {
+    fill: #1d0c0a;
+}
+
+.phone g.phone__cut {
+    stroke: #1d0c0a;
+}
+
+@media (hover: hover) {
+    .phone a:hover {
+        background: #000;
+    }
+}
+
+/* ── the words, on the dark of the table ── */
+
+.desk__words {
+    position: absolute;
+    left: 3.4%;
+    top: 65.6%;
+    display: grid;
+    /* No wider for a long title. */
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2cqw;
+    width: 25.6%;
+    color: var(--fg);
+    /* Its box reaches the cassettes, which is what a pointer means there. */
+    pointer-events: none;
+}
+
+/* Room for the longest description, or for a title of two lines and the artists,
+   so that nothing under it moves. */
+.playing {
+    --size: max(13px, 1.12cqw);
+    min-height: max(3.3cqw + 3 * 1.35 * var(--size), 6.7cqw + 1.35 * var(--size));
+    font-size: var(--size);
+    line-height: 1.35;
+}
+
+.playing strong {
+    /* Two lines, for a track: it has only the artists under it. */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    padding-bottom: 0.12em;
+    font-size: 3.3cqw;
+    font-stretch: 62%;
+    font-weight: 800;
+    line-height: 0.95;
+    white-space: normal;
+}
+
+.playing span span,
+.playing > span {
+    display: block;
+    white-space: normal;
+    text-wrap: pretty;
+}
+
+.playing > .t-text-soft-old {
+    width: 100%;
+}
+
+.desk__line {
+    font-size: max(13.5px, 1.36cqw);
+    line-height: 1.35;
+    text-wrap: pretty;
+}
+
+@media (max-width: 767px) {
+    .desk .tabletop__things {
+        --cut: url(../assets/desk/evening-tall-things.webp);
+    }
+
+    .desk .tabletop__over {
+        --cut: url(../assets/desk/evening-tall-over.webp);
+    }
+
+    /* No room for it beside the ways round the page. */
+    .who__state {
+        display: none;
+    }
+
+    /* The tree is over the first screen; the shade of the things is part of it. */
+    .leaves {
+        inset: 0 0 45%;
+    }
+
+    .leaves i {
+        background-size: cover;
+    }
+
+    .leaves--things {
+        mask: url(../assets/desk/evening-tall-shaded.webp) 0 0 / 100% calc(100% / 0.55);
+    }
+
+    .desk .sheet {
+        --paper: 65.2cqw;
+        --dots: 3cqw;
+        --line: calc(var(--paper) / 17);
+    }
+
+    .sheet :is(p, li) {
+        width: calc(24ch - 0.06em);
+    }
+
+    .sheet .sheet__rest {
+        white-space: normal;
+    }
+
+    /* The rest is under the stone and the headphones. */
+    .sheet__commits li:nth-child(n + 3),
+    .sheet__months li:nth-child(n + 4) {
+        display: none;
+    }
+
+    .phone {
+        gap: 1.1cqw;
+        padding: 5cqw 2cqw 3cqw;
+        border-radius: 5cqw;
+        font-size: 4cqw;
+    }
+
+    .phone__clock {
+        margin-bottom: 2cqw;
+        font-size: 3.4cqw;
+    }
+
+    .phone__clock time {
+        font-size: 12cqw;
+    }
+
+    .phone a {
+        padding-inline: 2.6cqw;
+        border-radius: 2cqw;
+    }
+
+    .label img {
+        box-shadow: 0 0 0 0.6cqw #1d1512;
+    }
+
+    .desk__words {
+        left: 5.2%;
+        top: 53.6%;
+        gap: 20px;
+        width: 88%;
+    }
+
+    .playing {
+        min-height: 112px;
+        font-size: 16px;
+    }
+
+    .playing strong {
+        font-size: 40px;
+    }
+
+    .desk__line {
+        font-size: 17px;
+    }
+}

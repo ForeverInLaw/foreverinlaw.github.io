@@ -1,0 +1,151 @@
+/* A table seen from right above, at the start of the page and at its end: a
+   photograph (scripts/scenes/desk.py), the name lying among the things, and the
+   page's own words and pictures printed on whatever is blank in it. The
+   photograph has more table around it than the frame its things are placed in,
+   so that they are all in view whatever the shape of the window. */
+.tabletop {
+    /* Down to the last of the things, which is this share of the frame. */
+    --reach: 0.85;
+    --skip: 0.11;
+    --above: 72px;
+    --below: 24px;
+    --wide: min(100cqw, max(880px, (100svh - var(--above) - var(--below)) / var(--reach) * var(--frame)));
+    container-type: inline-size;
+    position: relative;
+    left: 50%;
+    width: var(--wide);
+    aspect-ratio: var(--frame);
+    translate: -50% 0;
+    margin-top: calc(var(--above) - var(--wide) / var(--frame) * var(--skip));
+    margin-bottom: calc(var(--below) - var(--wide) / var(--frame) * (1 - var(--reach) - var(--skip)));
+    color: #1d1512;
+}
+
+.tabletop__photo {
+    position: absolute;
+    inset: -20% -45%;
+    width: 190%;
+    height: 140%;
+    max-width: none;
+}
+
+/* The things again over the name, and what lies on the prints over them. */
+.tabletop__things,
+.tabletop__over {
+    mask: var(--cut) center / calc(100% / 1.9) calc(100% / 1.4) no-repeat;
+    pointer-events: none;
+}
+
+.tabletop__name {
+    position: absolute;
+    left: 2.6%;
+    top: 11%;
+    color: var(--fg);
+    font-size: 21.4cqw;
+    line-height: 0.8;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Where things lie is written by scripts/scenes/desk_pack.py (desk-places.css). */
+[data-at] {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--w);
+    height: var(--h);
+    translate: -50% -50%;
+    rotate: var(--turn);
+}
+
+/* Ink on a card: the light of the photograph shows through it. */
+.print {
+    mix-blend-mode: multiply;
+}
+
+.print > img {
+    /* Only as far as the card that lies over it. */
+    clip-path: polygon(var(--in-sight));
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* The card is not quite white, and the light on it is warm. */
+    filter: brightness(1.3) contrast(0.94);
+}
+
+.print > img:not([src]) {
+    visibility: hidden;
+}
+
+/* Paper of a line printer: a line of type to each green bar and each white one
+   between them, and torn-off strips for the holes at the sides. */
+.sheet {
+    --line: calc(var(--paper) / 22);
+    display: block;
+    padding: var(--line) 0 0 calc(var(--paper) * 0.08);
+    font: 500 var(--dots) / var(--line) var(--font-dots);
+}
+
+.sheet :is(p, li) {
+    white-space: pre;
+}
+
+.sheet::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 5.6%;
+    border-inline: 1px dashed rgb(0 0 0 / 0.2);
+    background: repeating-linear-gradient(#cfe3cd 0 var(--line), #0000 0 calc(2 * var(--line)));
+}
+
+.sleeve {
+    overflow: hidden;
+}
+
+.sleeve__over {
+    position: absolute;
+    inset: 0;
+}
+
+.tabletop :focus-visible {
+    outline: 3px solid var(--fg);
+    outline-offset: 2px;
+}
+
+/* The words stop shrinking with the table here, and take more of its height. */
+@media (max-width: 1023px) {
+    .tabletop {
+        --reach: 0.92;
+    }
+}
+
+@media (max-width: 767px) {
+    /* A photograph of its own, held upright and scrolled along. */
+    .tabletop {
+        --wide: min(100cqw, 520px);
+        margin-block: 0;
+    }
+
+    .tabletop__photo {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .tabletop__things,
+    .tabletop__over {
+        mask-size: 100% 100%;
+    }
+
+    .tabletop__name {
+        left: 4.6%;
+        top: 84px;
+        font-size: 37cqw;
+    }
+
+    .tabletop__name span {
+        display: block;
+    }
+}

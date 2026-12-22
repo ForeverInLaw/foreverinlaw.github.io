@@ -1,73 +1,18 @@
-/* Two columns: the bio stays pinned while the works scroll past it. Below the
-   breakpoint the bio becomes the top of a single column. */
-.layout {
-    display: grid;
-    grid-template-columns: var(--bio-width) minmax(0, 1fr);
-    min-height: 100vh;
-    min-height: 100dvh;
+/* The page is a run of full-width scenes; each stylesheet lays out its own.
+   Only what they share is here. */
+body {
+    overflow-x: clip;
 }
 
-/* The column and the surface under it (.bio-glow, bio.css) share one cell, so
-   the column can scroll its own content over a surface that stays put. */
-.bio,
-.bio-glow {
-    grid-area: 1 / 1;
-    position: sticky;
-    top: 0;
-    height: 100vh;
-    height: 100dvh;
-}
-
-.bio {
-    overflow-y: auto;
-    scrollbar-width: none;
-}
-
-/* The column's padding is named so the sheet inside it (works-scroll.css) can
-   bleed to the column's edges and repeat the same inset. */
-.works {
-    --works-pad-x: clamp(24px, 4vw, 64px);
-    --works-pad-top: 44px;
-    --works-pad-bottom: 40px;
-    padding: var(--works-pad-top) var(--works-pad-x) 0;
-    min-width: 0;
-}
-
-.site-footer {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-    margin-top: 96px;
-    padding-top: 22px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 14px;
-}
-
-@media (max-width: 900px) {
-    .layout {
-        grid-template-columns: 1fr;
-    }
-
-    /* Still positioned: the surface is as tall as the column and under it. */
-    .bio,
-    .bio-glow {
-        position: relative;
-        height: auto;
-    }
-
-    .bio {
-        overflow: visible;
-    }
-
-    .works {
-        --works-pad-x: 20px;
-        --works-pad-top: 36px;
-        --works-pad-bottom: 32px;
-    }
-
-    .site-footer {
-        margin-top: 64px;
-    }
+/* The display voice of the page: Archivo at its narrowest, set tall and tight
+   like the lettering of a record sleeve. */
+.tabletop__name,
+.shelf__says b,
+.grind__head h2,
+.scene h3,
+.credit h3 {
+    font-stretch: 62%;
+    font-weight: 800;
+    line-height: 0.88;
+    letter-spacing: -0.015em;
 }

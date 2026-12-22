@@ -1,0 +1,40 @@
+/* Written by scripts/scenes/desk_pack.py out of the scene itself, not by hand:
+   where each thing of the desk lies in the frame of its photograph. */
+
+@media (min-width: 768px) {
+    .desk .tabletop { --frame: 1.5000; }
+    .desk [data-at="tape-1"] { --x: 14.49%; --y: 41.28%; --w: 21.80%; --h: 4.52%; --turn: -0.5deg; }
+    .desk [data-at="tape-2"] { --x: 14.91%; --y: 46.26%; --w: 21.80%; --h: 4.52%; --turn: 0.4deg; }
+    .desk [data-at="tape-3"] { --x: 14.29%; --y: 51.25%; --w: 21.80%; --h: 4.52%; --turn: -0.3deg; }
+    .desk [data-at="tape-4"] { --x: 14.70%; --y: 56.23%; --w: 21.80%; --h: 4.52%; --turn: 0.6deg; }
+    .desk [data-at="tape-5"] { --x: 14.60%; --y: 61.21%; --w: 21.80%; --h: 4.52%; --turn: -0.4deg; }
+    .desk [data-at="label"] { --x: 46.28%; --y: 50.93%; --w: 5.58%; --h: 8.37%; --in-sight: 59.7% 0, 100% 0, 100% 100%, 52.7% 100%; --turn: 0deg; }
+    .desk [data-at="sleeve"] { --x: 38.62%; --y: 50.31%; --w: 16.04%; --h: 24.07%; --turn: 4deg; }
+    .desk [data-at="angel"] { --x: 58.87%; --y: 43.50%; --w: 15.48%; --h: 23.22%; --in-sight: 76.5% 0, 0% 0, 0% 100%, 57.0% 100%; --turn: -7deg; }
+    .desk [data-at="sheet"] { --x: 72.76%; --y: 45.03%; --w: 22.76%; --h: 40.66%; --turn: 4deg; }
+    .desk [data-at="phone"] { --x: 89.86%; --y: 76.71%; --w: 10.15%; --h: 32.92%; --turn: 9deg; }
+
+    .dawn .tabletop { --frame: 1.5000; }
+    .dawn [data-at="sleeve"] { --x: 14.87%; --y: 51.86%; --w: 16.01%; --h: 24.02%; --turn: -5deg; }
+    .dawn [data-at="angel"] { --x: 36.59%; --y: 46.90%; --w: 15.48%; --h: 23.22%; --turn: 6deg; }
+    .dawn [data-at="sheet"] { --x: 60.35%; --y: 46.59%; --w: 22.76%; --h: 40.66%; --turn: -3deg; }
+    .dawn [data-at="phone"] { --x: 89.86%; --y: 76.71%; --w: 10.15%; --h: 32.92%; --turn: 9deg; }
+}
+
+@media (max-width: 767px) {
+    .desk .tabletop { --frame: 0.2651; }
+    .desk [data-at="angel"] { --x: 78.19%; --y: 27.74%; --w: 39.47%; --h: 10.46%; --turn: -7deg; }
+    .desk [data-at="label"] { --x: 49.44%; --y: 29.65%; --w: 15.25%; --h: 4.04%; --in-sight: 59.8% 0, 100% 0, 100% 100%, 52.8% 100%; --turn: 0deg; }
+    .desk [data-at="sleeve"] { --x: 28.51%; --y: 29.32%; --w: 43.83%; --h: 11.61%; --turn: 4deg; }
+    .desk [data-at="tape-1"] { --x: 44.33%; --y: 37.83%; --w: 77.44%; --h: 2.83%; --turn: -0.5deg; }
+    .desk [data-at="tape-2"] { --x: 45.80%; --y: 40.95%; --w: 77.44%; --h: 2.83%; --turn: 0.4deg; }
+    .desk [data-at="tape-3"] { --x: 43.59%; --y: 44.08%; --w: 77.44%; --h: 2.83%; --turn: -0.3deg; }
+    .desk [data-at="tape-4"] { --x: 45.06%; --y: 47.20%; --w: 77.44%; --h: 2.83%; --turn: 0.6deg; }
+    .desk [data-at="tape-5"] { --x: 44.70%; --y: 50.33%; --w: 77.44%; --h: 2.83%; --turn: -0.4deg; }
+    .desk [data-at="sheet"] { --x: 29.66%; --y: 78.60%; --w: 54.70%; --h: 17.26%; --turn: -3deg; }
+    .desk [data-at="phone"] { --x: 76.31%; --y: 82.60%; --w: 34.65%; --h: 19.86%; --turn: 6deg; }
+
+    .dawn .tabletop { --frame: 0.4673; }
+    .dawn [data-at="sheet"] { --x: 37.28%; --y: 56.60%; --w: 63.44%; --h: 35.29%; --turn: -3deg; }
+    .dawn [data-at="sleeve"] { --x: 22.90%; --y: 84.55%; --w: 38.11%; --h: 17.80%; --turn: -6deg; }
+}

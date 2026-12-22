@@ -7,9 +7,10 @@
 // there one piece at a time: flicked past, it still plays out in order, and
 // scrolling back undoes it. Each part goes by its own place on the screen, so
 // one a few screens down a phone waits to be seen. The easing is CSS
-// (works-scroll.css).
+// (grind.css).
 
 import { motionMs } from './motion-tokens.js';
+import { onScroll, shareAbove } from './scrolling.js';
 
 // The line sits this share of the screen's height above its bottom edge.
 const LINE_MARGIN = 0.15;
@@ -17,12 +18,6 @@ const LINE_MARGIN = 0.15;
 // pass in about two thirds of a second.
 const WEEK_GAP_MS = 12;
 const DAYS_PER_WEEK = 7;
-
-/** How much of a box `height` tall, with its top at `top`, lies above `line`: 0..1. */
-export function shareAbove(top, height, line) {
-    if (height <= 0) return 0;
-    return Math.min(1, Math.max(0, (line - top) / height));
-}
 
 /**
  * Returns `light(share)`: sets the leading `share` (0..1) of `groups`, each a
@@ -73,7 +68,7 @@ export function stageGrind(section) {
         .map(([over, groups, gap]) => ({ over: section.querySelector(over), light: createLighter(groups, gap) }));
     section.classList.add('is-staged');
 
-    const watch = () => {
+    onScroll(() => {
         const screen = window.innerHeight;
         // At the end of the page nothing can come any higher: the line drops
         // to the bottom edge with what is left to scroll, so the last parts
@@ -87,12 +82,8 @@ export function stageGrind(section) {
             return shareAbove(box.top, box.height, mark);
         });
         // The transitions come on with the first step of the arrival, never
-        // with the staging itself (works-scroll.css).
+        // with the staging itself (grind.css).
         if (shares.some((share) => share > 0)) section.classList.add('is-arriving');
         parts.forEach(({ light }, i) => light(shares[i]));
-    };
-
-    window.addEventListener('scroll', watch, { passive: true });
-    window.addEventListener('resize', watch);
-    watch();
+    });
 }

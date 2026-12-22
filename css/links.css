@@ -1,0 +1,38 @@
+/* A place further off opens out of the link that leads there (links.js), over
+   the page as it was, which goes dark under it like a work under the next. */
+::view-transition-group(root) {
+    animation-duration: var(--open-dur);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    mix-blend-mode: normal;
+    animation: var(--open-dur) var(--ease-smooth-out) both;
+}
+
+::view-transition-old(root) {
+    animation-name: page-darkens;
+}
+
+::view-transition-new(root) {
+    animation-name: page-opens;
+}
+
+/* The way round the page stays where it is, over all of it. */
+.ways {
+    view-transition-name: ways;
+}
+
+@keyframes page-darkens {
+    to { filter: brightness(0.3); }
+}
+
+@keyframes page-opens {
+    from { clip-path: inset(var(--opens-from, 50%)); }
+    to { clip-path: inset(0); }
+}
+
+/* Where a link has led is nothing to press: Safari would put a ring round it. */
+[tabindex="-1"]:focus-visible {
+    outline: none;
+}

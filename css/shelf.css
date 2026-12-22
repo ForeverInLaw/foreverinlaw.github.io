@@ -1,0 +1,171 @@
+/* What the works open with: their heading in thick letters on a shelf, a
+   photograph (scripts/scenes/shelf.py). Each letter is a project: under the hand
+   it takes the color of it (another photograph), and the wall beside says what it
+   is (letters.js). tabletop.css places things by [data-at]. */
+.works__head {
+    container-type: inline-size;
+    position: relative;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: clip;
+}
+
+/* Out of the dark the desk ends in. */
+.works__head::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0 0 auto;
+    height: 14vh;
+    background: linear-gradient(var(--bg), #0000);
+    pointer-events: none;
+}
+
+.shelf {
+    container-type: inline-size;
+    position: relative;
+    width: min(100cqw, max(900px, 100svh * var(--frame)));
+    aspect-ratio: var(--frame);
+}
+
+/* There is more wall in it than the frame, for a window of another shape. */
+.shelf__photo {
+    position: absolute;
+    inset: -45% -15%;
+    width: 130%;
+    height: 190%;
+    max-width: none;
+    mask: linear-gradient(#0000, #000 22%, #000 80%, #0000);
+}
+
+/* All that differs in it is the letter and the light it throws on what is
+   round it, so its edges run out unseen. */
+.shelf__turned {
+    background-size: 100% 100%;
+    mask: linear-gradient(90deg, #0000, #000 12%, #000 88%, #0000), linear-gradient(#0000, #000 8%, #000 92%, #0000);
+    mask-composite: intersect;
+    opacity: 0;
+    transition: opacity var(--duration-slow) var(--ease-out);
+}
+
+.shelf__tag {
+    z-index: 1;
+    display: grid;
+    grid-auto-flow: column;
+    place-content: center;
+    align-items: center;
+    color: #1d1512;
+    font-size: 1.24cqw;
+    font-stretch: 62%;
+    font-weight: 750;
+    line-height: 1;
+    white-space: nowrap;
+    transition: background-color var(--duration-quick);
+}
+
+.shelf__tag--long {
+    font-size: 0.94cqw;
+}
+
+/* The letter, its tag and the thing that is there. */
+.shelf__hit {
+    z-index: 2;
+    /* Reached by the keyboard, clear of the bar (ways.css). */
+    scroll-margin: 64px 0 16px;
+}
+
+.shelf a:focus-visible {
+    outline: none;
+}
+
+.shelf a:focus-visible .shelf__hit {
+    outline: 3px solid var(--fg);
+    outline-offset: 2px;
+}
+
+.shelf a:is(:focus-visible, :active) .shelf__turned {
+    opacity: 1;
+    transition-duration: var(--duration-quick);
+}
+
+.shelf a:is(:focus-visible, :active) .shelf__tag {
+    background: #ffbf5e;
+}
+
+@media (hover: hover) {
+    .shelf a:hover .shelf__turned {
+        opacity: 1;
+        transition-duration: var(--duration-quick);
+    }
+
+    .shelf a:hover .shelf__tag {
+        background: #ffbf5e;
+    }
+}
+
+.shelf__says {
+    position: absolute;
+    top: 55%;
+    left: 71%;
+    width: 26%;
+    font-size: max(14px, 1.08cqw);
+    line-height: 1.42;
+    text-wrap: pretty;
+}
+
+.shelf__says b {
+    display: block;
+    margin-bottom: 0.18em;
+    font-size: 3.7cqw;
+}
+
+.shelf__facts {
+    display: flex;
+    gap: 1.1em;
+    margin-top: 0.5em;
+    font-weight: 600;
+}
+
+/* The words stop shrinking with the shelf here. */
+@media (max-width: 1099px) {
+    .shelf__says {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+}
+
+@media (max-width: 767px) {
+    /* Four shelves, one above the other. */
+    .shelf {
+        width: min(100cqw, 520px);
+    }
+
+    .shelf__photo {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        mask: linear-gradient(#0000, #000 5%, #000 96%, #0000);
+    }
+
+    .shelf__tag {
+        font-size: 3.7cqw;
+    }
+
+    .shelf__tag--long {
+        font-size: 2.75cqw;
+    }
+
+    .shelf__says {
+        top: 88.5%;
+        left: 4.6%;
+        width: 90%;
+        font-size: 15px;
+    }
+
+    .shelf__says b {
+        font-size: 9cqw;
+    }
+}

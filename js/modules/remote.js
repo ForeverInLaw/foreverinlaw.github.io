@@ -1,20 +1,7 @@
-// Shared plumbing for the two sections that render Spotify's data: spotify.js
-// from a remote API, playlists.js from a file a script keeps fresh. Both
-// interpolate remote strings into markup, so escaping and URL safety are
-// decided here once rather than per module.
-
-const HTML_ENTITIES = {
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-};
+// Shared plumbing for data from elsewhere, the files our scripts keep fresh
+// included: how long to wait for it, and which of its addresses to trust.
 
 const DEFAULT_TIMEOUT_MS = 8000;
-
-/** Escapes a value for interpolation into an HTML template. */
-export const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => HTML_ENTITIES[c]);
 
 /**
  * Only http(s) URLs survive, so remote data can't inject javascript: or data:

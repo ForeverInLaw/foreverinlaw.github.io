@@ -6,19 +6,13 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<!-- Both set before the first paint. `js`: JS-only hiding never traps no-JS
-	     users. `has-stage`: a pointer that hovers gets the works as an index
-	     beside a stage (project-stage.js), and the list has to open in that
-	     layout rather than switch to it once the modules arrive. -->
-	<script>
-		document.documentElement.classList.add('js');
-		if (matchMedia('(hover: hover) and (pointer: fine)').matches) document.documentElement.classList.add('has-stage');
-	</script>
+	<!-- Set before the first paint, so JS-only hiding never traps no-JS users. -->
+	<script>document.documentElement.classList.add('js');</script>
 
 	<title>ForeverInLaw - Developer, co-founder of redstone.md</title>
-	<meta name="description" content="ForeverInLaw, co-founder of redstone.md. Networking tools, encrypted chat, web apps and bots. Selected works, GitHub activity and a now-playing Spotify card.">
+	<meta name="description" content="ForeverInLaw, co-founder of redstone.md. Networking tools, encrypted chat, web apps and bots. Selected works, GitHub activity and what is on Spotify right now.">
 	<meta name="author" content="ForeverInLaw">
-	<meta name="theme-color" content="#0c0b0a">
+	<meta name="theme-color" content="#1b0f12">
 	<link rel="canonical" href="https://zaebal.dev/">
 
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -31,7 +25,7 @@
 	<meta property="og:url" content="https://zaebal.dev/">
 	<meta property="og:site_name" content="ForeverInLaw">
 	<meta property="og:locale" content="en_US">
-	<meta property="og:image" content="https://zaebal.dev/og.png">
+	<meta property="og:image" content="https://zaebal.dev/og.png?v=2">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:image:alt" content="ForeverInLaw - Developer, co-founder of redstone.md">
@@ -39,7 +33,7 @@
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="ForeverInLaw - Developer, co-founder of redstone.md">
 	<meta name="twitter:description" content="Networking tools, encrypted chat, web apps and bots, mostly closed source.">
-	<meta name="twitter:image" content="https://zaebal.dev/og.png">
+	<meta name="twitter:image" content="https://zaebal.dev/og.png?v=2">
 
 	<script type="application/ld+json">
 	{
@@ -48,7 +42,7 @@
 		"name": "ForeverInLaw",
 		"alternateName": "Sergei",
 		"url": "https://zaebal.dev",
-		"image": "https://zaebal.dev/og.png",
+		"image": "https://zaebal.dev/og.png?v=2",
 		"jobTitle": "Software Developer",
 		"worksFor": { "@type": "Organization", "name": "redstone.md", "url": "https://redstone.md" },
 		"sameAs": [
@@ -62,321 +56,331 @@
 	}
 	</script>
 	<link rel="preload" href="fonts/archivo-latin-wdth.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="assets/desk/evening.webp" as="image" type="image/webp" media="(min-width: 768px)">
+	<link rel="preload" href="assets/desk/evening-tall.webp" as="image" type="image/webp" media="(max-width: 767px)">
 
 	<link rel="stylesheet" href="css/variables.css">
 	<link rel="stylesheet" href="css/base.css">
 	<link rel="stylesheet" href="css/layout.css">
-	<link rel="stylesheet" href="css/bio.css">
+	<link rel="stylesheet" href="css/ways.css">
+	<link rel="stylesheet" href="css/links.css">
+	<link rel="stylesheet" href="css/tabletop.css">
+	<link rel="stylesheet" href="css/desk-places.css">
+	<link rel="stylesheet" href="css/desk.css">
 	<link rel="stylesheet" href="css/works.css">
-	<link rel="stylesheet" href="css/preview.css">
-	<link rel="stylesheet" href="css/project-stage.css">
+	<link rel="stylesheet" href="css/shelf-places.css">
+	<link rel="stylesheet" href="css/shelf.css">
+	<link rel="stylesheet" href="css/scenes.css">
+	<link rel="stylesheet" href="css/credits.css">
+	<link rel="stylesheet" href="css/grind.css">
 	<link rel="stylesheet" href="css/day-dial.css">
-	<link rel="stylesheet" href="css/works-scroll.css">
-	<link rel="stylesheet" href="css/playlist-peek.css">
-	<script src="libs/gsap/gsap-bundle.min.js" defer></script>
+	<link rel="stylesheet" href="css/dawn.css">
 	<script type="module" src="js/app.js"></script>
 </head>
 
 <body>
-	<a href="#main-content" class="skip-link">Skip to content</a>
+	<a href="#works" class="skip-link">Skip to works</a>
 
-	<div class="layout">
-		<div class="bio-glow" aria-hidden="true"></div>
-		<aside class="bio" aria-label="About ForeverInLaw">
-			<div class="who">
-				<span class="who__avatar"><img src="https://github.com/ForeverInLaw.png?size=160" alt="" width="64" height="64"></span>
-				<p class="who__meta">
-					@nevermorelove<br>
-					<time class="who__clock t-text-swap" id="local-time" datetime="">--:--</time>
-					<span class="who__state t-text-swap" id="night-clock-state">after dark</span>
-				</p>
-			</div>
+	<nav class="ways" aria-label="On this page">
+		<a href="#works">Works</a>
+		<a href="#github">GitHub</a>
+		<a href="#contact">Contact</a>
+	</nav>
 
-			<h1 class="bio__name">Forever<br>InLaw</h1>
-			<p class="bio__line">I co-founded redstone.md and build <strong>networking tools, encrypted chat, web apps and bots</strong>, mostly closed source and mostly after dark.</p>
-
-			<nav class="socials" aria-label="Find me">
-				<div class="socials__row">
-					<a class="social social--telegram" href="https://t.me/nevermorelove" target="_blank" rel="noopener noreferrer" aria-label="Telegram" data-handle="@nevermorelove"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><path class="social__icon" d="M22 2 2 9.6l7.4 2.9L19 5.5l-7.6 8.4v6.6l3.4-4.2 4.7 3.5Z"/></g></svg></a>
-					<a class="social social--github" href="https://github.com/ForeverInLaw" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-handle="ForeverInLaw"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20) scale(1.5)"><path class="social__icon" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></g></svg></a>
-					<a class="social social--email" href="#" aria-label="Email" data-user="x" data-host="c0" data-tld="md"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><path d="M2 9.7l9.2 5.7a1.5 1.5 0 0 0 1.6 0L22 9.7V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path class="social__flap" d="M4 5h16a2 2 0 0 1 2 2v.4l-10 6.2L2 7.4V7a2 2 0 0 1 2-2Z"/></g></svg></a>
-					<a class="social social--youtube" href="https://www.youtube.com/channel/UCPwNfqoxDW0wELPkgm1v9og" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5"/><path class="social__play" d="M10 8.7v6.6l5.6-3.3Z"/></g></svg></a>
-					<a class="social social--instagram" href="https://instagram.com/sxwxrslxt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-handle="@sxwxrslxt"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g class="social__lines" transform="translate(20 20)"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle class="social__lens" cx="12" cy="12" r="4.1"/><circle class="social__flash" cx="17.3" cy="6.7" r="1.25"/></g></svg></a>
-					<a class="social social--spotify" href="https://open.spotify.com/user/aj9lqav0oqw73nb9ra85orfil?si=e17b7de344de4724" target="_blank" rel="noopener noreferrer" aria-label="Spotify"><svg class="social__face" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(20 20)"><circle class="social__ring" cx="12" cy="12" r="11"/><circle class="social__ring" cx="12" cy="12" r="11"/><circle cx="12" cy="12" r="11"/><path class="social__wave" d="M6.1 9.1c3.9-1.2 8.6-.9 12 1.1"/><path class="social__wave" d="M6.9 12.5c3.2-.9 6.9-.6 9.7 1"/><path class="social__wave" d="M7.8 15.6c2.4-.6 5-.4 7.1.8"/></g></svg></a>
-				</div>
-				<p class="socials__caption t-text-soft" id="socials-caption" aria-hidden="true"></p>
-			</nav>
-
-			<section class="music" aria-label="Music">
-				<h2 class="music__title spotify-title"><span class="t-text-swap">Loading...</span></h2>
-				<div id="spotify-now-playing" aria-live="polite" aria-atomic="true">
-					<!-- Holds the card's place from the first paint: the same boxes,
-					     empty, with a bar where each line of text will be (spotify.js
-					     puts the card in its place). -->
-					<div class="np-placeholder" aria-hidden="true">
-						<div class="np-card__art"></div>
-						<div class="np-card__info">
-							<div class="np-card__title"><span class="np-ghost"></span></div>
-							<div class="np-card__artist"><span class="np-ghost"></span></div>
-							<div class="np-card__progress"></div>
-						</div>
+	<main>
+		<!-- The desk in the evening, seen from right above (scripts/scenes/desk.py):
+		     a photograph, and on its blank cards and dark glass whatever is true
+		     right now. Each thing is a way to one side of its owner. -->
+		<section class="desk" id="top" aria-labelledby="name">
+			<div class="desk__stage">
+				<header class="desk__bar">
+					<div class="who">
+						<span class="who__avatar"><img src="https://github.com/ForeverInLaw.png?size=160" alt="" width="48" height="48"></span>
+						<p class="who__meta">
+							@nevermorelove<br>
+							<time class="who__clock t-text-swap" data-clock datetime="">--:--</time>
+							<span class="who__state t-text-swap" data-clock-state>after dark</span>
+						</p>
 					</div>
-				</div>
-				<ul class="playlists" id="playlists-container" aria-label="Playlists">
-					<li class="playlists__ghost" aria-hidden="true"></li>
-					<li class="playlists__ghost" aria-hidden="true"></li>
-					<li class="playlists__ghost" aria-hidden="true"></li>
-					<li class="playlists__ghost" aria-hidden="true"></li>
-					<li class="playlists__ghost" aria-hidden="true"></li>
-				</ul>
-				<p class="playlists__caption t-text-swap" id="playlists-caption" aria-hidden="true"></p>
-			</section>
-		</aside>
-
-		<main class="works" id="main-content">
-			<section class="projects" aria-labelledby="works-title">
-				<header class="works__head">
-					<h2 id="works-title">Selected works</h2>
-					<p class="works__count">15 projects of… many</p>
 				</header>
-
-				<div class="projects__body">
-				<ul class="project-list">
-					<li>
-						<a class="project-card" href="https://redstone.md" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/redstone.webp">
-							<div class="project-card__main">
-								<h3>Redstone</h3>
-								<div class="project-tags"><span class="project-tag">Design</span><span class="project-tag">Motion</span><span class="project-tag">Docker</span></div>
-							</div>
-							<p class="project-card__desc">Multilingual portfolio site for the redstone.md R&amp;D collective, which I designed, animated and took from the first sketch to production.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://redstone.md/projects/customerai" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/customerai.webp">
-							<div class="project-card__main">
-								<h3>CustomerAI</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">AI</span><span class="project-tag">MongoDB</span></div>
-							</div>
-							<p class="project-card__desc">Visual editor for AI support conversations, where decision branches, agents and tools are wired together on a canvas and a chat can be handed over to a human operator.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/redstone-md/g3" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/g3.webp">
-							<div class="project-card__main">
-								<h3>g3</h3>
-								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">S3</span><span class="project-tag">Google Drive</span><span class="project-tag">Next.js</span></div>
-							</div>
-							<p class="project-card__desc">S3-compatible API backed by Google Drive. A single Go binary pools several Drive accounts, keeps object metadata in SQLite and ships with a web panel.</p>
-							<div class="project-meta"><span class="status status--oss">OSS</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/redstone-md/mosh-flutter" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/mosh.webp">
-							<div class="project-card__main">
-								<h3>Mosh</h3>
-								<div class="project-tags"><span class="project-tag">Flutter</span><span class="project-tag">Rust</span><span class="project-tag">OpenMLS</span></div>
-							</div>
-							<p class="project-card__desc">Desktop-first decentralized messenger on the Moss runtime, with private 1:1 chats built around OpenMLS, tracker-based discovery and fingerprints confirmed out of band.</p>
-							<div class="project-meta"><span class="status status--wip">WIP</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://redstone.md/projects/owork365" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/trellis.webp">
-							<div class="project-card__main">
-								<h3>Trellis</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">tRPC</span><span class="project-tag">Prisma</span><span class="project-tag">PostgreSQL</span></div>
-							</div>
-							<p class="project-card__desc">Field-service platform where dispatchers plan visits on a Gantt schedule and technicians fill in forms, collect signatures and generate PDF reports from a mobile portal.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://redstone.md/projects/balansear" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/balansear.webp">
-							<div class="project-card__main">
-								<h3>Balansear</h3>
-								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">DNS</span><span class="project-tag">Geo-routing</span></div>
-							</div>
-							<p class="project-card__desc">Authoritative DNS that answers with a healthy server picked by the client's ASN and location, and keeps cached answers apart for each client network.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://redstone.md/projects/crooked-arm-s-tma" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/reed.webp">
-							<div class="project-card__main">
-								<h3>Reed</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">Telegram Mini App</span><span class="project-tag">MongoDB</span></div>
-							</div>
-							<p class="project-card__desc">Telegram Mini App for customer support, with ticket queues, file sharing and live updates inside Telegram and an interface that follows the user's Telegram theme.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2026<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://t.me/axiome_ai_bot" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/axiome.webp">
-							<div class="project-card__main">
-								<h3>Axiome Chat</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">AI</span></div>
-							</div>
-							<p class="project-card__desc">Chat with Google Gemini that runs as a Next.js site and as a Telegram Web App, and takes payment in crypto.</p>
-							<div class="project-meta"><span class="status status--archived">Archived</span><span>2025<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://dev.cosymc.net/" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/cosymc.webp">
-							<div class="project-card__main">
-								<h3>CosyMC</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">GameDev</span></div>
-							</div>
-							<p class="project-card__desc">The web side of a Minecraft project: a portal tied into the game launcher, where players also manage their skins.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2025<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://eliasklarherz.eugenhergert.com/" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/elias.webp">
-							<div class="project-card__main">
-								<h3>Eugen Hergert</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">TypeScript</span><span class="project-tag">Docker</span></div>
-							</div>
-							<p class="project-card__desc">Personal website for a German children's book author, pre-rendered so search engines read it whole, with sections that reveal on scroll, served from Docker through a Cloudflare Tunnel.</p>
-							<div class="project-meta"><span class="status status--active">Active</span><span>2025<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://naturalis.beauty" target="_blank" rel="noopener noreferrer" data-screenshot="screenshots/naturalis.webp">
-							<div class="project-card__main">
-								<h3>Naturalis by Anastasiia</h3>
-								<div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">GSAP</span><span class="project-tag">i18n</span><span class="project-tag">Motion</span></div>
-							</div>
-							<p class="project-card__desc">Landing page in German and Russian for a cosmetics and wellness business, with a parallax hero, before-and-after comparisons and services that animate in as the page scrolls.</p>
-							<div class="project-meta"><span class="status status--archived">Archived</span><span>2025<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/redstone-md/moss" target="_blank" rel="noopener noreferrer">
-							<div class="project-card__main">
-								<h3>Moss</h3>
-								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">CGO</span><span class="project-tag">P2P</span><span class="project-tag">Noise</span></div>
-							</div>
-							<p class="project-card__desc">Embeddable P2P mesh core in Go that ships as a C library, with Noise-encrypted transport, tracker bootstrapping, scored pubsub and FFI examples for five languages.</p>
-							<div class="project-meta"><span class="status status--wip">WIP</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/redstone-md/shield" target="_blank" rel="noopener noreferrer">
-							<div class="project-card__main">
-								<h3>Shield</h3>
-								<div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">Telegram</span><span class="project-tag">AI</span><span class="project-tag">Lua</span></div>
-							</div>
-							<p class="project-card__desc">Self-hosted Telegram moderation and anti-spam bot. Fast local checks score every message, harder cases go on to LLM and vision models, and Lua plugins add project-specific rules.</p>
-							<div class="project-meta"><span class="status status--oss">OSS</span><span>2026<span class="project-role"> · Team</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/ForeverInLaw/ForeverLaw-Escrow/" target="_blank" rel="noopener noreferrer">
-							<div class="project-card__main">
-								<h3>ForeverLaw Escrow</h3>
-								<div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">MySQL</span></div>
-							</div>
-							<p class="project-card__desc">Escrow bot that holds a payment between two people until their deal closes, and takes Telegram Stars, crypto or Bitpapa.</p>
-							<div class="project-meta"><span class="status status--oss">OSS</span><span>2025<span class="project-role"> · Client</span></span></div>
-						</a>
-					</li>
-					<li>
-						<a class="project-card" href="https://github.com/ForeverInLaw/whispertocode" target="_blank" rel="noopener noreferrer">
-							<div class="project-card__main">
-								<h3>WhisperToCode</h3>
-								<div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">Automation</span><span class="project-tag">Speech Recognition</span><span class="project-tag">ML/AI</span></div>
-							</div>
-							<p class="project-card__desc">Cross-platform push-to-talk dictation: hold a key, speak, and a speech-to-text model types the words into whichever input has focus, in several languages.</p>
-							<div class="project-meta"><span class="status status--oss">OSS</span><span>2025<span class="project-role"> · Solo</span></span></div>
-						</a>
-					</li>
-				</ul>
-				<!-- Phones open on the projects with a picture; this brings in the
-				     rest (works-more.js). -->
-				<button class="works__more" type="button" hidden></button>
-				<!-- Desktop stage beside the list (project-stage.js). It repeats the
-				     hovered row for sighted pointer users; the list stays the content. -->
-				<a class="project-stage" id="project-stage" aria-hidden="true" tabindex="-1" target="_blank" rel="noopener noreferrer" hidden>
-					<div class="project-stage__frame">
-						<div class="project-stage__shots"></div>
-						<p class="project-stage__poster"><span></span></p>
+				<div class="tabletop">
+					<picture><source media="(max-width: 767px)" srcset="assets/desk/evening-tall.webp"><img class="tabletop__photo" src="assets/desk/evening.webp" alt="" decoding="async"></picture>
+					<div class="leaves" aria-hidden="true"><div class="leaves__far"><i></i></div><div class="leaves__near"><i></i></div></div>
+					<h1 class="tabletop__name" id="name"><span>Forever</span><span>InLaw</span></h1>
+					<picture><source media="(max-width: 767px)" srcset="assets/desk/evening-tall.webp"><img class="tabletop__photo tabletop__things" src="assets/desk/evening.webp" alt="" decoding="async"></picture>
+					<a class="print sleeve" data-at="sleeve" target="_blank" rel="noopener noreferrer"><img alt=""></a>
+					<a class="print" data-at="angel" href="https://github.com/ForeverInLaw" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><img src="https://github.com/ForeverInLaw.png?size=460" alt=""></a>
+					<a class="print sheet" data-at="sheet" href="#github">
+						<p>$ git log --since=1.year | wc -l</p>
+						<b class="sheet__total">&nbsp;</b>
+						<p class="sheet__rest">&nbsp;</p>
+						<p>$ git log --oneline -5</p>
+						<ul class="sheet__commits"></ul>
+						<p>$ ./months.sh</p>
+						<ul class="sheet__months"></ul>
+					</a>
+					<picture><source media="(max-width: 767px)" srcset="assets/desk/evening-tall.webp"><img class="tabletop__photo tabletop__over" src="assets/desk/evening.webp" alt="" decoding="async"></picture>
+					<!-- What the label of the record says goes round it (desk-music.js). -->
+					<div class="print label" data-at="label" aria-hidden="true">
+						<div class="label__sight"><div class="label__face">
+							<svg viewBox="0 0 200 200"><path id="label-round" d="M100 188a88 88 0 1 1 .1 0" fill="none"/><text><textPath href="#label-round" textLength="545"></textPath></text></svg>
+							<img alt="">
+						</div></div>
 					</div>
-					<div class="project-stage__info">
-						<p class="project-stage__title"></p>
-						<p class="project-stage__desc"></p>
-						<div class="project-tags"></div>
-					</div>
-					<!-- The way out, as one more row level with the last of the index. -->
-					<div class="project-stage__foot">
-						<p class="project-stage__meta"></p>
-					</div>
-				</a>
-				</div>
-			</section>
-
-			<!-- Everything after the works: on desktop it rises over them as one
-			     sheet (works-scroll.js). -->
-			<div class="works__sheet">
-			<section class="grind" aria-labelledby="grind-title">
-				<header class="works__head">
-					<h2 id="grind-title">On GitHub</h2>
-					<p class="works__count" id="grind-total">Last 12 months</p>
-				</header>
-				<p class="grind__sentence" id="grind-sentence">Counting commits&hellip;</p>
-				<div class="grind__body">
-					<div class="heatmap">
-						<div class="heatmap__scroll">
-							<div class="heatmap__months" id="heatmap-months" aria-hidden="true"></div>
-							<div class="heatmap__grid" id="heatmap" role="img" aria-label="Contribution heatmap"></div>
-						</div>
-						<p class="heatmap__tip" id="heatmap-tip" aria-hidden="true"></p>
-					</div>
-					<div class="pushes">
-						<h3 class="grind__label">Latest pushes</h3>
-						<ol class="pushes__list" id="recent-pushes"></ol>
-					</div>
-					<div class="grind__notes">
-						<p class="grind__records" id="grind-records"></p>
-						<!-- The latest public commits; shown once there are any. -->
-						<div class="commits" id="commit-log" hidden>
-							<h3 class="grind__label">Latest commits</h3>
-							<ol class="commits__list" id="latest-commits"></ol>
-						</div>
-					</div>
-					<!-- Commits by hour of the day (day-dial.js); shown once there are any. -->
-					<div class="dial" id="day-dial" hidden>
-						<h3 class="grind__label">Around the clock</h3>
-						<div class="dial__face">
-							<svg class="dial__plot" viewBox="0 0 280 280" role="img" aria-label="Commits by hour of the day"></svg>
-							<p class="dial__readout" aria-hidden="true">
-								<span class="dial__hour"></span>
-								<strong class="dial__count"></strong>
-								<span>commits</span>
-							</p>
-						</div>
-						<p class="dial__note"></p>
+					<ul class="tapes" aria-label="Playlists">
+						<li class="tape" data-at="tape-1"><a target="_blank" rel="noopener noreferrer"><span class="tape__case"><span class="tape__label"><span class="tape__count"></span><b class="tape__name"></b></span></span></a></li>
+						<li class="tape" data-at="tape-2"><a target="_blank" rel="noopener noreferrer"><span class="tape__case"><span class="tape__label"><span class="tape__count"></span><b class="tape__name"></b></span></span></a></li>
+						<li class="tape" data-at="tape-3"><a target="_blank" rel="noopener noreferrer"><span class="tape__case"><span class="tape__label"><span class="tape__count"></span><b class="tape__name"></b></span></span></a></li>
+						<li class="tape" data-at="tape-4"><a target="_blank" rel="noopener noreferrer"><span class="tape__case"><span class="tape__label"><span class="tape__count"></span><b class="tape__name"></b></span></span></a></li>
+						<li class="tape" data-at="tape-5"><a target="_blank" rel="noopener noreferrer"><span class="tape__case"><span class="tape__label"><span class="tape__count"></span><b class="tape__name"></b></span></span></a></li>
+					</ul>
+					<div class="leaves leaves--things" aria-hidden="true"><div class="leaves__far"><i></i></div><div class="leaves__near"><i></i></div></div>
+					<nav class="phone" data-at="phone" aria-label="Find me">
+						<p class="phone__clock"><time class="t-text-swap" data-clock datetime="">--:--</time><span class="t-text-swap" data-clock-state>after dark</span></p>
+						<a href="https://t.me/nevermorelove" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 2 9.6l7.4 2.9L19 5.5l-7.6 8.4v6.6l3.4-4.2 4.7 3.5Z" stroke="currentColor" stroke-linejoin="round"/></svg>Telegram</a>
+						<a href="https://github.com/ForeverInLaw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="scale(1.5)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a>
+						<a href="#" data-user="x" data-host="c0" data-tld="md"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.7l9.2 5.7a1.5 1.5 0 0 0 1.6 0L22 9.7V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><path d="M4 5h16a2 2 0 0 1 2 2v.4l-10 6.2L2 7.4V7a2 2 0 0 1 2-2Z"/></svg>Email</a>
+						<a href="https://instagram.com/sxwxrslxt/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/></g><circle cx="17.3" cy="6.7" r="1.25"/></svg>Instagram</a>
+						<a href="https://www.youtube.com/channel/UCPwNfqoxDW0wELPkgm1v9og" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5"/><path class="phone__cut" d="M10 8.7v6.6l5.6-3.3Z"/></svg>YouTube</a>
+						<a href="https://open.spotify.com/user/aj9lqav0oqw73nb9ra85orfil?si=e17b7de344de4724" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><g class="phone__cut" fill="none" stroke-linecap="round"><path stroke-width="2.1" d="M6.1 9.1c3.9-1.2 8.6-.9 12 1.1"/><path stroke-width="1.8" d="M6.9 12.5c3.2-.9 6.9-.6 9.7 1"/><path stroke-width="1.5" d="M7.8 15.6c2.4-.6 5-.4 7.1.8"/></g></svg>Spotify</a>
+					</nav>
+					<div class="desk__words">
+						<p class="playing t-text-soft"></p>
+						<p class="desk__line">I co-founded redstone.md and build networking tools, encrypted chat, web apps and bots, mostly closed source and mostly after dark.</p>
 					</div>
 				</div>
-			</section>
-
-			<footer class="site-footer">
-				<p>&copy; <span id="year"></span> ForeverInLaw</p>
-			</footer>
 			</div>
-		</main>
-	</div>
+		</section>
+
+		<!-- Works. The main ones are scenes: a frame that opens to the whole
+		     screen and stands there, the name tucked behind the object
+		     (scenes.js, scenes.css). The others are a line each (credits.js,
+		     credits.css). Without motion the scenes are a plain column of stills. -->
+		<section class="works" id="works" aria-labelledby="works-title">
+			<div class="scenes">
+				<div class="works__lead">
+				<header class="works__head">
+					<!-- The heading is thirteen letters and there are thirteen projects, so
+					     each letter is one of them (scripts/scenes/shelf.py, letters.js). -->
+					<div class="shelf">
+						<picture>
+							<source media="(max-width: 767px)" srcset="assets/shelf/shelf-tall.webp" width="1170" height="3702">
+							<img class="shelf__photo" src="assets/shelf/shelf.webp" alt="" width="3120" height="2187" loading="lazy" decoding="async">
+						</picture>
+						<h2 class="unseen" id="works-title">Selected works</h2>
+						<ul aria-label="Projects">
+							<li><a href="#redstone"><i class="shelf__turned" data-at="redstone-turned"></i><span class="print shelf__tag" data-at="redstone">Redstone</span><i class="shelf__hit" data-at="redstone-hit"></i></a></li>
+							<li><a href="#moss"><i class="shelf__turned" data-at="moss-turned"></i><span class="print shelf__tag" data-at="moss">Moss</span><i class="shelf__hit" data-at="moss-hit"></i></a></li>
+							<li><a href="#mosh"><i class="shelf__turned" data-at="mosh-turned"></i><span class="print shelf__tag" data-at="mosh">Mosh</span><i class="shelf__hit" data-at="mosh-hit"></i></a></li>
+							<li><a href="#shield"><i class="shelf__turned" data-at="shield-turned"></i><span class="print shelf__tag" data-at="shield">Shield</span><i class="shelf__hit" data-at="shield-hit"></i></a></li>
+							<li><a href="#customerai"><i class="shelf__turned" data-at="customerai-turned"></i><span class="print shelf__tag" data-at="customerai">CustomerAI</span><i class="shelf__hit" data-at="customerai-hit"></i></a></li>
+							<li><a href="#whispertocode"><i class="shelf__turned" data-at="whispertocode-turned"></i><span class="print shelf__tag shelf__tag--long" data-at="whispertocode">WhisperToCode</span><i class="shelf__hit" data-at="whispertocode-hit"></i></a></li>
+							<li><a href="#cosymc"><i class="shelf__turned" data-at="cosymc-turned"></i><span class="print shelf__tag" data-at="cosymc">CosyMC</span><i class="shelf__hit" data-at="cosymc-hit"></i></a></li>
+							<li><a href="#trellis"><i class="shelf__turned" data-at="trellis-turned"></i><span class="print shelf__tag" data-at="trellis">Trellis</span><i class="shelf__hit" data-at="trellis-hit"></i></a></li>
+							<li><a href="#balansear"><i class="shelf__turned" data-at="balansear-turned"></i><span class="print shelf__tag" data-at="balansear">Balansear</span><i class="shelf__hit" data-at="balansear-hit"></i></a></li>
+							<li><a href="#reed"><i class="shelf__turned" data-at="reed-turned"></i><span class="print shelf__tag" data-at="reed">Reed</span><i class="shelf__hit" data-at="reed-hit"></i></a></li>
+							<li><a href="#eugen-hergert"><i class="shelf__turned" data-at="eugen-hergert-turned"></i><span class="print shelf__tag shelf__tag--long" data-at="eugen-hergert">Eugen Hergert</span><i class="shelf__hit" data-at="eugen-hergert-hit"></i></a></li>
+							<li><a href="#naturalis-by-anastasiia"><i class="shelf__turned" data-at="naturalis-by-anastasiia-turned"></i><span class="print shelf__tag" data-at="naturalis-by-anastasiia">Naturalis<span class="unseen"> by Anastasiia</span></span><i class="shelf__hit" data-at="naturalis-by-anastasiia-hit"></i></a></li>
+							<li><a href="#g3"><i class="shelf__turned" data-at="g3-turned"></i><span class="print shelf__tag" data-at="g3">g3</span><i class="shelf__hit" data-at="g3-hit"></i></a></li>
+						</ul>
+						<div class="shelf__says">
+							<b>13 projects</b>
+							<p>of&hellip; many. Every letter here is one of them.</p>
+							<p class="shelf__facts"></p>
+						</div>
+					</div>
+				</header>
+				</div>
+				<article class="scene" id="redstone">
+					<a class="scene__frame" href="https://redstone.md" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/redstone.webp" alt="A red stone split in three like the redstone.md mark, standing on dark rock in the light of a window" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>Redstone</h3>
+						<img class="scene__photo scene__object" src="assets/works/redstone.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Multilingual portfolio site for the redstone.md R&amp;D collective, which I designed, animated and took from the first sketch to production.</p>
+							<p class="work__meta"><span class="status status--active">Active</span><span>2026</span><span>Client</span><span>Design, Motion, Docker</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="customerai">
+					<a class="scene__frame" href="https://redstone.md/projects/customerai" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/customerai.webp" alt="A pegboard with chat nodes as black modules, patched together with cables, the last of them the cord of an orange telephone" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>CustomerAI</h3>
+						<img class="scene__photo scene__object" src="assets/works/customerai.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Visual editor for AI support conversations, where decision branches, agents and tools are wired together on a canvas and a chat can be handed over to a human operator.</p>
+							<p class="work__meta"><span class="status status--active">Active</span><span>2026</span><span>Team</span><span>Next.js, AI, MongoDB</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="g3">
+					<a class="scene__frame" href="https://github.com/redstone-md/g3" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/g3.webp" alt="An enclosure with four different drives, the 5 TB one pulled out, and a single blue cable leaving it" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>g3</h3>
+						<img class="scene__photo scene__object" src="assets/works/g3.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">S3-compatible API backed by Google Drive. A single Go binary pools several Drive accounts, keeps object metadata in SQLite and ships with a web panel.</p>
+							<p class="work__meta"><span class="status status--oss">OSS</span><span>2026</span><span>Team</span><span>Go, S3, Google Drive, Next.js</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="mosh">
+					<a class="scene__frame" href="https://github.com/redstone-md/mosh-flutter" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/mosh.webp" alt="A wooden tally split in two on moss, one half marked Alex and the other Maya, with a mushroom, a key, a turtle and a flame cut in half between them" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>Mosh</h3>
+						<img class="scene__photo scene__object" src="assets/works/mosh.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Desktop-first decentralized messenger on the Moss runtime, with private 1:1 chats built around OpenMLS, tracker-based discovery and fingerprints confirmed out of band.</p>
+							<p class="work__meta"><span class="status status--wip">WIP</span><span>2026</span><span>Team</span><span>Flutter, Rust, OpenMLS</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="trellis">
+					<a class="scene__frame" href="https://redstone.md/projects/owork365" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/trellis.webp" alt="A dispatcher's whiteboard with the visits of four technicians as magnets along the hours of a day, one of them just moved to another person, and a job sheet with a customer's signature" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>Trellis</h3>
+						<img class="scene__photo scene__object" src="assets/works/trellis.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Field-service platform where dispatchers plan visits on a Gantt schedule and technicians fill in forms, collect signatures and generate PDF reports from a mobile portal.</p>
+							<p class="work__meta"><span class="status status--active">Active</span><span>2026</span><span>Client</span><span>Next.js, tRPC, Prisma, PostgreSQL</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="balansear">
+					<a class="scene__frame" href="https://redstone.md/projects/balansear" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/balansear.webp" alt="A model railway where the points lead a blue container past the closed track to 10.0.0.1 and on to 1.1.1.1, whose signal is green" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>Balansear</h3>
+						<img class="scene__photo scene__object" src="assets/works/balansear.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Authoritative DNS that answers with a healthy server picked by the client's ASN and location, and keeps cached answers apart for each client network.</p>
+							<p class="work__meta"><span class="status status--active">Active</span><span>2026</span><span>Team</span><span>Go, DNS, Geo-routing</span></p>
+						</div>
+					</a>
+				</article>
+				<article class="scene" id="reed">
+					<a class="scene__frame" href="https://redstone.md/projects/crooked-arm-s-tma" target="_blank" rel="noopener noreferrer">
+						<img class="scene__photo" src="assets/works/reed.webp" alt="A red take-a-number dispenser on a tiled wall, with ticket 047 hanging out" width="2100" height="1400" loading="lazy" decoding="async">
+						<h3>Reed</h3>
+						<img class="scene__photo scene__object" src="assets/works/reed.webp" alt="" width="2100" height="1400" loading="lazy" decoding="async">
+						<div class="scene__about">
+							<p class="work__desc">Telegram Mini App for customer support, with ticket queues, file sharing and live updates inside Telegram and an interface that follows the user's Telegram theme.</p>
+							<p class="work__meta"><span class="status status--active">Active</span><span>2026</span><span>Client</span><span>Next.js, Telegram Mini App, MongoDB</span></p>
+						</div>
+					</a>
+				</article>
+			</div>
+			<ul class="credits" aria-label="More projects">
+				<li class="credit" id="moss" style="--tone: #7fe08f">
+					<a href="https://github.com/redstone-md/moss" target="_blank" rel="noopener noreferrer">
+						<h3><span>Moss</span></h3>
+						<p class="credit__line">Embeddable P2P mesh core in Go that ships as a C library.</p>
+						<p class="credit__when"><span>2026</span><span>WIP</span></p>
+					</a>
+				</li>
+				<li class="credit" id="shield" style="--tone: #7d9dff">
+					<a href="https://github.com/redstone-md/shield" target="_blank" rel="noopener noreferrer">
+						<h3><span>Shield</span></h3>
+						<p class="credit__line">Self-hosted moderation and anti-spam bot for Telegram.</p>
+						<p class="credit__when"><span>2026</span><span>OSS</span></p>
+					</a>
+				</li>
+				<li class="credit" id="whispertocode" style="--tone: #dde5f0">
+					<a href="https://github.com/ForeverInLaw/whispertocode" target="_blank" rel="noopener noreferrer">
+						<h3><span>WhisperToCode</span></h3>
+						<p class="credit__line">Hold a key, speak, and the words are typed into any app.</p>
+						<p class="credit__when"><span>2025</span><span>OSS</span></p>
+					</a>
+				</li>
+				<li class="credit" id="cosymc" style="--tone: #35c9c0">
+					<a href="https://dev.cosymc.net/" target="_blank" rel="noopener noreferrer">
+						<h3><span>CosyMC</span></h3>
+						<p class="credit__line">Web portal of a Minecraft project, tied into its launcher.</p>
+						<p class="credit__when"><span>2025</span><span>Active</span></p>
+					</a>
+				</li>
+				<li class="credit" id="eugen-hergert" style="--tone: #a9c78f">
+					<a href="https://eliasklarherz.eugenhergert.com/" target="_blank" rel="noopener noreferrer">
+						<h3><span>Eugen Hergert</span></h3>
+						<p class="credit__line">Personal website for a German children's book author.</p>
+						<p class="credit__when"><span>2025</span><span>Active</span></p>
+					</a>
+				</li>
+				<li class="credit" id="naturalis-by-anastasiia" style="--tone: #f0cdb8">
+					<a href="https://naturalis.beauty" target="_blank" rel="noopener noreferrer">
+						<h3><span>Naturalis by Anastasiia</span></h3>
+						<p class="credit__line">Landing page for a cosmetics and wellness business.</p>
+						<p class="credit__when"><span>2025</span><span>Archived</span></p>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="grind" id="github" aria-labelledby="grind-title">
+		<div class="grind__inside">
+			<header class="grind__head">
+				<h2 id="grind-title">On GitHub</h2>
+				<p class="grind__total" id="grind-total">Last 12 months</p>
+			</header>
+			<p class="grind__sentence" id="grind-sentence">Counting commits&hellip;</p>
+			<div class="grind__body">
+				<div class="heatmap">
+					<div class="heatmap__scroll">
+						<div class="heatmap__months" id="heatmap-months" aria-hidden="true"></div>
+						<div class="heatmap__grid" id="heatmap" role="img" aria-label="Contribution heatmap"></div>
+					</div>
+					<p class="heatmap__tip" id="heatmap-tip" aria-hidden="true"></p>
+				</div>
+				<div class="pushes">
+					<h3 class="grind__label">Latest pushes</h3>
+					<ol class="pushes__list" id="recent-pushes"></ol>
+				</div>
+				<div class="grind__notes">
+					<p class="grind__records" id="grind-records"></p>
+					<!-- The latest public commits; shown once there are any. -->
+					<div class="commits" id="commit-log" hidden>
+						<h3 class="grind__label">Latest commits</h3>
+						<ol class="commits__list" id="latest-commits"></ol>
+					</div>
+				</div>
+				<!-- Commits by hour of the day (day-dial.js); shown once there are any. -->
+				<div class="dial" id="day-dial" hidden>
+					<h3 class="grind__label">Around the clock</h3>
+					<div class="dial__face">
+						<svg class="dial__plot" viewBox="0 0 280 280" role="img" aria-label="Commits by hour of the day"></svg>
+						<p class="dial__readout" aria-hidden="true">
+							<span class="dial__hour"></span>
+							<strong class="dial__count"></strong>
+							<span>commits</span>
+						</p>
+					</div>
+					<p class="dial__note"></p>
+				</div>
+			</div>
+		</div>
+		</section>
+	</main>
+
+	<!-- The same desk a few hours later (dawn.js). -->
+	<footer class="dawn" id="contact">
+		<div class="tabletop">
+			<picture><source media="(max-width: 767px)" srcset="assets/desk/morning-tall.webp"><img class="tabletop__photo" src="assets/desk/morning.webp" alt="" decoding="async" loading="lazy"></picture>
+			<h2 class="tabletop__name">Good <span>night.</span></h2>
+			<picture><source media="(max-width: 767px)" srcset="assets/desk/morning-tall.webp"><img class="tabletop__photo tabletop__things" src="assets/desk/morning.webp" alt="" decoding="async" loading="lazy"></picture>
+			<div class="print sleeve" data-at="sleeve"><img alt="" loading="lazy"></div>
+			<div class="print" data-at="angel"><img src="https://github.com/ForeverInLaw.png?size=460" alt="" loading="lazy"></div>
+			<ul class="print sheet dawn__ways" data-at="sheet" aria-label="Contact">
+				<li><a href="https://t.me/nevermorelove" target="_blank" rel="noopener noreferrer"><b>Telegram</b>@nevermorelove</a></li>
+				<li><a href="#" data-user="x" data-host="c0" data-tld="md"><b>Email</b><span data-address></span></a></li>
+				<li><a href="https://github.com/ForeverInLaw" target="_blank" rel="noopener noreferrer"><b>GitHub</b>ForeverInLaw</a></li>
+				<li><a href="https://instagram.com/sxwxrslxt/" target="_blank" rel="noopener noreferrer"><b>Instagram</b>@sxwxrslxt</a></li>
+			</ul>
+			<picture><source media="(max-width: 767px)" srcset="assets/desk/morning-tall.webp"><img class="tabletop__photo tabletop__over" src="assets/desk/morning.webp" alt="" decoding="async" loading="lazy"></picture>
+		</div>
+		<p class="dawn__note">&copy; <span id="year"></span> ForeverInLaw</p>
+	</footer>
 
 	<script>
 		document.getElementById('year').textContent = new Date().getFullYear();
-
-		// Each row's place in the cascade the works list comes in by (works.css).
-		// Set here, ahead of the first paint: set later, it would move the delays
-		// of rows already on their way in.
-		document.querySelectorAll('.project-list > li').forEach((row, index) => {
-			row.style.setProperty('--i', String(index));
-		});
 	</script>
 </body>
 

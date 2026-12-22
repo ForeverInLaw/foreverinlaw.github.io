@@ -1,0 +1,101 @@
+/* The other works, after the scenes: a line each, like closing credits. The
+   one pointed at is lit across the screen in the project's own colour. */
+
+.credits {
+    display: grid;
+    align-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 10vh 0;
+    background: linear-gradient(var(--ember), var(--bg) 85%);
+}
+
+.credit {
+    scroll-margin-top: 30vh;
+}
+
+.credit a {
+    display: grid;
+    grid-template-columns: 58vw 1fr auto;
+    gap: 2vw;
+    align-items: center;
+    padding: 1.1vh var(--edge);
+    font-size: clamp(16px, 1.25vw, 21px);
+    line-height: 1.35;
+    transition: opacity 200ms var(--ease-smooth-out);
+}
+
+.credit h3 {
+    overflow: clip;
+    padding-bottom: 0.1em;
+    margin-bottom: -0.1em;
+    font-size: min(7.2vw, 12.4vh);
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.credit h3 span {
+    display: inline-block;
+}
+
+.credit__line {
+    max-width: 34ch;
+    text-wrap: pretty;
+}
+
+.credit__when {
+    min-width: 5em;
+    color: color-mix(in srgb, var(--muted) 60%, var(--fg));
+}
+
+.credit__when span {
+    display: block;
+}
+
+/* .is-pointed: under the mouse (credits.js). */
+.credits:has(.is-pointed) a:not(.is-pointed) {
+    opacity: 0.3;
+}
+
+.credit a.is-pointed {
+    transition-duration: var(--duration-micro);
+}
+
+.credit a:is(.is-pointed, :focus-visible, :active),
+.credit a:is(.is-pointed, :focus-visible, :active) .credit__when {
+    background: var(--tone);
+    color: var(--bg);
+}
+
+@media (max-width: 767px) {
+    .credit a {
+        grid-template-columns: 1fr auto;
+        gap: 6px 20px;
+        padding-block: 14px;
+    }
+
+    .credit h3 {
+        grid-column: 1 / -1;
+        font-size: 11.6vw;
+    }
+}
+
+/* ── coming up, once (credits.js) ── */
+
+.credits.is-live .credit h3 span {
+    transform: translateY(115%);
+}
+
+.credits.is-live .credit p {
+    opacity: 0;
+}
+
+.credits.is-live .credit.is-up h3 span {
+    transform: none;
+    transition: transform var(--rise-dur) var(--ease-smooth-out);
+}
+
+.credits.is-live .credit.is-up p {
+    opacity: 1;
+    transition: opacity var(--words-dur) ease-out 260ms;
+}

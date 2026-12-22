@@ -1,0 +1,99 @@
+/* The end of the night: the desk of the opening in the morning (dawn.js). */
+.dawn {
+    --dawn: 1;
+    container-type: inline-size;
+    position: relative;
+    display: flow-root;
+    overflow: clip;
+    background: #2e2119;
+}
+
+/* The night still over it, let go of as the morning comes. */
+.dawn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--bg);
+    opacity: calc((1 - var(--dawn)) * 0.94);
+    pointer-events: none;
+}
+
+.dawn .tabletop__things {
+    --cut: url(../assets/desk/morning-things.webp);
+}
+
+.dawn .tabletop__over {
+    --cut: url(../assets/desk/morning-over.webp);
+}
+
+/* The ways to go on, where the commits were. */
+.dawn__ways {
+    --paper: 27.1cqw;
+    --dots: 1.05cqw;
+}
+
+.dawn__ways::after {
+    content: "$ cat contacts" / "";
+    position: absolute;
+    top: var(--line);
+}
+
+.dawn__ways li:first-child {
+    margin-top: calc(2 * var(--line));
+}
+
+/* A name in two lines, what it is there in the third, and one to spare. */
+.dawn__ways li {
+    margin-bottom: var(--line);
+}
+
+.dawn__ways b {
+    display: block;
+    font-size: 2em;
+    font-weight: inherit;
+    line-height: calc(2 * var(--line));
+}
+
+.dawn__ways a {
+    display: block;
+    width: max-content;
+    text-decoration: underline 1.5px transparent;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-color 200ms var(--ease-smooth-out);
+}
+
+@media (hover: hover) {
+    .dawn__ways a:hover {
+        text-decoration-color: currentColor;
+    }
+}
+
+.dawn__note {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 56px var(--edge) 14px;
+    /* Shade enough for it to read on the light wood. */
+    background: linear-gradient(#0000, rgb(24 12 5 / 0.62) 80%);
+    pointer-events: none;
+    font-size: 14px;
+}
+
+@media (max-width: 767px) {
+    .dawn .tabletop__things {
+        --cut: url(../assets/desk/morning-tall-things.webp);
+    }
+
+    .dawn .tabletop__over {
+        --cut: url(../assets/desk/morning-tall-over.webp);
+    }
+
+    /* The narrow table has no place for it. */
+    .dawn [data-at="angel"] {
+        display: none;
+    }
+
+    .dawn__ways {
+        --paper: 75.6cqw;
+        --dots: 3.5cqw;
+    }
+}
