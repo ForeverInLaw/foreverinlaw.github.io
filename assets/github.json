@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13303,
-    "commits": 11847,
-    "pullRequests": 775,
+    "contributions": 13379,
+    "commits": 11913,
+    "pullRequests": 785,
     "issues": 404,
     "repos": 93
   },
@@ -374,30 +374,31 @@
       247,
       0,
       28,
-      79
+      113,
+      42
     ]
   },
   "recent": [
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-21T20:09:52Z",
-      "language": "Rust",
-      "color": "#dea584"
+      "name": "Rxflex/BedolagaBD",
+      "url": "https://github.com/Rxflex/BedolagaBD",
+      "pushedAt": "2026-12-22T02:40:57Z",
+      "language": "Python",
+      "color": "#3572A5"
     },
     {
       "name": "ForeverInLaw/cosyVI",
       "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-21T19:45:42Z",
+      "pushedAt": "2026-12-22T02:08:42Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
-      "name": "Rxflex/BedolagaBD",
-      "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-21T02:39:45Z",
-      "language": "Python",
-      "color": "#3572A5"
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-22T01:43:47Z",
+      "language": "Rust",
+      "color": "#dea584"
     },
     {
       "name": "redstone-md/volt.rs",
@@ -417,10 +418,10 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      782,
-      676,
-      671,
-      560,
+      796,
+      685,
+      679,
+      565,
       545,
       434,
       349,
@@ -437,48 +438,48 @@
       700,
       695,
       659,
-      725,
-      611,
-      710,
-      875
+      726,
+      613,
+      724,
+      888
     ]
   },
   "commits": [
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #11 from ForeverInLaw/feat/client-joins-server",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/3cf73978bdc16a386648ff7aa6dbacf87afcda29",
-      "at": "2026-12-21T19:45:32Z"
+      "message": "Merge pull request #20 from ForeverInLaw/feat/upscalers",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/5879d953b255d1ced052915b36d714683dc0c755",
+      "at": "2026-12-22T02:08:38Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "fix(client): keep the server link apart from the overlay",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/67a08510060218174f4949faf435636f2db16f48",
-      "at": "2026-12-21T19:39:31Z"
+      "message": "Merge pull request #19 from ForeverInLaw/fix/slow-memory-reads",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/4fa1f4e1c7bbd263ee621eb3f477051dda97d690",
+      "at": "2026-12-22T02:08:17Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "feat(client): join a server from the game and send the player's pose",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/3fd38d2099e6c01ed6155038f7b72b5f1df38090",
-      "at": "2026-12-21T19:25:49Z"
+      "message": "fix(client): look at both ends of a table before making room for it",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c9a6de2e274bc0e9e8ae8b704a21f96ae2d2096a",
+      "at": "2026-12-22T02:07:50Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "refactor(connection): send a waiting player's pose at the pose rate",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/c414b7ba9207b15995f4b60e6b50be1b453e0b52",
-      "at": "2026-12-21T19:25:49Z"
+      "message": "fix(launcher): copy the settings whole and count only what came",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/77663c5347ff92028a8b105d3846aa497cbd9966",
+      "at": "2026-12-22T02:07:22Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #10 from ForeverInLaw/fix/pose-heading-radians",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/aaade33ae3feeccc7cc0f51894b1be384a897bbc",
-      "at": "2026-12-21T19:16:21Z"
+      "message": "fix(launch): give every RTX card Streamline from the start",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/0be0f9a9e136121c53f5a33a16d6664c49c932f8",
+      "at": "2026-12-22T02:07:22Z"
     },
     {
       "repo": "ForeverInLaw/cosyVI",
-      "message": "Merge pull request #9 from ForeverInLaw/docs/ped-research",
-      "url": "https://github.com/ForeverInLaw/cosyVI/commit/a242727937e78b47711359720606f1a07b2feb34",
-      "at": "2026-12-21T19:16:10Z"
+      "message": "fix(client): read the game's memory without walking its regions",
+      "url": "https://github.com/ForeverInLaw/cosyVI/commit/8b6f4281726c71a5a9c85e397ed2c1d8eef74b13",
+      "at": "2026-12-22T01:49:57Z"
     }
   ]
 }
