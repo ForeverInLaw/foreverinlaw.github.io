@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13494,
-    "commits": 12015,
-    "pullRequests": 798,
+    "contributions": 13528,
+    "commits": 12042,
+    "pullRequests": 805,
     "issues": 404,
     "repos": 93
   },
@@ -375,28 +375,22 @@
       0,
       28,
       126,
-      144
+      163,
+      15
     ]
   },
   "recent": [
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-22T18:37:23Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
       "name": "redstone-md/tessera",
       "url": "https://github.com/redstone-md/tessera",
-      "pushedAt": "2026-12-22T17:51:49Z",
+      "pushedAt": "2026-12-22T22:13:44Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
-      "name": "ForeverInLaw/cosyVI",
-      "url": "https://github.com/ForeverInLaw/cosyVI",
-      "pushedAt": "2026-12-22T17:15:28Z",
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-22T21:33:46Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -413,13 +407,20 @@
       "pushedAt": "2026-12-21T01:40:27Z",
       "language": "Rust",
       "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/trit.rs",
+      "url": "https://github.com/redstone-md/trit.rs",
+      "pushedAt": "2026-12-20T10:02:28Z",
+      "language": "Rust",
+      "color": "#dea584"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
       797,
-      688,
+      700,
       684,
       568,
       554,
@@ -439,47 +440,47 @@
       712,
       668,
       726,
-      613,
-      729,
-      896
+      620,
+      733,
+      900
     ]
   },
   "commits": [
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #27 from redstone-md/chore/release-0.5.0",
-      "url": "https://github.com/redstone-md/tessera/commit/16e6674b4958698b28756283bc171f48cd43bc52",
-      "at": "2026-12-22T17:51:45Z"
+      "message": "Merge pull request #31 from redstone-md/chore/release-0.5.2",
+      "url": "https://github.com/redstone-md/tessera/commit/9268d63cc8439126a41541a3b3085a61759f9ceb",
+      "at": "2026-12-22T22:13:40Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge remote-tracking branch 'origin/main' into chore/release-0.5.0",
-      "url": "https://github.com/redstone-md/tessera/commit/f54988728d497de80f36a65b5448bde99322d425",
-      "at": "2026-12-22T17:45:49Z"
+      "message": "chore: release 0.5.2",
+      "url": "https://github.com/redstone-md/tessera/commit/af549dea563efabec3fa7c1d73bb99d27752ecc9",
+      "at": "2026-12-22T22:09:11Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #25 from redstone-md/fix/nested-corners",
-      "url": "https://github.com/redstone-md/tessera/commit/9e1378209bcc8dbd6a8144931649c5e0766ae12f",
-      "at": "2026-12-22T17:45:46Z"
+      "message": "Merge pull request #30 from redstone-md/fix/nested-scroll",
+      "url": "https://github.com/redstone-md/tessera/commit/7d4ba6c89de750e10379647bead1b54d3ea41f06",
+      "at": "2026-12-22T22:09:08Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "chore: release 0.5.0",
-      "url": "https://github.com/redstone-md/tessera/commit/adab541bd83dd80f6052aede0aeb15a991b170bf",
-      "at": "2026-12-22T17:43:13Z"
+      "message": "fix(ui): the wheel keeps to what it began to scroll",
+      "url": "https://github.com/redstone-md/tessera/commit/8907d67e63a2e817d5894d6ae65afed47c8f5311",
+      "at": "2026-12-22T21:56:47Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #26 from redstone-md/feat/files-redesign",
-      "url": "https://github.com/redstone-md/tessera/commit/6d46a287e2f5886f9003b250c3f0d86e636092f9",
-      "at": "2026-12-22T17:42:42Z"
+      "message": "fix(ui): the wheel scrolls the list under the pointer, not what is ar…",
+      "url": "https://github.com/redstone-md/tessera/commit/fc4a8cdb501422f12895493e15ab89e526a8ca4b",
+      "at": "2026-12-22T21:43:16Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "fix(files): the bar of chosen files waits as long as Windows gives a …",
-      "url": "https://github.com/redstone-md/tessera/commit/95ef5aaa19180bdb80dd86030a693f8453693f57",
-      "at": "2026-12-22T17:42:13Z"
+      "message": "Merge pull request #29 from redstone-md/chore/release-0.5.1",
+      "url": "https://github.com/redstone-md/tessera/commit/d142e433c66d59d3e2b3e6491210157d31364f87",
+      "at": "2026-12-22T21:01:39Z"
     }
   ]
 }
