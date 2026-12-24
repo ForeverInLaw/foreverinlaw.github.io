@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13578,
-    "commits": 12082,
-    "pullRequests": 815,
+    "contributions": 13590,
+    "commits": 12092,
+    "pullRequests": 817,
     "issues": 404,
     "repos": 93
   },
@@ -376,10 +376,18 @@
       28,
       126,
       163,
-      65
+      77,
+      0
     ]
   },
   "recent": [
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-24T01:24:15Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
@@ -391,13 +399,6 @@
       "name": "redstone-md/tessera",
       "url": "https://github.com/redstone-md/tessera",
       "pushedAt": "2026-12-22T22:13:44Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-22T21:33:46Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -425,7 +426,7 @@
       576,
       562,
       454,
-      366,
+      368,
       299,
       186,
       145,
@@ -439,9 +440,9 @@
       714,
       712,
       668,
-      726,
-      620,
-      733,
+      727,
+      623,
+      737,
       900
     ]
   },
