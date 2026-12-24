@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13590,
-    "commits": 12092,
-    "pullRequests": 817,
+    "contributions": 13623,
+    "commits": 12119,
+    "pullRequests": 823,
     "issues": 404,
     "repos": 93
   },
@@ -376,11 +376,18 @@
       28,
       126,
       163,
-      77,
-      0
+      79,
+      31
     ]
   },
   "recent": [
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-24T18:38:26Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "redstone-md/relic",
       "url": "https://github.com/redstone-md/relic",
@@ -394,13 +401,6 @@
       "pushedAt": "2026-12-24T02:39:15Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-24T02:34:10Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/tessera",
@@ -420,7 +420,7 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      797,
+      799,
       704,
       687,
       576,
@@ -433,17 +433,17 @@
       152,
       145,
       120,
-      184,
-      346,
-      386,
-      501,
-      714,
-      712,
+      187,
+      350,
+      389,
+      503,
+      721,
+      716,
       668,
       727,
       623,
       737,
-      900
+      902
     ]
   },
   "commits": [
