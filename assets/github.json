@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 13623,
-    "commits": 12119,
-    "pullRequests": 823,
+    "contributions": 13741,
+    "commits": 12221,
+    "pullRequests": 838,
     "issues": 404,
-    "repos": 93
+    "repos": 94
   },
   "calendar": {
     "start": "2025-12-21",
@@ -376,15 +376,23 @@
       28,
       126,
       163,
-      79,
-      31
+      84,
+      108,
+      36
     ]
   },
   "recent": [
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-24T18:38:26Z",
+      "pushedAt": "2026-12-25T00:39:37Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/tessera",
+      "url": "https://github.com/redstone-md/tessera",
+      "pushedAt": "2026-12-25T00:05:58Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -403,13 +411,6 @@
       "color": "#3572A5"
     },
     {
-      "name": "redstone-md/tessera",
-      "url": "https://github.com/redstone-md/tessera",
-      "pushedAt": "2026-12-22T22:13:44Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
       "name": "redstone-md/volt.rs",
       "url": "https://github.com/redstone-md/volt.rs",
       "pushedAt": "2026-12-21T01:40:27Z",
@@ -420,13 +421,13 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      799,
-      704,
-      687,
+      813,
+      717,
+      691,
       576,
-      562,
-      454,
-      368,
+      563,
+      455,
+      371,
       299,
       186,
       145,
@@ -438,50 +439,50 @@
       389,
       503,
       721,
-      716,
-      668,
-      727,
-      623,
-      737,
-      902
+      717,
+      671,
+      738,
+      639,
+      759,
+      915
     ]
   },
   "commits": [
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #31 from redstone-md/chore/release-0.5.2",
-      "url": "https://github.com/redstone-md/tessera/commit/9268d63cc8439126a41541a3b3085a61759f9ceb",
-      "at": "2026-12-22T22:13:40Z"
+      "message": "Merge pull request #38 from redstone-md/chore/release-0.6.2",
+      "url": "https://github.com/redstone-md/tessera/commit/112e3b128249db314cbe05b9a36f96b2b548a832",
+      "at": "2026-12-25T00:05:55Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "chore: release 0.5.2",
-      "url": "https://github.com/redstone-md/tessera/commit/af549dea563efabec3fa7c1d73bb99d27752ecc9",
-      "at": "2026-12-22T22:09:11Z"
+      "message": "chore: release 0.6.2",
+      "url": "https://github.com/redstone-md/tessera/commit/56e2c6c1d47303a62056169f59a96635358a071d",
+      "at": "2026-12-25T00:00:22Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #30 from redstone-md/fix/nested-scroll",
-      "url": "https://github.com/redstone-md/tessera/commit/7d4ba6c89de750e10379647bead1b54d3ea41f06",
-      "at": "2026-12-22T22:09:08Z"
+      "message": "test(media): the sessions of the system stay out of the test of the c…",
+      "url": "https://github.com/redstone-md/tessera/commit/92abd16e5e416c6100e07ab7bef951badfe8eccb",
+      "at": "2026-12-25T00:00:22Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "fix(ui): the wheel keeps to what it began to scroll",
-      "url": "https://github.com/redstone-md/tessera/commit/8907d67e63a2e817d5894d6ae65afed47c8f5311",
-      "at": "2026-12-22T21:56:47Z"
+      "message": "Merge pull request #37 from redstone-md/chore/release-0.6.1",
+      "url": "https://github.com/redstone-md/tessera/commit/57db388fe95dfc02176aa284ed82d5247f3761d9",
+      "at": "2026-12-24T23:53:09Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "fix(ui): the wheel scrolls the list under the pointer, not what is ar…",
-      "url": "https://github.com/redstone-md/tessera/commit/fc4a8cdb501422f12895493e15ab89e526a8ca4b",
-      "at": "2026-12-22T21:43:16Z"
+      "message": "chore: release 0.6.1",
+      "url": "https://github.com/redstone-md/tessera/commit/55ed61831074ac1a4f9f8098ad0a359b86b816cf",
+      "at": "2026-12-24T23:52:58Z"
     },
     {
       "repo": "redstone-md/tessera",
-      "message": "Merge pull request #29 from redstone-md/chore/release-0.5.1",
-      "url": "https://github.com/redstone-md/tessera/commit/d142e433c66d59d3e2b3e6491210157d31364f87",
-      "at": "2026-12-22T21:01:39Z"
+      "message": "Merge pull request #36 from redstone-md/fix/media-popup-height",
+      "url": "https://github.com/redstone-md/tessera/commit/138d5fe28d2d0d22e3746374ca053517de105a63",
+      "at": "2026-12-24T23:52:56Z"
     }
   ]
 }
