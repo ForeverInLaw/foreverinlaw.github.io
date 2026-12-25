@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13741,
-    "commits": 12221,
-    "pullRequests": 838,
+    "contributions": 13773,
+    "commits": 12248,
+    "pullRequests": 843,
     "issues": 404,
     "repos": 94
   },
@@ -378,14 +378,21 @@
       163,
       84,
       108,
-      36
+      68
     ]
   },
   "recent": [
     {
+      "name": "ForeverInLaw/windence",
+      "url": "https://github.com/ForeverInLaw/windence",
+      "pushedAt": "2026-12-25T18:48:02Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-25T02:51:51Z",
+      "pushedAt": "2026-12-25T14:20:06Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -409,13 +416,6 @@
       "pushedAt": "2026-12-24T09:14:43Z",
       "language": "Rust",
       "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/volt.rs",
-      "url": "https://github.com/redstone-md/volt.rs",
-      "pushedAt": "2026-12-21T01:40:27Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
@@ -437,10 +437,10 @@
       187,
       350,
       389,
-      503,
-      721,
-      717,
-      671,
+      506,
+      735,
+      723,
+      675,
       738,
       639,
       759,
@@ -449,40 +449,40 @@
   },
   "commits": [
     {
-      "repo": "redstone-md/tessera",
-      "message": "Merge pull request #38 from redstone-md/chore/release-0.6.2",
-      "url": "https://github.com/redstone-md/tessera/commit/112e3b128249db314cbe05b9a36f96b2b548a832",
-      "at": "2026-12-25T00:05:55Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #52 from ForeverInLaw/feat/release-exe",
+      "url": "https://github.com/ForeverInLaw/windence/commit/852195fd3af251d2ae357b9ce8866e264d8fcc1c",
+      "at": "2026-12-25T18:48:02Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "chore: release 0.6.2",
-      "url": "https://github.com/redstone-md/tessera/commit/56e2c6c1d47303a62056169f59a96635358a071d",
-      "at": "2026-12-25T00:00:22Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #51 from ForeverInLaw/feat/ui-polish",
+      "url": "https://github.com/ForeverInLaw/windence/commit/7c034a7105c3f7c74ae35b58380bce4d6ec37e81",
+      "at": "2026-12-25T18:47:59Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "test(media): the sessions of the system stay out of the test of the c…",
-      "url": "https://github.com/redstone-md/tessera/commit/92abd16e5e416c6100e07ab7bef951badfe8eccb",
-      "at": "2026-12-25T00:00:22Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #50 from ForeverInLaw/feat/liked-songs-search",
+      "url": "https://github.com/ForeverInLaw/windence/commit/40a5513f70c436a70af01427456ad9179cc496bc",
+      "at": "2026-12-25T18:47:42Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "Merge pull request #37 from redstone-md/chore/release-0.6.1",
-      "url": "https://github.com/redstone-md/tessera/commit/57db388fe95dfc02176aa284ed82d5247f3761d9",
-      "at": "2026-12-24T23:53:09Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "fix(ui): name controls by state and show rail hints to the keyboard",
+      "url": "https://github.com/ForeverInLaw/windence/commit/d89644de2068bc52bda28469e60f320ebd6ffd27",
+      "at": "2026-12-25T18:47:37Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "chore: release 0.6.1",
-      "url": "https://github.com/redstone-md/tessera/commit/55ed61831074ac1a4f9f8098ad0a359b86b816cf",
-      "at": "2026-12-24T23:52:58Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "docs(release): describe what the release workflow does now",
+      "url": "https://github.com/ForeverInLaw/windence/commit/cc1c31ee70b514e8ed1378aaec8a662de4fc19e9",
+      "at": "2026-12-25T17:28:21Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "Merge pull request #36 from redstone-md/fix/media-popup-height",
-      "url": "https://github.com/redstone-md/tessera/commit/138d5fe28d2d0d22e3746374ca053517de105a63",
-      "at": "2026-12-24T23:52:56Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "feat(release): publish our own installer next to the Store version",
+      "url": "https://github.com/ForeverInLaw/windence/commit/4d1d40a138470722bb3f837403122e4f7d683146",
+      "at": "2026-12-25T17:27:59Z"
     }
   ]
 }
