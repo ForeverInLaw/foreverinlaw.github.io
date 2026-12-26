@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13833,
-    "commits": 12300,
-    "pullRequests": 851,
+    "contributions": 13853,
+    "commits": 12317,
+    "pullRequests": 854,
     "issues": 404,
     "repos": 94
   },
@@ -379,23 +379,30 @@
       84,
       108,
       89,
-      39
+      59
     ]
   },
   "recent": [
+    {
+      "name": "redstone-md/relic",
+      "url": "https://github.com/redstone-md/relic",
+      "pushedAt": "2026-12-26T17:23:59Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-26T16:43:14Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
       "pushedAt": "2026-12-26T02:38:38Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-26T02:28:17Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/tessera",
@@ -410,13 +417,6 @@
       "pushedAt": "2026-12-25T23:33:56Z",
       "language": "Rust",
       "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-24T09:14:43Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
@@ -427,7 +427,7 @@
       701,
       583,
       566,
-      455,
+      462,
       371,
       299,
       186,
@@ -438,9 +438,9 @@
       187,
       350,
       389,
-      506,
-      737,
-      725,
+      509,
+      740,
+      735,
       679,
       740,
       645,
