@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13773,
-    "commits": 12248,
-    "pullRequests": 843,
+    "contributions": 13810,
+    "commits": 12280,
+    "pullRequests": 848,
     "issues": 404,
     "repos": 94
   },
@@ -378,21 +378,29 @@
       163,
       84,
       108,
-      68
+      89,
+      16
     ]
   },
   "recent": [
     {
-      "name": "ForeverInLaw/windence",
-      "url": "https://github.com/ForeverInLaw/windence",
-      "pushedAt": "2026-12-25T18:48:02Z",
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-26T01:16:21Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-25T14:20:06Z",
+      "name": "redstone-md/tessera",
+      "url": "https://github.com/redstone-md/tessera",
+      "pushedAt": "2026-12-26T00:46:40Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "ForeverInLaw/windence",
+      "url": "https://github.com/ForeverInLaw/windence",
+      "pushedAt": "2026-12-25T23:33:56Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -402,13 +410,6 @@
       "pushedAt": "2026-12-25T02:35:22Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/tessera",
-      "url": "https://github.com/redstone-md/tessera",
-      "pushedAt": "2026-12-25T00:05:58Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/relic",
@@ -421,8 +422,8 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      813,
-      717,
+      819,
+      724,
       691,
       576,
       563,
@@ -438,51 +439,51 @@
       350,
       389,
       506,
-      735,
-      723,
-      675,
-      738,
-      639,
-      759,
+      737,
+      725,
+      679,
+      740,
+      645,
+      762,
       915
     ]
   },
   "commits": [
     {
-      "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #52 from ForeverInLaw/feat/release-exe",
-      "url": "https://github.com/ForeverInLaw/windence/commit/852195fd3af251d2ae357b9ce8866e264d8fcc1c",
-      "at": "2026-12-25T18:48:02Z"
+      "repo": "redstone-md/tessera",
+      "message": "Merge pull request #39 from redstone-md/fix/bar-fit",
+      "url": "https://github.com/redstone-md/tessera/commit/10bff34100a8a85dd114ee6ed6a5f93ba3587834",
+      "at": "2026-12-26T00:46:40Z"
+    },
+    {
+      "repo": "redstone-md/tessera",
+      "message": "fix(bar): keep every widget where the middle slot stands in the middle",
+      "url": "https://github.com/redstone-md/tessera/commit/21d6f482224b2fd43698daea59466891c15e2b51",
+      "at": "2026-12-26T00:34:55Z"
+    },
+    {
+      "repo": "redstone-md/tessera",
+      "message": "test(bar): a long widget is passed over only where it does not fit",
+      "url": "https://github.com/redstone-md/tessera/commit/fae306227cebfc701b845a53851a552a1772ec2e",
+      "at": "2026-12-26T00:30:17Z"
+    },
+    {
+      "repo": "redstone-md/tessera",
+      "message": "feat(bar): offer the choices of a widget in its menu",
+      "url": "https://github.com/redstone-md/tessera/commit/d47b0ed4339a5a90fc8092e0f0538bda9ede08ee",
+      "at": "2026-12-26T00:25:02Z"
+    },
+    {
+      "repo": "redstone-md/tessera",
+      "message": "fix(bar): stop the row from jittering, and leave out whole what does …",
+      "url": "https://github.com/redstone-md/tessera/commit/b8d019e20b7fb8ffb5a7596cff9a9ee5b7a60de8",
+      "at": "2026-12-26T00:25:02Z"
     },
     {
       "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #51 from ForeverInLaw/feat/ui-polish",
-      "url": "https://github.com/ForeverInLaw/windence/commit/7c034a7105c3f7c74ae35b58380bce4d6ec37e81",
-      "at": "2026-12-25T18:47:59Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #50 from ForeverInLaw/feat/liked-songs-search",
-      "url": "https://github.com/ForeverInLaw/windence/commit/40a5513f70c436a70af01427456ad9179cc496bc",
-      "at": "2026-12-25T18:47:42Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "fix(ui): name controls by state and show rail hints to the keyboard",
-      "url": "https://github.com/ForeverInLaw/windence/commit/d89644de2068bc52bda28469e60f320ebd6ffd27",
-      "at": "2026-12-25T18:47:37Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "docs(release): describe what the release workflow does now",
-      "url": "https://github.com/ForeverInLaw/windence/commit/cc1c31ee70b514e8ed1378aaec8a662de4fc19e9",
-      "at": "2026-12-25T17:28:21Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "feat(release): publish our own installer next to the Store version",
-      "url": "https://github.com/ForeverInLaw/windence/commit/4d1d40a138470722bb3f837403122e4f7d683146",
-      "at": "2026-12-25T17:27:59Z"
+      "message": "Merge pull request #54 from ForeverInLaw/docs/readme-screenshots",
+      "url": "https://github.com/ForeverInLaw/windence/commit/196d53ee7ea7ad9e5d6e8048d671f24c949c914b",
+      "at": "2026-12-25T23:33:53Z"
     }
   ]
 }
