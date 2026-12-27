@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 13853,
-    "commits": 12317,
-    "pullRequests": 854,
+    "contributions": 13884,
+    "commits": 12342,
+    "pullRequests": 860,
     "issues": 404,
     "repos": 94
   },
@@ -379,21 +379,28 @@
       84,
       108,
       89,
-      59
+      90
     ]
   },
   "recent": [
     {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-26T17:23:59Z",
+      "name": "ForeverInLaw/windence",
+      "url": "https://github.com/ForeverInLaw/windence",
+      "pushedAt": "2026-12-26T21:59:56Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-26T16:43:14Z",
+      "pushedAt": "2026-12-26T21:48:42Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/relic",
+      "url": "https://github.com/redstone-md/relic",
+      "pushedAt": "2026-12-26T21:09:08Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -408,13 +415,6 @@
       "name": "redstone-md/tessera",
       "url": "https://github.com/redstone-md/tessera",
       "pushedAt": "2026-12-26T00:46:40Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "ForeverInLaw/windence",
-      "url": "https://github.com/ForeverInLaw/windence",
-      "pushedAt": "2026-12-25T23:33:56Z",
       "language": "Rust",
       "color": "#dea584"
     }
@@ -441,14 +441,38 @@
       509,
       740,
       735,
-      679,
-      740,
-      645,
-      762,
+      684,
+      743,
+      649,
+      769,
       915
     ]
   },
   "commits": [
+    {
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #57 from ForeverInLaw/chore/release-1.6.1",
+      "url": "https://github.com/ForeverInLaw/windence/commit/9444dc9bc98ce8718a517a34bd3aceb38a85bea7",
+      "at": "2026-12-26T21:24:49Z"
+    },
+    {
+      "repo": "ForeverInLaw/windence",
+      "message": "chore(release): prepare Windence 1.6.1",
+      "url": "https://github.com/ForeverInLaw/windence/commit/81e4a1ef0b3b508b136ab0be99555dabe5d947c9",
+      "at": "2026-12-26T21:22:13Z"
+    },
+    {
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #56 from ForeverInLaw/fix/audio-cpu-load",
+      "url": "https://github.com/ForeverInLaw/windence/commit/e110990644d853126eb57b2d1a6a42418c9d2b66",
+      "at": "2026-12-26T21:19:57Z"
+    },
+    {
+      "repo": "ForeverInLaw/windence",
+      "message": "fix(audio): keep playback steady when the CPU is full",
+      "url": "https://github.com/ForeverInLaw/windence/commit/fc06af11a096fc4cf398e28422801204648b46ed",
+      "at": "2026-12-26T20:42:48Z"
+    },
     {
       "repo": "redstone-md/tessera",
       "message": "Merge pull request #39 from redstone-md/fix/bar-fit",
@@ -460,30 +484,6 @@
       "message": "fix(bar): keep every widget where the middle slot stands in the middle",
       "url": "https://github.com/redstone-md/tessera/commit/21d6f482224b2fd43698daea59466891c15e2b51",
       "at": "2026-12-26T00:34:55Z"
-    },
-    {
-      "repo": "redstone-md/tessera",
-      "message": "test(bar): a long widget is passed over only where it does not fit",
-      "url": "https://github.com/redstone-md/tessera/commit/fae306227cebfc701b845a53851a552a1772ec2e",
-      "at": "2026-12-26T00:30:17Z"
-    },
-    {
-      "repo": "redstone-md/tessera",
-      "message": "feat(bar): offer the choices of a widget in its menu",
-      "url": "https://github.com/redstone-md/tessera/commit/d47b0ed4339a5a90fc8092e0f0538bda9ede08ee",
-      "at": "2026-12-26T00:25:02Z"
-    },
-    {
-      "repo": "redstone-md/tessera",
-      "message": "fix(bar): stop the row from jittering, and leave out whole what does …",
-      "url": "https://github.com/redstone-md/tessera/commit/b8d019e20b7fb8ffb5a7596cff9a9ee5b7a60de8",
-      "at": "2026-12-26T00:25:02Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #54 from ForeverInLaw/docs/readme-screenshots",
-      "url": "https://github.com/ForeverInLaw/windence/commit/196d53ee7ea7ad9e5d6e8048d671f24c949c914b",
-      "at": "2026-12-25T23:33:53Z"
     }
   ]
 }
