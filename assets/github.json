@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 14000,
+    "contributions": 14001,
     "commits": 12437,
-    "pullRequests": 881,
+    "pullRequests": 882,
     "issues": 404,
     "repos": 94
   },
@@ -373,10 +373,24 @@
       108,
       89,
       115,
-      91
+      92
     ]
   },
   "recent": [
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-27T13:22:47Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/relic",
+      "url": "https://github.com/redstone-md/relic",
+      "pushedAt": "2026-12-27T12:10:21Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "ForeverInLaw/windence",
       "url": "https://github.com/ForeverInLaw/windence",
@@ -390,20 +404,6 @@
       "pushedAt": "2026-12-27T02:40:17Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-27T00:25:56Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-26T23:32:06Z",
-      "language": "Rust",
-      "color": "#dea584"
     },
     {
       "name": "redstone-md/tessera",
