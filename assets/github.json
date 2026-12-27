@@ -1,21 +1,14 @@
 {
   "totals": {
-    "contributions": 13884,
-    "commits": 12342,
-    "pullRequests": 860,
+    "contributions": 14000,
+    "commits": 12437,
+    "pullRequests": 881,
     "issues": 404,
     "repos": 94
   },
   "calendar": {
-    "start": "2025-12-21",
+    "start": "2025-12-28",
     "counts": [
-      2,
-      1,
-      2,
-      0,
-      4,
-      0,
-      1,
       8,
       0,
       0,
@@ -379,37 +372,38 @@
       84,
       108,
       89,
-      90
+      115,
+      91
     ]
   },
   "recent": [
     {
       "name": "ForeverInLaw/windence",
       "url": "https://github.com/ForeverInLaw/windence",
-      "pushedAt": "2026-12-26T21:59:56Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-26T21:48:42Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-26T21:09:08Z",
+      "pushedAt": "2026-12-27T03:21:44Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
-      "pushedAt": "2026-12-26T02:38:38Z",
+      "pushedAt": "2026-12-27T02:40:17Z",
       "language": "Python",
       "color": "#3572A5"
+    },
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-27T00:25:56Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/relic",
+      "url": "https://github.com/redstone-md/relic",
+      "pushedAt": "2026-12-26T23:32:06Z",
+      "language": "Rust",
+      "color": "#dea584"
     },
     {
       "name": "redstone-md/tessera",
@@ -422,68 +416,68 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      819,
-      724,
-      701,
-      583,
-      566,
-      462,
-      371,
+      829,
+      741,
+      712,
+      593,
+      577,
+      471,
+      377,
       299,
-      186,
+      185,
       145,
       152,
-      145,
-      120,
+      144,
+      119,
       187,
       350,
       389,
-      509,
+      508,
       740,
-      735,
-      684,
+      734,
+      683,
       743,
-      649,
-      769,
-      915
+      648,
+      773,
+      931
     ]
   },
   "commits": [
     {
       "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #57 from ForeverInLaw/chore/release-1.6.1",
-      "url": "https://github.com/ForeverInLaw/windence/commit/9444dc9bc98ce8718a517a34bd3aceb38a85bea7",
-      "at": "2026-12-26T21:24:49Z"
+      "message": "Merge pull request #67 from ForeverInLaw/fix/soloist-track-end",
+      "url": "https://github.com/ForeverInLaw/windence/commit/e4955dd0648d973494d4327b09f9735c85b38f0e",
+      "at": "2026-12-27T03:21:37Z"
     },
     {
       "repo": "ForeverInLaw/windence",
-      "message": "chore(release): prepare Windence 1.6.1",
-      "url": "https://github.com/ForeverInLaw/windence/commit/81e4a1ef0b3b508b136ab0be99555dabe5d947c9",
-      "at": "2026-12-26T21:22:13Z"
+      "message": "chore(release): prepare Windence 1.7.1",
+      "url": "https://github.com/ForeverInLaw/windence/commit/b463441f11bfa51f355eda8423bcb0aa9e8c709e",
+      "at": "2026-12-27T03:17:27Z"
     },
     {
       "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #56 from ForeverInLaw/fix/audio-cpu-load",
-      "url": "https://github.com/ForeverInLaw/windence/commit/e110990644d853126eb57b2d1a6a42418c9d2b66",
-      "at": "2026-12-26T21:19:57Z"
+      "message": "fix(playback): wait for the listener's choice near a track's end too",
+      "url": "https://github.com/ForeverInLaw/windence/commit/702898699092225c2173b01991d9b14dfbde54fc",
+      "at": "2026-12-27T03:16:23Z"
     },
     {
       "repo": "ForeverInLaw/windence",
-      "message": "fix(audio): keep playback steady when the CPU is full",
-      "url": "https://github.com/ForeverInLaw/windence/commit/fc06af11a096fc4cf398e28422801204648b46ed",
-      "at": "2026-12-26T20:42:48Z"
+      "message": "fix(playback): tell a track's end from a song chosen elsewhere",
+      "url": "https://github.com/ForeverInLaw/windence/commit/33890494c720bdb7756553121540e4e0a12ed16c",
+      "at": "2026-12-27T03:12:17Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "Merge pull request #39 from redstone-md/fix/bar-fit",
-      "url": "https://github.com/redstone-md/tessera/commit/10bff34100a8a85dd114ee6ed6a5f93ba3587834",
-      "at": "2026-12-26T00:46:40Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "Merge pull request #66 from ForeverInLaw/chore/release-1.7.0-stable",
+      "url": "https://github.com/ForeverInLaw/windence/commit/05e8da4ea5e67c099dd53f7f96dca0d0e8e297f6",
+      "at": "2026-12-27T02:26:22Z"
     },
     {
-      "repo": "redstone-md/tessera",
-      "message": "fix(bar): keep every widget where the middle slot stands in the middle",
-      "url": "https://github.com/redstone-md/tessera/commit/21d6f482224b2fd43698daea59466891c15e2b51",
-      "at": "2026-12-26T00:34:55Z"
+      "repo": "ForeverInLaw/windence",
+      "message": "chore(release): prepare Windence 1.7.0",
+      "url": "https://github.com/ForeverInLaw/windence/commit/6449a7190fc1fee3f9ed769fcba6fae5f4a22b24",
+      "at": "2026-12-27T02:26:03Z"
     }
   ]
 }
