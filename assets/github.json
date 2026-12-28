@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 14096,
-    "commits": 12519,
-    "pullRequests": 895,
+    "contributions": 14135,
+    "commits": 12554,
+    "pullRequests": 898,
     "issues": 404,
-    "repos": 94
+    "repos": 95
   },
   "calendar": {
     "start": "2025-12-28",
@@ -374,10 +374,31 @@
       89,
       115,
       142,
-      55
+      94
     ]
   },
   "recent": [
+    {
+      "name": "ForeverInLaw/gamelist",
+      "url": "https://github.com/ForeverInLaw/gamelist",
+      "pushedAt": "2026-12-28T22:29:41Z",
+      "language": null,
+      "color": null
+    },
+    {
+      "name": "redstone-md/trit.rs",
+      "url": "https://github.com/redstone-md/trit.rs",
+      "pushedAt": "2026-12-28T22:23:34Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-28T14:44:30Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
     {
       "name": "Rxflex/BedolagaBD",
       "url": "https://github.com/Rxflex/BedolagaBD",
@@ -386,30 +407,9 @@
       "color": "#3572A5"
     },
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-28T01:46:18Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
       "name": "redstone-md/relic",
       "url": "https://github.com/redstone-md/relic",
       "pushedAt": "2026-12-28T00:25:30Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "ForeverInLaw/windence",
-      "url": "https://github.com/ForeverInLaw/windence",
-      "pushedAt": "2026-12-27T03:21:44Z",
-      "language": "Rust",
-      "color": "#dea584"
-    },
-    {
-      "name": "redstone-md/tessera",
-      "url": "https://github.com/redstone-md/tessera",
-      "pushedAt": "2026-12-26T00:46:40Z",
       "language": "Rust",
       "color": "#dea584"
     }
@@ -423,27 +423,39 @@
       598,
       583,
       477,
-      377,
+      381,
       301,
       185,
       145,
       152,
       144,
-      119,
+      121,
       187,
       350,
       389,
       512,
       744,
-      738,
-      690,
-      748,
-      655,
-      780,
+      742,
+      695,
+      754,
+      663,
+      786,
       935
     ]
   },
   "commits": [
+    {
+      "repo": "ForeverInLaw/gamelist",
+      "message": "docs: configure issue tracker, triage labels and domain docs for agents",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/642b82ab878a5f66aa031d1c1350806c3ec7a5a5",
+      "at": "2026-12-28T21:53:13Z"
+    },
+    {
+      "repo": "ForeverInLaw/gamelist",
+      "message": "chore: init repository",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/775839ab8a463d0e15be03e4122c5ff4642554e8",
+      "at": "2026-12-28T21:45:57Z"
+    },
     {
       "repo": "ForeverInLaw/windence",
       "message": "Merge pull request #67 from ForeverInLaw/fix/soloist-track-end",
@@ -467,18 +479,6 @@
       "message": "fix(playback): tell a track's end from a song chosen elsewhere",
       "url": "https://github.com/ForeverInLaw/windence/commit/33890494c720bdb7756553121540e4e0a12ed16c",
       "at": "2026-12-27T03:12:17Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #66 from ForeverInLaw/chore/release-1.7.0-stable",
-      "url": "https://github.com/ForeverInLaw/windence/commit/05e8da4ea5e67c099dd53f7f96dca0d0e8e297f6",
-      "at": "2026-12-27T02:26:22Z"
-    },
-    {
-      "repo": "ForeverInLaw/windence",
-      "message": "chore(release): prepare Windence 1.7.0",
-      "url": "https://github.com/ForeverInLaw/windence/commit/6449a7190fc1fee3f9ed769fcba6fae5f4a22b24",
-      "at": "2026-12-27T02:26:03Z"
     }
   ]
 }
