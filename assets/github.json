@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 14155,
-    "commits": 12572,
-    "pullRequests": 900,
+    "contributions": 14252,
+    "commits": 12666,
+    "pullRequests": 903,
     "issues": 404,
     "repos": 95
   },
@@ -374,29 +374,29 @@
       89,
       115,
       142,
-      103,
-      11
+      127,
+      84
     ]
   },
   "recent": [
     {
-      "name": "redstone-md/trit.rs",
-      "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-29T03:32:55Z",
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-29T17:13:39Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "ForeverInLaw/gamelist",
       "url": "https://github.com/ForeverInLaw/gamelist",
-      "pushedAt": "2026-12-29T00:49:45Z",
-      "language": null,
-      "color": null
+      "pushedAt": "2026-12-29T16:19:06Z",
+      "language": "JavaScript",
+      "color": "#f1e05a"
     },
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-28T14:44:30Z",
+      "name": "redstone-md/trit.rs",
+      "url": "https://github.com/redstone-md/trit.rs",
+      "pushedAt": "2026-12-29T15:06:01Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -418,10 +418,10 @@
   "hours": {
     "timeZone": "CET",
     "counts": [
-      842,
-      757,
-      723,
-      598,
+      863,
+      774,
+      730,
+      602,
       583,
       477,
       381,
@@ -431,55 +431,55 @@
       152,
       144,
       121,
-      187,
-      350,
-      389,
-      512,
+      188,
+      367,
+      391,
+      513,
       744,
       742,
       695,
       754,
       663,
       791,
-      938
+      962
     ]
   },
   "commits": [
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "docs: configure issue tracker, triage labels and domain docs for agents",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/642b82ab878a5f66aa031d1c1350806c3ec7a5a5",
-      "at": "2026-12-28T21:53:13Z"
+      "message": "Merge pull request #1 from ForeverInLaw/feat/v1",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/d922d150ff362a1d9db03bcbb4bd03b64c5edca1",
+      "at": "2026-12-29T15:04:45Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "chore: init repository",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/775839ab8a463d0e15be03e4122c5ff4642554e8",
-      "at": "2026-12-28T21:45:57Z"
+      "message": "fix(web): give the button of every short notice the look of Undo",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/36e56b65b4e182d4b391f8ca232579e7d3864bcb",
+      "at": "2026-12-29T14:20:18Z"
     },
     {
-      "repo": "ForeverInLaw/windence",
-      "message": "Merge pull request #67 from ForeverInLaw/fix/soloist-track-end",
-      "url": "https://github.com/ForeverInLaw/windence/commit/e4955dd0648d973494d4327b09f9735c85b38f0e",
-      "at": "2026-12-27T03:21:37Z"
+      "repo": "ForeverInLaw/gamelist",
+      "message": "style(client): wrap a comment",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/4bb9af1f7c13adb89641322e619251c4e5d1d993",
+      "at": "2026-12-29T14:08:44Z"
     },
     {
-      "repo": "ForeverInLaw/windence",
-      "message": "chore(release): prepare Windence 1.7.1",
-      "url": "https://github.com/ForeverInLaw/windence/commit/b463441f11bfa51f355eda8423bcb0aa9e8c709e",
-      "at": "2026-12-27T03:17:27Z"
+      "repo": "ForeverInLaw/gamelist",
+      "message": "refactor(client): name undo after what it does",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/641b461ee2ef5bd99274642231570f7d441990d2",
+      "at": "2026-12-29T13:59:59Z"
     },
     {
-      "repo": "ForeverInLaw/windence",
-      "message": "fix(playback): wait for the listener's choice near a track's end too",
-      "url": "https://github.com/ForeverInLaw/windence/commit/702898699092225c2173b01991d9b14dfbde54fc",
-      "at": "2026-12-27T03:16:23Z"
+      "repo": "ForeverInLaw/gamelist",
+      "message": "refactor(client): give the failures of the catalog a type of their own",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/7aeeda5b41c3eea00adea09427a285c6ceb4b20a",
+      "at": "2026-12-29T13:59:58Z"
     },
     {
-      "repo": "ForeverInLaw/windence",
-      "message": "fix(playback): tell a track's end from a song chosen elsewhere",
-      "url": "https://github.com/ForeverInLaw/windence/commit/33890494c720bdb7756553121540e4e0a12ed16c",
-      "at": "2026-12-27T03:12:17Z"
+      "repo": "ForeverInLaw/gamelist",
+      "message": "fix(client): say once where the list is kept",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/a0271bd46e44dbfd591800464b616d53aabaca71",
+      "at": "2026-12-29T13:59:58Z"
     }
   ]
 }
