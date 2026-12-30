@@ -1,10 +1,10 @@
 {
   "totals": {
-    "contributions": 14252,
-    "commits": 12666,
-    "pullRequests": 903,
+    "contributions": 14323,
+    "commits": 12729,
+    "pullRequests": 910,
     "issues": 404,
-    "repos": 95
+    "repos": 96
   },
   "calendar": {
     "start": "2025-12-28",
@@ -375,21 +375,29 @@
       115,
       142,
       127,
-      84
+      150,
+      5
     ]
   },
   "recent": [
     {
       "name": "redstone-md/demand",
       "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-29T17:13:39Z",
+      "pushedAt": "2026-12-29T23:25:44Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "ForeverInLaw/gamelist",
       "url": "https://github.com/ForeverInLaw/gamelist",
-      "pushedAt": "2026-12-29T16:19:06Z",
+      "pushedAt": "2026-12-29T18:28:14Z",
+      "language": "JavaScript",
+      "color": "#f1e05a"
+    },
+    {
+      "name": "ForeverInLaw/cosyvi-cops-and-robbers",
+      "url": "https://github.com/ForeverInLaw/cosyvi-cops-and-robbers",
+      "pushedAt": "2026-12-29T17:45:56Z",
       "language": "JavaScript",
       "color": "#f1e05a"
     },
@@ -406,19 +414,12 @@
       "pushedAt": "2026-12-28T02:35:25Z",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "redstone-md/relic",
-      "url": "https://github.com/redstone-md/relic",
-      "pushedAt": "2026-12-28T00:25:30Z",
-      "language": "Rust",
-      "color": "#dea584"
     }
   ],
   "hours": {
     "timeZone": "CET",
     "counts": [
-      863,
+      867,
       774,
       730,
       602,
@@ -433,53 +434,53 @@
       121,
       188,
       367,
-      391,
-      513,
-      744,
-      742,
-      695,
-      754,
-      663,
-      791,
-      962
+      400,
+      518,
+      748,
+      750,
+      705,
+      758,
+      672,
+      796,
+      967
     ]
   },
   "commits": [
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "Merge pull request #1 from ForeverInLaw/feat/v1",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/d922d150ff362a1d9db03bcbb4bd03b64c5edca1",
-      "at": "2026-12-29T15:04:45Z"
+      "message": "Merge pull request #4 from ForeverInLaw/fix/calmer-pick",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/9be5a84cecc4e2a21f68b82d3921c2a988c040cf",
+      "at": "2026-12-29T18:28:11Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "fix(web): give the button of every short notice the look of Undo",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/36e56b65b4e182d4b391f8ca232579e7d3864bcb",
-      "at": "2026-12-29T14:20:18Z"
+      "message": "Merge pull request #3 from ForeverInLaw/feat/tunnel",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/0e9e6bcb22ed6b7c8b8a2d6fb67b760ac96d0f84",
+      "at": "2026-12-29T18:27:49Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "style(client): wrap a comment",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/4bb9af1f7c13adb89641322e619251c4e5d1d993",
-      "at": "2026-12-29T14:08:44Z"
+      "message": "fix(web): change only the names while a game is picked by chance",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/0b376e493b608c37ad42badc86c46438ba07656d",
+      "at": "2026-12-29T18:25:21Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "refactor(client): name undo after what it does",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/641b461ee2ef5bd99274642231570f7d441990d2",
-      "at": "2026-12-29T13:59:59Z"
+      "message": "fix: open the port of the tunnel only together with it",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/d48656beb7ea29e4bb6024a1e3d7095a2a39a118",
+      "at": "2026-12-29T18:25:07Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "refactor(client): give the failures of the catalog a type of their own",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/7aeeda5b41c3eea00adea09427a285c6ceb4b20a",
-      "at": "2026-12-29T13:59:58Z"
+      "message": "Merge pull request #2 from ForeverInLaw/feat/redesign",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/ffa9dac1cf3b38682ced522b5d04c1224594e1ec",
+      "at": "2026-12-29T18:20:36Z"
     },
     {
       "repo": "ForeverInLaw/gamelist",
-      "message": "fix(client): say once where the list is kept",
-      "url": "https://github.com/ForeverInLaw/gamelist/commit/a0271bd46e44dbfd591800464b616d53aabaca71",
-      "at": "2026-12-29T13:59:58Z"
+      "message": "docs: say that the site needs HTTPS",
+      "url": "https://github.com/ForeverInLaw/gamelist/commit/dbf37024ef9d06510abae9f38fb72272a3102ce3",
+      "at": "2026-12-29T18:17:55Z"
     }
   ]
 }
