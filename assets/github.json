@@ -1,8 +1,8 @@
 {
   "totals": {
-    "contributions": 14332,
-    "commits": 12737,
-    "pullRequests": 911,
+    "contributions": 14346,
+    "commits": 12749,
+    "pullRequests": 913,
     "issues": 404,
     "repos": 96
   },
@@ -377,28 +377,35 @@
       127,
       150,
       14,
-      0
+      14
     ]
   },
   "recent": [
     {
+      "name": "redstone-md/demand",
+      "url": "https://github.com/redstone-md/demand",
+      "pushedAt": "2026-12-31T17:15:24Z",
+      "language": "Rust",
+      "color": "#dea584"
+    },
+    {
       "name": "redstone-md/letter",
       "url": "https://github.com/redstone-md/letter",
-      "pushedAt": "2026-12-31T06:05:08Z",
+      "pushedAt": "2026-12-31T17:05:54Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
       "name": "redstone-md/trit.rs",
       "url": "https://github.com/redstone-md/trit.rs",
-      "pushedAt": "2026-12-31T05:38:55Z",
+      "pushedAt": "2026-12-31T16:48:48Z",
       "language": "Rust",
       "color": "#dea584"
     },
     {
-      "name": "redstone-md/demand",
-      "url": "https://github.com/redstone-md/demand",
-      "pushedAt": "2026-12-31T04:58:49Z",
+      "name": "redstone-md/relic",
+      "url": "https://github.com/redstone-md/relic",
+      "pushedAt": "2026-12-31T09:15:12Z",
       "language": "Rust",
       "color": "#dea584"
     },
@@ -406,13 +413,6 @@
       "name": "ForeverInLaw/gamelist",
       "url": "https://github.com/ForeverInLaw/gamelist",
       "pushedAt": "2026-12-29T18:28:14Z",
-      "language": "JavaScript",
-      "color": "#f1e05a"
-    },
-    {
-      "name": "ForeverInLaw/cosyvi-cops-and-robbers",
-      "url": "https://github.com/ForeverInLaw/cosyvi-cops-and-robbers",
-      "pushedAt": "2026-12-29T17:45:56Z",
       "language": "JavaScript",
       "color": "#f1e05a"
     }
@@ -429,14 +429,14 @@
       381,
       301,
       185,
-      145,
-      152,
-      144,
+      148,
+      156,
+      147,
       121,
-      188,
+      189,
       367,
       400,
-      518,
+      519,
       748,
       750,
       705,
